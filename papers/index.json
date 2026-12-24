@@ -10,6 +10,16 @@
     "marks": 100
   },
   {
+    "id": "ec-2025",
+    "label": "EC-2025",
+    "year": 2025,
+    "title": "GATE 2025 Mock Test: EC-2025",
+    "subject": "Electronics and Communication Engineering (EC)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
+  },
+  {
     "id": "sample",
     "label": "GATE 2027 Sample Mock Test",
     "year": 0,
