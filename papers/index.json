@@ -58,5 +58,15 @@
     "durationMinutes": 180,
     "questions": 65,
     "marks": 100
+  },
+  {
+    "id": "ec-2023",
+    "label": "EC-2023",
+    "year": 2023,
+    "title": "GATE 2023 Mock Test: EC-2023",
+    "subject": "Electronics and Communication Engineering (EC)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
   }
 ]
