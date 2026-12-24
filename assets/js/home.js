@@ -11,7 +11,7 @@
     const rs = store.results();
     $('history').innerHTML = rs.length ? '<div class="card scroll-x"><table class="grid"><thead><tr><th class="l">Test</th><th>Submitted</th><th>Score</th><th></th></tr></thead><tbody>' +
       rs.map((r) => '<tr><td class="l">' + esc(r.title) + '</td><td>' + esc(new Date(r.submittedAt).toLocaleString()) + '</td><td><b>' + Scoring.fmt(r.score) + ' / ' + Scoring.fmt(r.max) + '</b></td><td><a class="btn" href="result.html?attempt=' + r.id + '">Review</a> <button type="button" class="btn" data-del="' + r.id + '">Delete</button></td></tr>').join('') + '</tbody></table></div>'
-      : '<p class="muted">Finished tests appear here. They are stored in this browser only.</p>';
+      : '<p class="muted">Finished tests appear here. They are stored in this browser only, unless you publish them.</p>';
   }
   $('history').onclick = async (e) => {
     const id = e.target.dataset.del;

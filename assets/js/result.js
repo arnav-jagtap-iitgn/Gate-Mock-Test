@@ -2,6 +2,8 @@
 (async function () {
   'use strict';
   const { esc, store, content, hms } = App;
+  // Web app URL from tools/google-sheet.gs. The Publish box is hidden if this is empty.
+  const PUBLISH_URL = 'https://script.google.com/macros/s/AKfycbyAYXjTUh6T8RCvO92KXNmn3c_tAe3kELgdh32qb4aqAoAbwNoxHjjCBMV2CiGQBZ2p/exec';
   const S = Scoring;
   const $ = (id) => document.getElementById(id);
 
@@ -73,6 +75,46 @@
   }
   $('r-filter').onclick = (e) => { if (e.target.dataset.f) filter(e.target.dataset.f); };
   $('r-nav').onclick = (e) => { if (e.target.matches('a')) filter('all'); };   // a hidden question cannot be scrolled to
+  /* ---------- publish, only when the candidate asks ---------- */
+  const publishBtn = $('r-publish');
+  function drawPublish() {
+    $('r-save').hidden = !PUBLISH_URL;
+    publishBtn.disabled = Boolean(attempt.published);
+    publishBtn.textContent = attempt.published ? 'Published' : 'Publish result';
+  }
+  function publishData() {
+    const no = (it) => App.numberOf(paper, it.s, it.q);
+    return {
+      id: String(attempt.id), name: attempt.name, paper: paper.code + '-' + paper.year,
+      score: total.score, max: total.max, correct: total.correct, wrong: total.wrong, skipped: total.skipped, negative: total.negative,
+      aptitude: sections[0].score, subject: total.score - sections[0].score,
+      time: hms(attempt.timeTaken), submittedAt: new Date(attempt.submittedAt).getTime(),
+      wrongQuestions: items.filter((it) => it.result === 'wrong').map(no).join(', '),
+      answers: items.filter((it) => !S.isEmpty(it.answer)).map((it) => no(it) + ':' + [].concat(it.answer).slice().sort().join('')).join(', ')
+    };
+  }
+  publishBtn.onclick = async () => {
+    const go = await App.dialog('Publish result', '<p>Your score and analysis will be saved with the site owner.</p>' +
+      '<p><b>What is saved:</b> your name (' + esc(attempt.name) + '), paper, score, time taken, date and your answer to each question.</p>', [{ label: 'Publish', value: 'yes', primary: true }, { label: 'Cancel', value: 'no' }]);
+    if (go !== 'yes') return;
+    publishBtn.disabled = true;
+    publishBtn.textContent = 'Publishing...';
+    try {
+      // A plain-text body, because Apps Script cannot answer the CORS preflight that a JSON content type triggers.
+      const res = await fetch(PUBLISH_URL, { method: 'POST', body: JSON.stringify(publishData()), signal: AbortSignal.timeout(30000) });
+      const out = await res.json();
+      if (!out.ok) throw new Error(out.error);
+      attempt.published = true;
+      store.setResults(store.results().map((r) => (r.id === attempt.id ? Object.assign(r, { published: true }) : r)));
+      drawPublish();
+    } catch (e) {
+      console.warn(e);
+      drawPublish();
+      App.dialog('Not published', '<p>The result could not be sent. Check your internet connection and try again. It is still saved in this browser.</p>', [{ label: 'OK', value: 'ok', primary: true }]);
+    }
+  };
+  drawPublish();
+
   $('r-print').onclick = () => print();
   $('r-again').href = 'instructions.html?paper=' + paper.id;
 })();
