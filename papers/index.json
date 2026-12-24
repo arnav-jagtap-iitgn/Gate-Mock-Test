@@ -18,15 +18,5 @@
     "durationMinutes": 180,
     "questions": 65,
     "marks": 100
-  },
-  {
-    "id": "sample",
-    "label": "GATE 2027 Sample Mock Test",
-    "year": 0,
-    "title": "GATE 2027 Sample Mock Test",
-    "subject": "Sample Paper (placeholder text)",
-    "durationMinutes": 180,
-    "questions": 10,
-    "marks": 15
   }
 ]

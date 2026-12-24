@@ -64,14 +64,14 @@ for (const id of fs.readdirSync(ROOT).sort()) {
   Object.entries(paper.passages || {}).forEach(([k, v]) => checkHtml(v, id + ' passage ' + k, dir));
   if (paper.instructions) checkHtml(paper.instructions, id + ' instructions', dir);
   if (!Array.isArray(paper.sections) || !paper.sections.length) { errors.push(id + ': no sections'); continue; }
-  if (id !== 'sample' && !(/^[A-Z]{2}\d?$/.test(paper.code) && Number.isInteger(paper.year))) errors.push(id + ': needs "code" (e.g. "EC") and "year" (e.g. 2026)');
+  if (!(/^[A-Z]{2}\d?$/.test(paper.code) && Number.isInteger(paper.year))) errors.push(id + ': needs "code" (e.g. "EC") and "year" (e.g. 2026)');
   let questions = 0, marks = 0;
   paper.sections.forEach((s) => {
     if (!s.name || !Array.isArray(s.questions) || !s.questions.length) { errors.push(id + ': every section needs a name and questions'); return; }
     s.questions.forEach((q, i) => { checkQuestion(q, id + ' / ' + s.name + ' / Q' + (i + 1), dir, paper); questions++; marks += q.marks; });
   });
-  if (id !== 'sample' && (questions !== 65 || marks !== 100)) warnings.push(id + ': ' + questions + ' questions, ' + fmt(marks) + ' marks (a full GATE paper has 65 and 100)');
-  index.push({ id, label: paper.code ? paper.code + '-' + paper.year : paper.title, year: paper.year || 0, title: paper.title, subject: paper.subject, durationMinutes: paper.durationMinutes, questions, marks });
+  if (questions !== 65 || marks !== 100) warnings.push(id + ': ' + questions + ' questions, ' + fmt(marks) + ' marks (a full GATE paper has 65 and 100)');
+  index.push({ id, label: paper.code + '-' + paper.year, year: paper.year, title: paper.title, subject: paper.subject, durationMinutes: paper.durationMinutes, questions, marks });
 }
 
 warnings.forEach((w) => console.log('warning: ' + w));
@@ -80,6 +80,6 @@ if (errors.length) {
   console.error(errors.length + ' error(s). papers/index.json was not changed.');
   process.exit(1);
 }
-index.sort((a, b) => (a.id === 'sample') - (b.id === 'sample') || b.year - a.year || a.label.localeCompare(b.label));
+index.sort((a, b) => b.year - a.year || a.label.localeCompare(b.label));
 fs.writeFileSync(path.join(ROOT, 'index.json'), JSON.stringify(index, null, 2) + '\n');
 console.log('OK: ' + index.length + ' paper(s) listed in papers/index.json');

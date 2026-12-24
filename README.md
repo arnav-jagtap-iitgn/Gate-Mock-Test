@@ -1,25 +1,57 @@
 # GATE Mock Test
 
-An unofficial practice site that follows the look and flow of the GATE computer-based test. It is plain HTML, CSS and JavaScript, so GitHub Pages can host it as is.
+A practice website for the GATE exam that follows the look and flow of the official computer-based test.
+
+**Website:** <https://arnav-jagtap-iitgn.github.io/Gate-Mock-Test/>
+
+**Made by:** Arnav Jagtap ([GitHub](https://github.com/arnav-jagtap-iitgn), [arnavjagtapiit@gmail.com](mailto:arnavjagtapiit@gmail.com))
+
+## Features
+
+- Full-length papers with a 3-hour timer and section switching
+- Question palette, mark for review and on-screen calculator, as in the real test
+- MCQ, MSQ and NAT questions with GATE marking, including negative marks
+- Scorecard and answer review after submission
+
+## Available papers
+
+| Paper | Subject | Questions | Marks |
+| --- | --- | --- | --- |
+| EC-2026 | Electronics and Communication Engineering | 65 | 100 |
+| EC-2025 | Electronics and Communication Engineering | 65 | 100 |
+
+Questions and answer keys are taken from the official GATE papers. Diagrams are redrawn and may differ slightly in style from the originals. Attempts and results are saved only in your own browser.
+
+## Report a problem
+
+If you find a wrong diagram, wording or answer, or anything that does not work, please report it in either way:
+
+- **GitHub:** [open an issue](https://github.com/arnav-jagtap-iitgn/Gate-Mock-Test/issues/new) (needs a free GitHub account)
+- **Email:** [arnavjagtapiit@gmail.com](mailto:arnavjagtapiit@gmail.com)
+
+Please include the paper and question number (for example, EC-2025, Q35) and a short description. A screenshot helps.
 
 ## Run it
+
+The site is plain HTML, CSS and JavaScript, so GitHub Pages can host it as is.
 
 - **Locally:** `python -m http.server 8000`, then open <http://localhost:8000>. Opening `index.html` directly from disk does not work, because browsers block loading the papers that way.
 - **GitHub Pages:** push to `main`, then choose Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
 
-Attempts and results are stored in the browser that took the test. The answer keys are in the public paper files.
+The answer keys are in the public paper files.
 
 ## Add a paper
 
-1. Create `papers/<id>/paper.json` and put its figures in `papers/<id>/images/`. `papers/sample` is a working example.
+1. Create `papers/<id>/paper.json` and put its figures in `papers/<id>/images/`. `papers/ec-2025` is a working example.
 2. Run `node tools/build.js`. It checks the paper (LaTeX, images, answer keys, totals) and adds it to the test list.
-3. Commit and push.
+3. Add the paper to the "Available papers" table above.
+4. Commit and push.
 
 ### paper.json
 
 | Field | Meaning |
 | --- | --- |
-| `id` | Same as the folder name, e.g. `cs-2025-1` |
+| `id` | Same as the folder name, e.g. `ec-2026` |
 | `code`, `year` | `"EC"` and `2026`; the test list shows them as `EC-2026` |
 | `title`, `subject` | Shown in the exam header |
 | `durationMinutes` | `180` for a full paper |
@@ -51,9 +83,13 @@ Special answer keys: `"MTA"` gives marks to all. An MCQ list such as `["A", "C"]
 ### Converting a question paper PDF
 
 - Copy question text exactly, and take answers from the official final answer key, including ranges and MTA entries. Do not guess a missing key.
-- Crop each figure from the PDF into `images/`. Typeset equations as LaTeX rather than as pictures.
+- Put each figure in `images/`, either cropped from the PDF or redrawn as SVG. Typeset equations as LaTeX rather than as pictures.
 - Compare every converted question with the PDF page afterwards. The build script catches format errors, not wrong text or wrong keys.
 
 ## Code
 
 `assets/js/scoring.js` has the marking rules, `calculator.js` the calculator, `exam.js` the test screen and `result.js` the scorecard. `node tools/test.js` checks the first two. KaTeX (MIT licence) is bundled in `assets/vendor/katex`.
+
+## Disclaimer
+
+This is an unofficial practice site. It is not affiliated with GATE, the IITs, IISc or TCS iON.
