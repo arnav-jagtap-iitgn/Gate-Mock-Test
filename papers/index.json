@@ -68,5 +68,15 @@
     "durationMinutes": 180,
     "questions": 65,
     "marks": 100
+  },
+  {
+    "id": "ec-2022",
+    "label": "EC-2022",
+    "year": 2022,
+    "title": "GATE 2022 Mock Test: EC-2022",
+    "subject": "Electronics and Communication Engineering (EC)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
   }
 ]
