@@ -20,11 +20,12 @@ Attempts and results are stored in the browser that took the test. The answer ke
 | Field | Meaning |
 | --- | --- |
 | `id` | Same as the folder name, e.g. `cs-2025-1` |
-| `title`, `subject` | Shown in the list and in the exam header |
+| `code`, `year` | `"EC"` and `2026`; the test list shows them as `EC-2026` |
+| `title`, `subject` | Shown in the exam header |
 | `durationMinutes` | `180` for a full paper |
 | `instructions` | Optional HTML for the second instructions page |
 | `passages` | Optional `{ "p1": "<p>…</p>" }`, text shared by several questions |
-| `sections` | List of `{ "name", "questions" }`, normally General Aptitude (10) and the subject (55) |
+| `sections` | List of `{ "name", "questions" }`, normally General Aptitude (10) and the subject (55). Optional `firstNumber` sets the first question number, e.g. `11` |
 
 Each question:
 

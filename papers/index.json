@@ -1,6 +1,18 @@
 [
   {
+    "id": "ec-2026",
+    "label": "EC-2026",
+    "year": 2026,
+    "title": "GATE 2026 Mock Test: EC-2026",
+    "subject": "Electronics & Communication Engineering (EC)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
+  },
+  {
     "id": "sample",
+    "label": "GATE 2027 Sample Mock Test",
+    "year": 0,
     "title": "GATE 2027 Sample Mock Test",
     "subject": "Sample Paper (placeholder text)",
     "durationMinutes": 180,

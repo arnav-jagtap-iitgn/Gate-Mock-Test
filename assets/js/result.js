@@ -52,7 +52,7 @@
   function card(it, idx) {
     const q = it.question;
     const mine = S.isEmpty(it.answer) ? 'Not answered' : [].concat(it.answer).slice().sort().join(', ');
-    return '<article class="rv ' + it.result + '" id="rv-' + idx + '"><header><b>Q.' + (it.q + 1) + '</b><span>' + esc(paper.sections[it.s].name) + '</span><span>' + q.type + ', ' + S.fmt(q.marks) + (q.marks === 1 ? ' mark' : ' marks') + '</span><span>Time: ' + hms(it.time) + '</span>' +
+    return '<article class="rv ' + it.result + '" id="rv-' + idx + '"><header><b>Q.' + App.numberOf(paper, it.s, it.q) + '</b><span>' + esc(paper.sections[it.s].name) + '</span><span>' + q.type + ', ' + S.fmt(q.marks) + (q.marks === 1 ? ' mark' : ' marks') + '</span><span>Time: ' + hms(it.time) + '</span>' +
       '<strong class="badge ' + it.result + '">' + LABEL[it.result] + ' (' + (it.marks > 0 ? '+' : '') + S.fmt(it.marks) + ')</strong></header>' +
       '<div class="rv-body">' + App.questionBody(paper, q) + (q.options ? optionRows(it) : '') +
       '<div class="rv-ans"><span>Your answer: <b>' + esc(mine) + '</b></span><span>Correct answer: <b>' + esc(S.answerLabel(q)) + '</b></span></div>' +
@@ -60,7 +60,7 @@
   }
 
   $('r-nav').innerHTML = paper.sections.map((sec, s) => '<div><h4>' + esc(sec.name) + '</h4>' +
-    items.map((it, i) => it.s === s ? '<a href="#rv-' + i + '" class="dot ' + it.result + '" title="' + LABEL[it.result] + '">' + (it.q + 1) + '</a>' : '').join('') + '</div>').join('');
+    items.map((it, i) => it.s === s ? '<a href="#rv-' + i + '" class="dot ' + it.result + '" title="' + LABEL[it.result] + '">' + App.numberOf(paper, it.s, it.q) + '</a>' : '').join('') + '</div>').join('');
   $('r-list').innerHTML = items.map(card).join('');
   App.renderMath($('r-list'));
 

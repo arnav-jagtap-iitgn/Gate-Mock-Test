@@ -1,7 +1,7 @@
 /* The test screen. */
 (async function () {
   'use strict';
-  const { esc, store, content, questionBody, statusOf, countStatus, dialog, chip, STATUS } = App;
+  const { esc, store, content, questionBody, numberOf, statusOf, countStatus, dialog, chip, STATUS } = App;
   const S = Scoring;
   const $ = (id) => document.getElementById(id);
 
@@ -44,7 +44,7 @@
     $('pal-section').textContent = paper.sections[attempt.s].name;
     $('palette').innerHTML = paper.sections[attempt.s].questions.map(function (q, i) {
       const st = statusOf(attempt.responses[attempt.s + '-' + i]);
-      return '<button type="button" class="chip ' + st + (i === attempt.q ? ' cur' : '') + '" data-q="' + i + '" aria-label="Question ' + (i + 1) + ', ' + esc(STATUS[st]) + '">' + (i + 1) + '</button>';
+      return '<button type="button" class="chip ' + st + (i === attempt.q ? ' cur' : '') + '" data-q="' + i + '" aria-label="Question ' + numberOf(paper, attempt.s, i) + ', ' + esc(STATUS[st]) + '">' + numberOf(paper, attempt.s, i) + '</button>';
     }).join('');
   }
 
@@ -54,7 +54,7 @@
     const q = cur();
     $('q-type').textContent = 'Question Type: ' + TYPE[q.type];
     $('q-marks').innerHTML = 'Marks for correct answer: <b class="pos">' + S.fmt(q.marks) + '</b> | Negative Marks: <b class="neg">' + S.negativeLabel(q) + '</b>';
-    $('q-no').textContent = 'Question No. ' + (attempt.q + 1);
+    $('q-no').textContent = 'Question No. ' + numberOf(paper, attempt.s, attempt.q);
     let html = questionBody(paper, q);
     if (q.type === 'NAT') {
       const keys = ['7', '8', '9', '4', '5', '6', '1', '2', '3', '0', '.', '-'];
@@ -156,9 +156,9 @@
   const calc = Calculator.mount(document.body);
   $('calc-btn').onclick = calc.toggle;
   $('show-inst').onclick = () => dialog('Instructions', App.instructions(paper) + App.paperInstructions(paper), [{ label: 'Close', value: 'x', primary: true }], true);
-  $('show-paper').onclick = () => dialog('Question Paper', paper.sections.map((sec) =>
+  $('show-paper').onclick = () => dialog('Question Paper', paper.sections.map((sec, s) =>
     '<h3>' + esc(sec.name) + '</h3>' + sec.questions.map((q, i) =>
-      '<div class="qp"><div class="qp-h">Q.' + (i + 1) + ' &nbsp; ' + q.type + ' &nbsp; Marks: ' + S.fmt(q.marks) + ' &nbsp; Negative: ' + S.negativeLabel(q) + '</div>' + questionBody(paper, q) +
+      '<div class="qp"><div class="qp-h">Q.' + numberOf(paper, s, i) + ' &nbsp; ' + q.type + ' &nbsp; Marks: ' + S.fmt(q.marks) + ' &nbsp; Negative: ' + S.negativeLabel(q) + '</div>' + questionBody(paper, q) +
       (q.options ? '<ol type="A">' + q.options.map((o) => '<li>' + content(o, paper.id) + '</li>').join('') + '</ol>' : '') + '</div>').join('')).join(''),
     [{ label: 'Close', value: 'x', primary: true }], true);
 

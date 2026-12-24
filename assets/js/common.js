@@ -61,6 +61,9 @@
     return passage + '<div class="q-text">' + content(q.question, paper.id) + '</div>';
   }
 
+  /** Question number as printed in the paper; a section may start at, say, 11. */
+  const numberOf = (paper, s, i) => (paper.sections[s].firstNumber || 1) + i;
+
   /* ---------- palette ---------- */
 
   const STATUS = {
@@ -161,5 +164,5 @@
       (paper.instructions ? '<h4>For this paper</h4>' + content(paper.instructions, paper.id) : '');
   }
 
-  root.App = { params, esc, loadIndex, loadPaper, store, renderMath, content, questionBody, STATUS, statusOf, countStatus, dialog, hms, fatal, chip, instructions, paperInstructions };
+  root.App = { params, esc, loadIndex, loadPaper, store, renderMath, content, questionBody, numberOf, STATUS, statusOf, countStatus, dialog, hms, fatal, chip, instructions, paperInstructions };
 })(globalThis);

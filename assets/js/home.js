@@ -23,10 +23,14 @@
 
   try {
     const papers = await App.loadIndex();
-    $('papers').innerHTML = papers.map(function (p) {
-      const open = store.active(p.id);
-      return '<div class="card paper"><h3>' + esc(p.title) + '</h3><p>' + esc(p.subject) + '</p><p class="muted">' + p.questions + ' questions, ' + p.marks + ' marks, ' + p.durationMinutes + ' minutes</p>' +
-        (open ? '<a class="btn btn-primary" href="exam.html?paper=' + p.id + '">Resume test</a>' : '<a class="btn btn-primary" href="instructions.html?paper=' + p.id + '">Start test</a>') + '</div>';
-    }).join('');
+    papers.forEach((p) => $('paper').add(new Option(p.label, p.id)));
+    const draw = function () {
+      const p = papers.find((x) => x.id === $('paper').value);
+      if (!p) { $('details').innerHTML = '<button type="button" class="btn btn-primary" disabled>Proceed</button>'; return; }
+      $('details').innerHTML = '<p><b>' + esc(p.subject) + '</b><br><span class="muted">' + p.questions + ' questions, ' + p.marks + ' marks, ' + p.durationMinutes + ' minutes</span></p>' +
+        (store.active(p.id) ? '<a class="btn btn-primary" href="exam.html?paper=' + p.id + '">Resume test</a>' : '<a class="btn btn-primary" href="instructions.html?paper=' + p.id + '">Proceed</a>');
+    };
+    $('paper').onchange = draw;
+    draw();      // the browser may restore an earlier choice
   } catch (e) { App.fatal(e); }
 })();
