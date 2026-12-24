@@ -20,6 +20,16 @@
     "marks": 100
   },
   {
+    "id": "da-2025",
+    "label": "DA-2025",
+    "year": 2025,
+    "title": "GATE 2025 Mock Test: DA-2025",
+    "subject": "Data Science and Artificial Intelligence (DA)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
+  },
+  {
     "id": "ec-2025",
     "label": "EC-2025",
     "year": 2025,
