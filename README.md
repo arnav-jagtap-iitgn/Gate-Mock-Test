@@ -19,6 +19,7 @@ A practice website for the GATE exam that follows the look and flow of the offic
 | --- | --- | --- | --- |
 | DA-2026 | Data Science and Artificial Intelligence | 65 | 100 |
 | DA-2025 | Data Science and Artificial Intelligence | 65 | 100 |
+| DA-2024 | Data Science and Artificial Intelligence | 65 | 100 |
 | EC-2026 | Electronics and Communication Engineering | 65 | 100 |
 | EC-2025 | Electronics and Communication Engineering | 65 | 100 |
 

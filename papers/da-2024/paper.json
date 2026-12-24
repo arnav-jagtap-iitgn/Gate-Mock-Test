@@ -1,0 +1,792 @@
+{
+ "id": "da-2024",
+ "code": "DA",
+ "year": 2024,
+ "title": "GATE 2024 Mock Test: DA-2024",
+ "subject": "Data Science and Artificial Intelligence (DA)",
+ "durationMinutes": 180,
+ "sections": [
+  {
+   "name": "General Aptitude",
+   "firstNumber": 1,
+   "questions": [
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>If ‘→’ denotes increasing order of intensity, then the meaning of the words [sick → infirm → moribund] is analogous to [silly → _______ → daft].</p><p>Which one of the given options is appropriate to fill the blank?</p>",
+     "options": [
+      "frown",
+      "fawn",
+      "vein",
+      "vain"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The 15 parts of the given figure are to be painted such that no two adjacent parts with shared boundaries (excluding corners) have the same color. The minimum number of colors required is</p><div class=\"fig\"><img src=\"images/q2.png\" alt=\"An ellipse divided into 15 parts: a circle cut into three sectors, four parts between the circle and a square, and eight parts between the square and the ellipse\" width=\"709\" height=\"594\" style=\"width:255px\"></div>",
+     "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>How many 4-digit positive integers divisible by 3 can be formed using only the digits $\\{1, 3, 4, 6, 7\\},$ such that no digit appears more than once in a number?</p>",
+     "options": [
+      "24",
+      "48",
+      "72",
+      "12"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The sum of the following infinite series is</p><p>$$2 + \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{4} + \\frac{1}{8} + \\frac{1}{9} + \\frac{1}{16} + \\frac{1}{27} + \\cdots$$</p>",
+     "options": [
+      "11/3",
+      "7/2",
+      "13/4",
+      "9/2"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>In an election, the share of valid votes received by the four candidates A, B, C, and D is represented by the pie chart shown. The total number of votes cast in the election were 1,15,000, out of which 5,000 were invalid.</p><div class=\"fig\"><img src=\"images/q5.png\" alt=\"Pie chart, Share of valid votes: A 40%, B 25%, C 20%, D 15%\" width=\"714\" height=\"821\" style=\"width:257px\"></div><p>Based on the data provided, the total number of valid votes received by the candidates B and C is</p>",
+     "options": [
+      "45,000",
+      "49,500",
+      "51,750",
+      "54,000"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Thousands of years ago, some people began dairy farming. This coincided with a number of mutations in a particular gene that resulted in these people developing the ability to digest dairy milk.</p><p>Based on the given passage, which of the following can be inferred?</p>",
+     "options": [
+      "All human beings can digest dairy milk.",
+      "No human being can digest dairy milk.",
+      "Digestion of dairy milk is essential for human beings.",
+      "In human beings, digestion of dairy milk resulted from a mutated gene."
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The probability of a boy or a girl being born is 1/2. For a family having only three children, what is the probability of having two girls and one boy?</p>",
+     "options": [
+      "3/8",
+      "1/8",
+      "1/4",
+      "1/2"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Person 1 and Person 2 invest in three mutual funds A, B, and C. The amounts they invest in each of these mutual funds are given in the table.</p><div class=\"fig\"><table><tr><td></td><td>Mutual fund A</td><td>Mutual fund B</td><td>Mutual fund C</td></tr><tr><td>Person 1</td><td>₹10,000</td><td>₹20,000</td><td>₹20,000</td></tr><tr><td>Person 2</td><td>₹20,000</td><td>₹15,000</td><td>₹15,000</td></tr></table></div><p>At the end of one year, the total amount that Person 1 gets is ₹500 more than Person 2. The annual rate of return for the mutual funds B and C is 15% each. What is the annual rate of return for the mutual fund A?</p>",
+     "options": [
+      "7.5%",
+      "10%",
+      "15%",
+      "20%"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Three different views of a dice are shown in the figure below.</p><div class=\"fig\"><img src=\"images/q9.png\" alt=\"Three views of a dice (top, left, right): 5, 4, 1; then 4, 6, 3; then 2, 6, 5\" width=\"655\" height=\"177\" style=\"width:236px\"></div><p>The piece of paper that can be folded to make this dice is</p>",
+     "options": [
+      "<img src=\"images/q9a.png\" alt=\"Net of a cube, top row 5 1, then 4, then 6, bottom row 2 3\" width=\"244\" height=\"324\" style=\"width:88px\">",
+      "<img src=\"images/q9b.png\" alt=\"Net of a cube, top row 5 1, then 4, then 2, bottom row 6 3\" width=\"245\" height=\"331\" style=\"width:88px\">",
+      "<img src=\"images/q9c.png\" alt=\"Net of a cube, top row 5 1, then 3, then 2, bottom row 4 6\" width=\"246\" height=\"326\" style=\"width:89px\">",
+      "<img src=\"images/q9d.png\" alt=\"Net of a cube, top row 5 1, then 4, then 6, bottom row 3 2\" width=\"252\" height=\"328\" style=\"width:91px\">"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Visualize two identical right circular cones such that one is inverted over the other and they share a common circular base. If a cutting plane passes through the vertices of the assembled cones, what shape does the outer boundary of the resulting cross-section make?</p>",
+     "options": [
+      "A rhombus",
+      "A triangle",
+      "An ellipse",
+      "A hexagon"
+     ],
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "name": "Data Science and Artificial Intelligence (DA)",
+   "firstNumber": 11,
+   "questions": [
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider the following statements:</p><div class=\"roman\"><div>(i)</div><div>The mean and variance of a Poisson random variable are equal.</div><div>(ii)</div><div>For a standard normal random variable, the mean is zero and the variance is one.</div></div><p>Which <b>ONE</b> of the following options is <b>correct</b>?</p>",
+     "options": [
+      "Both (i) and (ii) are true",
+      "(i) is true and (ii) is false",
+      "(ii) is true and (i) is false",
+      "Both (i) and (ii) are false"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Three fair coins are tossed independently. <i>T</i> is the event that two or more tosses result in heads. <i>S</i> is the event that two or more tosses result in tails.</p><p>What is the probability of the event $T \\cap S$ ?</p>",
+     "options": [
+      "0",
+      "0.5",
+      "0.25",
+      "1"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider the matrix $\\boldsymbol{M} = \\begin{bmatrix}2 & -1\\\\3 & 1\\end{bmatrix}.$</p><p>Which <b>ONE</b> of the following statements is <b>TRUE</b>?</p>",
+     "options": [
+      "The eigenvalues of $\\boldsymbol{M}$ are non-negative and real.",
+      "The eigenvalues of $\\boldsymbol{M}$ are complex conjugate pairs.",
+      "One eigenvalue of $\\boldsymbol{M}$ is positive and real, and another eigenvalue of $\\boldsymbol{M}$ is zero.",
+      "One eigenvalue of $\\boldsymbol{M}$ is non-negative and real, and another eigenvalue of $\\boldsymbol{M}$ is negative and real."
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider performing depth-first search (DFS) on an undirected and unweighted graph $G$ starting at vertex $s.$ For any vertex $u$ in $G,$ $d[u]$ is the length of the shortest path from $s$ to $u.$ Let $(u, v)$ be an edge in $G$ such that $d[u] &lt; d[v].$ If the edge $(u, v)$ is explored first in the direction from $u$ to $v$ during the above DFS, then $(u, v)$ becomes a ______ edge.</p>",
+     "options": [
+      "tree",
+      "cross",
+      "back",
+      "gray"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>For any twice differentiable function $f : \\mathbb{R} \\to \\mathbb{R},$ if at some $x^* \\in \\mathbb{R},$ $f'(x^*) = 0$ and $f''(x^*) &gt; 0,$ then the function $f$ necessarily has a ______ at $x = x^*.$</p><p><b>Note</b>: $\\mathbb{R}$ denotes the set of real numbers.</p>",
+     "options": [
+      "local minimum",
+      "global minimum",
+      "local maximum",
+      "global maximum"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Match the items in <b>Column 1</b> with the items in <b>Column 2</b> in the following table:</p><div class=\"fig\"><table><tr><td><b>Column 1</b></td><td><b>Column 2</b></td></tr><tr><td style=\"text-align:left\"><div class=\"roman\" style=\"margin:4px 0\"><div>(p)</div><div>First In First Out</div><div>(q)</div><div>Lookup Operation</div><div>(r)</div><div>Last In First Out</div></div></td><td style=\"text-align:left\"><div class=\"roman\" style=\"margin:4px 0\"><div>(i)</div><div>Stacks</div><div>(ii)</div><div>Queues</div><div>(iii)</div><div>Hash Tables</div></div></td></tr></table></div>",
+     "options": [
+      "(p) – (ii), (q) – (iii), (r) – (i)",
+      "(p) – (ii), (q) – (i), (r) – (iii)",
+      "(p) – (i), (q) – (ii), (r) – (iii)",
+      "(p) – (i), (q) – (iii), (r) – (ii)"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider the dataset with six datapoints: $\\{(\\boldsymbol{x_1}, \\boldsymbol{y_1}), (\\boldsymbol{x_2}, \\boldsymbol{y_2}), \\ldots, (\\boldsymbol{x_6}, \\boldsymbol{y_6})\\},$ where $\\boldsymbol{x_1} = \\begin{bmatrix}1\\\\0\\end{bmatrix},$ $\\boldsymbol{x_2} = \\begin{bmatrix}0\\\\1\\end{bmatrix},$ $\\boldsymbol{x_3} = \\begin{bmatrix}0\\\\-1\\end{bmatrix},$ $\\boldsymbol{x_4} = \\begin{bmatrix}-1\\\\0\\end{bmatrix},$ $\\boldsymbol{x_5} = \\begin{bmatrix}2\\\\2\\end{bmatrix},$ $\\boldsymbol{x_6} = \\begin{bmatrix}-2\\\\-2\\end{bmatrix}$ and the labels are given by $\\boldsymbol{y_1} = \\boldsymbol{y_2} = \\boldsymbol{y_5} = 1,$ and $\\boldsymbol{y_3} = \\boldsymbol{y_4} = \\boldsymbol{y_6} = -1.$ A hard margin linear support vector machine is trained on the above dataset.</p><p>Which <b>ONE</b> of the following sets is a possible set of support vectors?</p>",
+     "options": [
+      "$\\{\\boldsymbol{x_1}, \\boldsymbol{x_2}, \\boldsymbol{x_5}\\}$",
+      "$\\{\\boldsymbol{x_3}, \\boldsymbol{x_4}, \\boldsymbol{x_5}\\}$",
+      "$\\{\\boldsymbol{x_4}, \\boldsymbol{x_5}\\}$",
+      "$\\{\\boldsymbol{x_1}, \\boldsymbol{x_2}, \\boldsymbol{x_3}, \\boldsymbol{x_4}\\}$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Match the items in <b>Column 1</b> with the items in <b>Column 2</b> in the following table:</p><div class=\"fig\"><table><tr><td><b>Column 1</b></td><td><b>Column 2</b></td></tr><tr><td style=\"text-align:left\"><div class=\"roman\" style=\"margin:4px 0\"><div>(p)</div><div>Principal Component Analysis</div><div>(q)</div><div>Naïve Bayes Classification</div><div>(r)</div><div>Logistic Regression</div></div></td><td style=\"text-align:left\"><div class=\"roman\" style=\"margin:4px 0\"><div>(i)</div><div>Discriminative Model</div><div>(ii)</div><div>Dimensionality Reduction</div><div>(iii)</div><div>Generative Model</div></div></td></tr></table></div>",
+     "options": [
+      "(p) – (iii), (q) – (i), (r) – (ii)",
+      "(p) – (ii), (q) – (i), (r) – (iii)",
+      "(p) – (ii), (q) – (iii), (r) – (i)",
+      "(p) – (iii), (q) – (ii), (r) – (i)"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Euclidean distance based $k$-means clustering algorithm was run on a dataset of 100 points with $k = 3.$ If the points $\\begin{bmatrix}1\\\\1\\end{bmatrix}$ and $\\begin{bmatrix}-1\\\\1\\end{bmatrix}$ are both part of cluster 3, then which <b>ONE</b> of the following points is necessarily also part of cluster 3?</p>",
+     "options": [
+      "$\\begin{bmatrix}0\\\\0\\end{bmatrix}$",
+      "$\\begin{bmatrix}0\\\\2\\end{bmatrix}$",
+      "$\\begin{bmatrix}2\\\\0\\end{bmatrix}$",
+      "$\\begin{bmatrix}0\\\\1\\end{bmatrix}$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Given a dataset with $K$ binary-valued attributes (where $K &gt; 2$) for a two-class classification task, the number of parameters to be estimated for learning a naïve Bayes classifier is</p>",
+     "options": [
+      "$2^K + 1$",
+      "$2K + 1$",
+      "$2^{K+1} + 1$",
+      "$K^2 + 1$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider performing uniform hashing on an open address hash table with load factor $\\alpha = \\dfrac{n}{m} &lt; 1,$ where $n$ elements are stored in the table with $m$ slots. The expected number of probes in an unsuccessful search is at most $\\dfrac{1}{1-\\alpha}$&nbsp;.</p><p>Inserting an element in this hash table requires at most ______ probes, on average.</p>",
+     "options": [
+      "$\\ln\\left(\\dfrac{1}{1-\\alpha}\\right)$",
+      "$\\dfrac{1}{1-\\alpha}$",
+      "$1 + \\dfrac{\\alpha}{2}$",
+      "$\\dfrac{1}{1+\\alpha}$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>For any binary classification dataset, let $S_B \\in \\mathbb{R}^{d \\times d}$ and $S_W \\in \\mathbb{R}^{d \\times d}$ be the between-class and within-class scatter (covariance) matrices, respectively. The Fisher linear discriminant is defined by $u^* \\in \\mathbb{R}^d,$ that maximizes</p><p>$$J(u) = \\frac{u^T S_B u}{u^T S_W u}$$</p><p>If $\\lambda = J(u^*),$ $S_W$ is non-singular and $S_B \\neq 0,$ then $(u^*, \\lambda)$ must satisfy which <b>ONE</b> of the following equations?</p><p><b>Note</b>: $\\mathbb{R}$ denotes the set of real numbers.</p>",
+     "options": [
+      "$S_W^{-1} S_B u^* = \\lambda u^*$",
+      "$S_W u^* = \\lambda S_B u^*$",
+      "$S_B S_W u^* = \\lambda u^*$",
+      "${u^*}^T u^* = \\lambda^2$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Let $h_1$ and $h_2$ be two admissible heuristics used in $A^*$ search.</p><p>Which <b>ONE</b> of the following expressions is always an admissible heuristic?</p>",
+     "options": [
+      "$h_1 + h_2$",
+      "$h_1 \\times h_2$",
+      "$h_1 / h_2, (h_2 \\neq 0)$",
+      "$|h_1 - h_2|$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider five random variables $U, V, W, X,$ and $Y$ whose joint distribution satisfies:</p><p>$$P(U, V, W, X, Y) = P(U)P(V)P(W|U, V)P(X|W)P(Y|W)$$</p><p>Which <b>ONE</b> of the following statements is <b>FALSE</b>?</p>",
+     "options": [
+      "$Y$ is conditionally independent of $V$ given $W$",
+      "$X$ is conditionally independent of $U$ given $W$",
+      "$U$ and $V$ are conditionally independent given $W$",
+      "$Y$ and $X$ are conditionally independent given $W$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider the following statement:</p><p>In adversarial search, $\\alpha$– $\\beta$ pruning can be applied to game trees of any depth where $\\alpha$ is the <b><u>&nbsp;&nbsp;&nbsp;(m)&nbsp;&nbsp;&nbsp;</u></b> value choice we have formed so far at any choice point along the path for the MAX player and $\\beta$ is the <b><u>&nbsp;&nbsp;&nbsp;(n)&nbsp;&nbsp;&nbsp;</u></b> value choice we have formed so far at any choice point along the path for the MIN player.</p><p>Which <b>ONE</b> of the following choices of <b>(m)</b> and <b>(n)</b> makes the above statement valid?</p>",
+     "options": [
+      "<b>(m)</b> = highest, <b>(n)</b> = highest",
+      "<b>(m)</b> = lowest, <b>(n)</b> = highest",
+      "<b>(m)</b> = highest, <b>(n)</b> = lowest",
+      "<b>(m)</b> = lowest, <b>(n)</b> = lowest"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider a database that includes the following relations:</p><p>Defender(<i>name, rating, side, goals</i>)</p><p>Forward(<i>name, rating, assists, goals</i>)</p><p>Team(<i>name, club, price</i>)</p><p>Which <b>ONE</b> of the following relational algebra expressions checks that every name occurring in Team appears in either Defender or Forward, where $\\phi$ denotes the empty set?</p>",
+     "options": [
+      "$\\Pi_{\\mathit{name}}(\\text{Team}) \\setminus \\big(\\Pi_{\\mathit{name}}(\\text{Defender}) \\cap \\Pi_{\\mathit{name}}(\\text{Forward})\\big) = \\phi$",
+      "$(\\Pi_{\\mathit{name}}(\\text{Defender}) \\cap \\Pi_{\\mathit{name}}(\\text{Forward})) \\setminus \\Pi_{\\mathit{name}}(\\text{Team}) = \\phi$",
+      "$\\Pi_{\\mathit{name}}(\\text{Team}) \\setminus \\big(\\Pi_{\\mathit{name}}(\\text{Defender}) \\cup \\Pi_{\\mathit{name}}(\\text{Forward})\\big) = \\phi$",
+      "$\\big(\\Pi_{\\mathit{name}}(\\text{Defender}) \\cup \\Pi_{\\mathit{name}}(\\text{Forward})\\big) \\setminus \\Pi_{\\mathit{name}}(\\text{Team}) = \\phi$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Let the minimum, maximum, mean and standard deviation values for the attribute <i>income</i> of data scientists be ₹46000, ₹170000, ₹96000, and ₹21000, respectively. The <i>z</i>-score normalized <i>income</i> value of ₹106000 is closest to which <b>ONE</b> of the following options?</p>",
+     "options": [
+      "0.217",
+      "0.476",
+      "0.623",
+      "2.304"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>Consider the following tree traversals on a full binary tree:</p><div class=\"roman\"><div>(i)</div><div>Preorder</div><div>(ii)</div><div>Inorder</div><div>(iii)</div><div>Postorder</div></div><p>Which of the following traversal options <b>is/are</b> sufficient to uniquely reconstruct the full binary tree?</p>",
+     "options": [
+      "(i) and (ii)",
+      "(ii) and (iii)",
+      "(i) and (iii)",
+      "(ii) only"
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>Let $x$ and $y$ be two propositions. Which of the following statements <b>is a tautology /are tautologies</b>?</p>",
+     "options": [
+      "$(\\neg x \\wedge y) \\Longrightarrow (y \\Longrightarrow x)$",
+      "$(x \\wedge \\neg y) \\Longrightarrow (\\neg x \\Longrightarrow y)$",
+      "$(\\neg x \\wedge y) \\Longrightarrow (\\neg x \\Longrightarrow y)$",
+      "$(x \\wedge \\neg y) \\Longrightarrow (y \\Longrightarrow x)$"
+     ],
+     "answer": [
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider sorting the following array of integers in ascending order using an in-place Quicksort algorithm that uses the last element as the pivot.</p><div class=\"fig\"><table><tr><td>60</td><td>70</td><td>80</td><td>90</td><td>100</td></tr></table></div><p>The minimum number of swaps performed during this Quicksort is ______.</p>",
+     "answer": {
+      "min": 0,
+      "max": 0
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider the following two tables named Raider and Team in a relational database maintained by a Kabaddi league. The attribute <i>ID</i> in table Team references the primary key of the Raider table, <i>ID</i>.</p><div class=\"fig\"><table><tr><td colspan=\"4\"><b>Raider</b></td></tr><tr><td style=\"text-align:left\"><i>ID</i></td><td style=\"text-align:left\"><i>Name</i></td><td style=\"text-align:left\"><i>Raids</i></td><td style=\"text-align:left\"><i>RaidPoints</i></td></tr><tr><td style=\"text-align:left\">1</td><td style=\"text-align:left\">Arjun</td><td style=\"text-align:left\">200</td><td style=\"text-align:left\">250</td></tr><tr><td style=\"text-align:left\">2</td><td style=\"text-align:left\">Ankush</td><td style=\"text-align:left\">190</td><td style=\"text-align:left\">219</td></tr><tr><td style=\"text-align:left\">3</td><td style=\"text-align:left\">Sunil</td><td style=\"text-align:left\">150</td><td style=\"text-align:left\">200</td></tr><tr><td style=\"text-align:left\">4</td><td style=\"text-align:left\">Reza</td><td style=\"text-align:left\">150</td><td style=\"text-align:left\">190</td></tr><tr><td style=\"text-align:left\">5</td><td style=\"text-align:left\">Pratham</td><td style=\"text-align:left\">175</td><td style=\"text-align:left\">220</td></tr><tr><td style=\"text-align:left\">6</td><td style=\"text-align:left\">Gopal</td><td style=\"text-align:left\">193</td><td style=\"text-align:left\">215</td></tr></table><table><tr><td colspan=\"3\"><b>Team</b></td></tr><tr><td style=\"text-align:left\"><i>City</i></td><td style=\"text-align:left\"><i>ID</i></td><td style=\"text-align:left\"><i>BidPoints</i></td></tr><tr><td style=\"text-align:left\">Jaipur</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">200</td></tr><tr><td style=\"text-align:left\">Patna</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">195</td></tr><tr><td style=\"text-align:left\">Hyderabad</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">175</td></tr><tr><td style=\"text-align:left\">Jaipur</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">250</td></tr><tr><td style=\"text-align:left\">Patna</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">200</td></tr><tr><td style=\"text-align:left\">Jaipur</td><td style=\"text-align:left\">6</td><td style=\"text-align:left\">200</td></tr></table></div><p>The SQL query described below is executed on this database:</p><pre>SELECT *<br>FROM Raider, Team<br>WHERE Raider.ID=Team.ID AND City=“Jaipur” AND<br>RaidPoints &gt; 200;</pre><p>The number of rows returned by this query is ______.</p>",
+     "answer": {
+      "min": 3,
+      "max": 3
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>The fundamental operations in a double-ended queue D are:</p><p><code>insertFirst(e)</code> – Insert a new element <code>e</code> at the beginning of D.<br><code>insertLast(e)</code> – Insert a new element <code>e</code> at the end of D.<br><code>removeFirst()</code> – Remove and return the first element of D.<br><code>removeLast()</code> – Remove and return the last element of D.</p><p>In an empty double-ended queue, the following operations are performed:</p><p><code>insertFirst(10)</code></p><p><code>insertLast(32)</code></p><p><b>a</b> ← <code>removeFirst()</code></p><p><code>insertLast(28)</code></p><p><code>insertLast(17)</code></p><p><b>a</b> ← <code>removeFirst()</code></p><p><b>a</b> ← <code>removeLast()</code></p><p>The value of <b>a</b> is ______.</p>",
+     "answer": {
+      "min": 17,
+      "max": 17
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Let $f : \\mathbb{R} \\to \\mathbb{R}$ be the function $f(x) = \\dfrac{1}{1+e^{-x}}$&nbsp;.</p><p>The value of the derivative of $f$ at $x$ where $f(x) = 0.4$ is ______ (rounded off to <b>two</b> decimal places).</p><p><b>Note</b>: $\\mathbb{R}$ denotes the set of real numbers.</p>",
+     "answer": {
+      "min": 0.24,
+      "max": 0.24
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>The sample average of 50 data points is 40. The updated sample average after including a new data point taking the value of 142 is ______.</p>",
+     "answer": {
+      "min": 42,
+      "max": 42
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider the $3 \\times 3$ matrix $\\boldsymbol{M} = \\begin{bmatrix}1 & 2 & 3\\\\3 & 1 & 3\\\\4 & 3 & 6\\end{bmatrix}.$</p><p>The determinant of $(\\boldsymbol{M^2} + 12\\boldsymbol{M})$ is ______.</p>",
+     "answer": {
+      "min": 0,
+      "max": 0
+     }
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A fair six-sided die (with faces numbered 1, 2, 3, 4, 5, 6) is repeatedly thrown independently.</p><p>What is the expected number of times the die is thrown until <b>two</b> consecutive throws of even numbers are seen?</p>",
+     "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Let $f : \\mathbb{R} \\to \\mathbb{R}$ be a function. <b>Note</b>: $\\mathbb{R}$ denotes the set of real numbers.</p><p>$$f(x) = \\left\\{\\begin{array}{cl}-x, & \\quad\\text{if } x &lt; -2\\\\ ax^2 + bx + c, & \\quad\\text{if } x \\in [-2, 2]\\\\ x, & \\quad\\text{if } x &gt; 2\\end{array}\\right.$$</p><p>Which <b>ONE</b> of the following choices gives the values of $a, b, c$ that make the function $f$ continuous and differentiable?</p>",
+     "options": [
+      "$a = \\dfrac{1}{4}, b = 0, c = 1$",
+      "$a = \\dfrac{1}{2}, b = 0, c = 0$",
+      "$a = 0, b = 0, c = 0$",
+      "$a = 1, b = 1, c = -4$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the following Python code:</p><pre>def count(child_dict, i):<br>    if i not in child_dict.keys():<br>         return 1<br>    ans = 1<br>    for j in child_dict[i]:<br>        ans += count(child_dict, j)<br>    return ans<br><br>child_dict = dict()<br>child_dict[0] = [1,2]<br>child_dict[1] = [3,4,5]<br>child_dict[2] = [6,7,8]<br>print(count(child_dict,0))</pre><p>Which <b>ONE</b> of the following is the output of this code?</p>",
+     "options": [
+      "6",
+      "1",
+      "8",
+      "9"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the function <code><b>computeS</b>(<i>X</i>)</code> whose pseudocode is given below:</p><div style=\"margin:0 0 12px 40px;line-height:1.6\"><div style=\"margin-left:0px\"><u><code><b>computeS</b>(<i>X</i>)</code></u></div><div style=\"margin-left:0px\">$S[1] \\leftarrow 1$</div><div style=\"margin-left:0px\"><code>for</code> $i \\leftarrow$<code>2 to</code> $\\mathit{length}(X)$</div><div style=\"margin-left:20px\">$S[i] \\leftarrow 1$</div><div style=\"margin-left:20px\"><code>if</code> $X[i-1] \\leq X[i]$</div><div style=\"margin-left:56px\">$S[i] \\leftarrow S[i] + S[i-1]$</div><div style=\"margin-left:20px\"><code>end if</code></div><div style=\"margin-left:0px\"><code>end for</code></div><div style=\"margin-left:0px\"><code>return <i>S</i></code></div></div><p>Which <b>ONE</b> of the following values is returned by the function <code><b>computeS</b>(<i>X</i>)</code> for <i>X</i> = [6, 3, 5, 4, 10]?</p>",
+     "options": [
+      "[1, 1, 2, 3, 4]",
+      "[1, 1, 2, 3, 3]",
+      "[1, 1, 2, 1, 2]",
+      "[1, 1, 2, 1, 5]"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Let $F(n)$ denote the maximum number of comparisons made while searching for an entry in a sorted array of size $n$ using binary search.</p><p>Which <b>ONE</b> of the following options is <b>TRUE</b>?</p>",
+     "options": [
+      "$F(n) = F(\\lfloor n/2 \\rfloor) + 1$",
+      "$F(n) = F(\\lfloor n/2 \\rfloor) + F(\\lceil n/2 \\rceil)$",
+      "$F(n) = F(\\lfloor n/2 \\rfloor)$",
+      "$F(n) = F(n - 1) + 1$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the following Python function:</p><pre>def fun(D, s1, s2):<br>       if s1 &lt; s2:<br>          D[s1], D[s2] = D[s2], D[s1]<br>          fun(D, s1+1, s2-1)</pre><p>What does this Python function <code>fun()</code> do? Select the <b>ONE</b> appropriate option below.</p>",
+     "options": [
+      "It finds the smallest element in D from index s1 to s2, both inclusive.",
+      "It performs a merge sort in-place on this list D between indices s1 and s2, both inclusive.",
+      "It reverses the list D between indices s1 and s2, both inclusive.",
+      "It swaps the elements in D at indices s1 and s2, and leaves the remaining elements unchanged."
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the table below, where the $(i, j)^{th}$ element of the table is the distance between points $x_i$ and $x_j.$ Single linkage clustering is performed on data points, $x_1, x_2, x_3, x_4, x_5.$</p><div class=\"fig\"><table><tr><td></td><td>$x_1$</td><td>$x_2$</td><td>$x_3$</td><td>$x_4$</td><td>$x_5$</td></tr><tr><td>$x_1$</td><td>0</td><td>1</td><td>4</td><td>3</td><td>6</td></tr><tr><td>$x_2$</td><td>1</td><td>0</td><td>3</td><td>5</td><td>3</td></tr><tr><td>$x_3$</td><td>4</td><td>3</td><td>0</td><td>2</td><td>5</td></tr><tr><td>$x_4$</td><td>3</td><td>5</td><td>2</td><td>0</td><td>1</td></tr><tr><td>$x_5$</td><td>6</td><td>3</td><td>5</td><td>1</td><td>0</td></tr></table></div><p>Which <b>ONE</b> of the following is the correct representation of the clusters produced?</p>",
+     "options": [
+      "<img src=\"images/q42a.png\" alt=\"Dendrogram of x1 to x5: x1 and x2 join; x4 and x5 join, then x3 joins them; then the two groups join\" width=\"459\" height=\"263\" style=\"width:200px\">",
+      "<img src=\"images/q42b.png\" alt=\"Dendrogram of x1 to x5: x1 and x2 join, then x3 joins them; x4 and x5 join; then the two groups join\" width=\"459\" height=\"260\" style=\"width:200px\">",
+      "<img src=\"images/q42c.png\" alt=\"Dendrogram of x1 to x5: x1 and x2 join; x3 and x4 join, then x5 joins them; then the two groups join\" width=\"458\" height=\"262\" style=\"width:200px\">",
+      "<img src=\"images/q42d.png\" alt=\"Dendrogram of x1 to x5: x1 and x2 join; x3 and x4 join; the two groups join; then x5 joins\" width=\"458\" height=\"256\" style=\"width:200px\">"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the two neural networks (NNs) shown in Figures 1 and 2, with <i>ReLU</i> activation $(\\mathit{ReLU}(z) = \\max\\{0, z\\}, \\forall z \\in \\mathbb{R}).$ $\\mathbb{R}$ denotes the set of real numbers. The connections and their corresponding weights are shown in the Figures. The biases at every neuron are set to 0. For what values of $p, q, r$ in Figure 2 are the two NNs equivalent, when $x_1, x_2, x_3$ are positive?</p><p><b>Figure 1</b></p><div class=\"fig\"><img src=\"images/q43a.png\" alt=\"Neural network with inputs x1, x2, x3, a hidden layer of three neurons (weights 1), a hidden layer of two neurons (weights 2) and one output neuron (weights 3)\" width=\"1241\" height=\"399\" style=\"width:447px\"></div><p><b>Figure 2</b></p><div class=\"fig\"><img src=\"images/q43b.png\" alt=\"Neural network with inputs x1, x2, x3 joined to one output neuron by weights p, q, r\" width=\"589\" height=\"375\" style=\"width:212px\"></div>",
+     "options": [
+      "$p = 36, q = 24, r = 24$",
+      "$p = 24, q = 24, r = 36$",
+      "$p = 18, q = 36, r = 24$",
+      "$p = 36, q = 36, r = 36$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider a state space where the start state is number 1. The successor function for the state numbered <i>n</i> returns two states numbered <i>n+1</i> and <i>n+2</i>. Assume that the states in the unexpanded state list are expanded in the ascending order of numbers and the previously expanded states are not added to the unexpanded state list.</p><p>Which <b>ONE</b> of the following statements about breadth-first search (BFS) and depth-first search (DFS) is true, when reaching the goal state number 6?</p>",
+     "options": [
+      "BFS expands more states than DFS.",
+      "DFS expands more states than BFS.",
+      "Both BFS and DFS expand equal number of states.",
+      "Both BFS and DFS do not reach the goal state number 6."
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the following sorting algorithms:</p><div class=\"roman\"><div>(i)</div><div>Bubble sort</div><div>(ii)</div><div>Insertion sort</div><div>(iii)</div><div>Selection sort</div></div><p>Which <b>ONE</b> among the following choices of sorting algorithms sorts the numbers in the array [4, 3, 2, 1, 5] in increasing order after <b>exactly two</b> passes over the array?</p>",
+     "options": [
+      "(i) only",
+      "(iii) only",
+      "(i) and (iii) only",
+      "(ii) and (iii) only"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Given the relational schema $R = (U, V, W, X, Y, Z)$ and the set of functional dependencies:</p><p>$$\\{U \\to V, U \\to W, WX \\to Y, WX \\to Z, V \\to X\\}$$</p><p>Which of the following functional dependencies can be derived from the above set?</p>",
+     "options": [
+      "$VW \\to YZ$",
+      "$WX \\to YZ$",
+      "$VW \\to U$",
+      "$VW \\to Y$"
+     ],
+     "answer": [
+      "A",
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Select all choices that are subspaces of $\\mathbb{R}^3.$</p><p><b>Note</b>: $\\mathbb{R}$ denotes the set of real numbers.</p>",
+     "options": [
+      "$\\left\\{\\mathbf{x} = \\begin{bmatrix}x_1\\\\x_2\\\\x_3\\end{bmatrix} \\in \\mathbb{R}^3:\\ \\ \\mathbf{x} = \\alpha\\begin{bmatrix}1\\\\1\\\\0\\end{bmatrix} + \\beta\\begin{bmatrix}1\\\\0\\\\0\\end{bmatrix}, \\alpha, \\beta \\in \\mathbb{R}\\right\\}$",
+      "$\\left\\{\\mathbf{x} = \\begin{bmatrix}x_1\\\\x_2\\\\x_3\\end{bmatrix} \\in \\mathbb{R}^3:\\ \\ \\mathbf{x} = \\alpha^2\\begin{bmatrix}1\\\\2\\\\0\\end{bmatrix} + \\beta^2\\begin{bmatrix}1\\\\0\\\\1\\end{bmatrix}, \\alpha, \\beta \\in \\mathbb{R}\\right\\}$",
+      "$\\left\\{\\mathbf{x} = \\begin{bmatrix}x_1\\\\x_2\\\\x_3\\end{bmatrix} \\in \\mathbb{R}^3:\\ \\ 5x_1 + 2x_3 = 0, 4x_1 - 2x_2 + 3x_3 = 0\\right\\}$",
+      "$\\left\\{\\mathbf{x} = \\begin{bmatrix}x_1\\\\x_2\\\\x_3\\end{bmatrix} \\in \\mathbb{R}^3:\\ \\ 5x_1 + 2x_3 + 4 = 0\\right\\}$"
+     ],
+     "answer": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Which of the following statements is/are <b>TRUE</b>?</p><p><b>Note</b>: $\\mathbb{R}$ denotes the set of real numbers.</p>",
+     "options": [
+      "There exist $\\boldsymbol{M} \\in \\mathbb{R}^{3\\times 3}, \\boldsymbol{p} \\in \\mathbb{R}^3,$ and $\\boldsymbol{q} \\in \\mathbb{R}^3$ such that $\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{p}$ has a unique solution and $\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{q}$ has infinite solutions.",
+      "There exist $\\boldsymbol{M} \\in \\mathbb{R}^{3\\times 3}, \\boldsymbol{p} \\in \\mathbb{R}^3,$ and $\\boldsymbol{q} \\in \\mathbb{R}^3$ such that $\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{p}$ has no solutions and $\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{q}$ has infinite solutions.",
+      "There exist $\\boldsymbol{M} \\in \\mathbb{R}^{2\\times 3}, \\boldsymbol{p} \\in \\mathbb{R}^2,$ and $\\boldsymbol{q} \\in \\mathbb{R}^2$ such that $\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{p}$ has a unique solution and $\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{q}$ has infinite solutions.",
+      "There exist $\\boldsymbol{M} \\in \\mathbb{R}^{3\\times 2}, \\boldsymbol{p} \\in \\mathbb{R}^3,$ and $\\boldsymbol{q} \\in \\mathbb{R}^3$ such that $\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{p}$ has a unique solution and $\\boldsymbol{M}\\mathbf{x} = \\boldsymbol{q}$ has no solutions."
+     ],
+     "answer": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Let $\\mathbb{R}$ be the set of real numbers, $U$ be a subspace of $\\mathbb{R}^3$ and $\\boldsymbol{M} \\in \\mathbb{R}^{3\\times 3}$ be the matrix corresponding to the projection on to the subspace $U.$</p><p>Which of the following statements is/are <b>TRUE</b>?</p>",
+     "options": [
+      "If $U$ is a 1-dimensional subspace of $\\mathbb{R}^3,$ then the null space of $\\boldsymbol{M}$ is a 1-dimensional subspace.",
+      "If $U$ is a 2-dimensional subspace of $\\mathbb{R}^3,$ then the null space of $\\boldsymbol{M}$ is a 1-dimensional subspace.",
+      "$\\boldsymbol{M}^2 = \\boldsymbol{M}$",
+      "$\\boldsymbol{M}^3 = \\boldsymbol{M}$"
+     ],
+     "answer": [
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider the function $f : \\mathbb{R} \\to \\mathbb{R}$ where $\\mathbb{R}$ is the set of all real numbers.</p><p>$$f(x) = \\frac{x^4}{4} - \\frac{2x^3}{3} - \\frac{3x^2}{2} + 1$$</p><p>Which of the following statements is/are <b>TRUE</b>?</p>",
+     "options": [
+      "$x = 0$ is a local maximum of $f$",
+      "$x = 3$ is a local minimum of $f$",
+      "$x = -1$ is a local maximum of $f$",
+      "$x = 0$ is a local minimum of $f$"
+     ],
+     "answer": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider the directed acyclic graph (DAG) below:</p><div class=\"fig\"><img src=\"images/q51.png\" alt=\"Directed acyclic graph with edges P to Q, R to Q, Q to S, Q to V, S to U and V to T\" width=\"423\" height=\"817\" style=\"width:152px\"></div><p>Which of the following is/are valid vertex orderings that can be obtained from a topological sort of the DAG?</p>",
+     "options": [
+      "P Q R S T U V",
+      "P R Q V S U T",
+      "P Q R S V U T",
+      "P R Q S V T U"
+     ],
+     "answer": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Let $H, I, L,$ and $N$ represent height, number of internal nodes, number of leaf nodes, and the total number of nodes respectively in a rooted binary tree.</p><p>Which of the following statements is/are always <b>TRUE</b>?</p>",
+     "options": [
+      "$L \\leq I + 1$",
+      "$H + 1 \\leq N \\leq 2^{H+1} - 1$",
+      "$H \\leq I \\leq 2^H - 1$",
+      "$H \\leq L \\leq 2^{H-1}$"
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider the following figures representing datasets consisting of two-dimensional features with two classes denoted by circles and squares.</p><div class=\"fig\"><table><tr><td style=\"text-align:left;vertical-align:top;white-space:nowrap\"><span style=\"display:inline-block;width:44px;vertical-align:top\">(i)</span><img src=\"images/q53a.png\" alt=\"Circles near (1,3), (2,3), (1,2); squares near (2,1), (3,1), (2,0)\" width=\"445\" height=\"469\" style=\"width:160px\"></td><td style=\"text-align:left;vertical-align:top;white-space:nowrap\"><span style=\"display:inline-block;width:44px;vertical-align:top\">(ii)</span><img src=\"images/q53b.png\" alt=\"Circle at (2,2); squares at (2,3), (1,2), (3,2), (2,1)\" width=\"436\" height=\"459\" style=\"width:157px\"></td></tr><tr><td style=\"text-align:left;vertical-align:top;white-space:nowrap\"><span style=\"display:inline-block;width:44px;vertical-align:top\">(iii)</span><img src=\"images/q53c.png\" alt=\"Circles at (1,1), (3,3); squares at (1,3), (3,1)\" width=\"443\" height=\"468\" style=\"width:159px\"></td><td style=\"text-align:left;vertical-align:top;white-space:nowrap\"><span style=\"display:inline-block;width:44px;vertical-align:top\">(iv)</span><img src=\"images/q53d.png\" alt=\"Squares near (1,1), (1,2), (2,2.6); circles near (2,0.5), (3,0.6), (3,1.5)\" width=\"459\" height=\"479\" style=\"width:165px\"></td></tr></table></div><p>Which of the following is/are <b>TRUE</b>?</p>",
+     "options": [
+      "(i) is linearly separable.",
+      "(ii) is linearly separable.",
+      "(iii) is linearly separable.",
+      "(iv) is linearly separable."
+     ],
+     "answer": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Let <i>game(ball, rugby)</i> be true if the ball is used in rugby and false otherwise.</p><p>Let <i>shape(ball, round)</i> be true if the ball is round and false otherwise.</p><p>Consider the following logical sentences:</p><p><i>s1: </i>$\\forall$<i>ball</i> $\\neg$ <i>game(ball, rugby)</i> $\\Longrightarrow$<i>shape(ball, round)</i></p><p><i>s2: </i>$\\forall$<i>ball</i> $\\neg$ <i>shape(ball, round)</i> $\\Longrightarrow$<i>game(ball, rugby)</i></p><p><i>s3: </i>$\\forall$<i>ball</i> <i>game(ball, rugby)</i> $\\Longrightarrow$ $\\neg$ <i>shape(ball, round)</i></p><p><i>s4: </i>$\\forall$<i>ball</i> <i>shape(ball, round)</i> $\\Longrightarrow$ $\\neg$ <i>game(ball, rugby)</i></p><p>Which of the following choices is/are logical representations of the assertion,<br><span style=\"display:inline-block;margin:10px 0 0 90px\">“All balls are round except balls used in rugby”?</span></p>",
+     "options": [
+      "$s1 \\wedge s3$",
+      "$s1 \\wedge s2$",
+      "$s2 \\wedge s3$",
+      "$s3 \\wedge s4$"
+     ],
+     "answer": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>An OTT company is maintaining a large disk-based relational database of different movies with the following schema:</p><pre>Movie(<u><i>ID</i></u>, <i>CustomerRating</i>)<br>Genre(<u><i>ID</i></u>, <i>Name</i>)<br>Movie_Genre(<u><i>MovieID</i></u>, <u><i>GenreID</i></u>)</pre><p>Consider the following SQL query on the relation database above:</p><pre>SELECT *<br>FROM Movie, Genre, Movie_Genre<br>WHERE<br>     Movie.<i>CustomerRating</i> &gt; 3.4 AND<br>     Genre.<i>Name</i> = “Comedy” AND<br>     Movie_Genre.<i>MovieID</i> = Movie.<i>ID</i> AND<br>     Movie_Genre.<i>GenreID</i> = Genre.<i>ID;</i></pre><p>This SQL query can be sped up using which of the following indexing options?</p>",
+     "options": [
+      "B<sup>+</sup> tree on all the attributes.",
+      "Hash index on <code>Genre.<i>Name</i></code> and B<sup>+</sup> tree on the remaining attributes.",
+      "Hash index on <code>Movie.<i>CustomerRating</i></code> and B<sup>+</sup> tree on the remaining attributes.",
+      "Hash index on all the attributes."
+     ],
+     "answer": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let $X$ be a random variable uniformly distributed in the interval [1, 3] and $Y$ be a random variable uniformly distributed in the interval [2, 4]. If $X$ and $Y$ are independent of each other, the probability $P(X \\geq Y)$ is ______ (rounded off to <b>three</b> decimal places).</p>",
+     "answer": {
+      "min": 0.125,
+      "max": 0.125
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let $X$ be a random variable exponentially distributed with parameter $\\lambda &gt; 0.$ The probability density function of $X$ is given by:</p><p>$$f_X(x) = \\left\\{\\begin{array}{lc}\\lambda\\, e^{-\\lambda x}, & \\quad x \\geq 0\\\\ 0, & \\quad \\mathit{otherwise}\\end{array}\\right.$$</p><p>If $5E(X) = \\mathit{Var}(X),$ where $E(X)$ and $\\mathit{Var}(X)$ indicate the expectation and variance of $X,$ respectively, the value of $\\lambda$ is ______ (rounded off to <b>one</b> decimal place).</p>",
+     "answer": {
+      "min": 0.2,
+      "max": 0.2
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider two events <i>T</i> and <i>S</i>. Let $\\overline{T}$ denote the complement of the event <i>T</i>. The probability associated with different events are given as follows:</p><p>$$P(\\overline{T}) = 0.6, \\qquad P(S|T) = 0.3, \\qquad P(S|\\overline{T}) = 0.6$$</p><p>Then, $P(T|S)$ is ______ (rounded off to <b>two</b> decimal places).</p>",
+     "answer": {
+      "min": 0.25,
+      "max": 0.25
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider a joint probability density function of two random variables <i>X</i> and <i>Y</i></p><p>$$f_{X,Y}(x, y) = \\left\\{\\begin{array}{rll}2xy, & \\quad 0 &lt; x &lt; 2, & \\quad 0 &lt; y &lt; x\\\\ 0, & \\quad \\text{otherwise}\\end{array}\\right.$$</p><p>Then, $E[Y|X = 1.5]$ is ______.</p>",
+     "answer": "MTA"
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Evaluate the following limit:</p><p>$$\\lim_{x \\to 0} \\frac{\\ln((x^2 + 1) \\cos x)}{x^2} = \\underline{\\hspace{4em}}.$$</p>",
+     "answer": {
+      "min": 0.5,
+      "max": 0.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let $\\boldsymbol{u} = \\begin{bmatrix}1\\\\2\\\\3\\\\4\\\\5\\end{bmatrix}$<b>,</b> and let $\\sigma_1, \\sigma_2, \\sigma_3, \\sigma_4, \\sigma_5$ be the singular values of the matrix</p><p>$\\boldsymbol{M} = \\boldsymbol{u}\\boldsymbol{u^T}$ (where $\\boldsymbol{u^T}$ is the transpose of $\\boldsymbol{u}$). The value of $\\sum_{i=1}^{5} \\sigma_i$ is ______.</p>",
+     "answer": {
+      "min": 55,
+      "max": 55
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Details of ten international cricket games between two teams “Green” and “Blue” are given in Table C. This table consists of matches played on different pitches, across formats along with their winners. The attribute <i>Pitch</i> can take one of two values: spin-friendly (represented as $S$) or pace-friendly (represented as $F$). The attribute <i>Format</i> can take one of two values: one-day match (represented as $O$) or test match (represented as $T$).</p><p>A cricket organization would like to use the information given in Table C to develop a decision-tree model to predict outcomes of future games between these two teams.</p><p>To develop such a model, the computed InformationGain(C, <i>Pitch</i>) with respect to the Target is ______ (rounded off to <b>two</b> decimal places).</p><p><b>Table C</b></p><div class=\"fig\"><table><tr><td>Match<br>Number</td><td>Pitch</td><td>Format</td><td>Winner (Target)</td></tr><tr><td>1</td><td>$S$</td><td>$T$</td><td>Green</td></tr><tr><td>2</td><td>$S$</td><td>$T$</td><td>Blue</td></tr><tr><td>3</td><td>$F$</td><td>$O$</td><td>Blue</td></tr><tr><td>4</td><td>$S$</td><td>$O$</td><td>Blue</td></tr><tr><td>5</td><td>$F$</td><td>$T$</td><td>Green</td></tr><tr><td>6</td><td>$F$</td><td>$O$</td><td>Blue</td></tr><tr><td>7</td><td>$S$</td><td>$O$</td><td>Green</td></tr><tr><td>8</td><td>$F$</td><td>$T$</td><td>Blue</td></tr><tr><td>9</td><td>$F$</td><td>$O$</td><td>Blue</td></tr><tr><td>10</td><td>$S$</td><td>$O$</td><td>Green</td></tr></table></div>",
+     "answer": {
+      "min": 0.12,
+      "max": 0.13
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Given the two-dimensional dataset consisting of 5 data points from two classes (circles and squares) and assume that the Euclidean distance is used to measure the distance between two points. The minimum odd value of <i>k</i> in <i>k</i>-nearest neighbor algorithm for which the diamond (◊) shaped data point is assigned the label square is ______.</p><div class=\"fig\"><img src=\"images/q63.png\" alt=\"Grid with circles at (1,1) and (1,2), squares at (2,3), (3,3) and (3,2), and a diamond at (2,1)\" width=\"611\" height=\"646\" style=\"width:300px\"></div>",
+     "answer": {
+      "min": 5,
+      "max": 5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Given the following Bayesian Network consisting of four Bernoulli random variables and the associated conditional probability tables:</p><div class=\"fig\"><img src=\"images/q64.png\" alt=\"Bayesian network with edges U to V, U to W, V to Z and W to Z\" width=\"286\" height=\"377\" style=\"width:150px\"></div><div class=\"fig\"><table><tr><td></td><td>$P(\\cdot)$</td></tr><tr><td>$U = 0$</td><td>0.5</td></tr><tr><td>$U = 1$</td><td>0.5</td></tr></table><table><tr><td></td><td>$P(V = 0|\\,\\cdot)$</td><td>$P(V = 1|\\,\\cdot)$</td></tr><tr><td>$U = 0$</td><td>0.5</td><td>0.5</td></tr><tr><td>$U = 1$</td><td>0.5</td><td>0.5</td></tr></table><table><tr><td></td><td>$P(W = 0|\\,\\cdot)$</td><td>$P(W = 1|\\,\\cdot)$</td></tr><tr><td>$U = 0$</td><td>1</td><td>0</td></tr><tr><td>$U = 1$</td><td>0</td><td>1</td></tr></table><table><tr><td></td><td></td><td>$P(Z = 0|\\,\\cdot)$</td><td>$P(Z = 1|\\,\\cdot)$</td></tr><tr><td>$V = 0$</td><td>$W = 0$</td><td>0.5</td><td>0.5</td></tr><tr><td>$V = 0$</td><td>$W = 1$</td><td>1</td><td>0</td></tr><tr><td>$V = 1$</td><td>$W = 0$</td><td>1</td><td>0</td></tr><tr><td>$V = 1$</td><td>$W = 1$</td><td>0.5</td><td>0.5</td></tr></table></div><p>The value of $P(U = 1, V = 1, W = 1, Z = 1) =$ ______ (rounded off to <b>three</b> decimal places).</p>",
+     "answer": {
+      "min": 0.125,
+      "max": 0.125
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Two fair coins are tossed independently. <i>X</i> is a random variable that takes a value of 1 if both tosses are heads and 0 otherwise. <i>Y</i> is a random variable that takes a value of 1 if at least one of the tosses is heads and 0 otherwise.</p><p>The value of the covariance of <i>X</i> and <i>Y</i> is ______ (rounded off to <b>three</b> decimal places).</p>",
+     "answer": {
+      "min": 0.062,
+      "max": 0.063
+     }
+    }
+   ]
+  }
+ ]
+}

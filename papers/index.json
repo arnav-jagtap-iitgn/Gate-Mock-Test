@@ -38,5 +38,15 @@
     "durationMinutes": 180,
     "questions": 65,
     "marks": 100
+  },
+  {
+    "id": "da-2024",
+    "label": "DA-2024",
+    "year": 2024,
+    "title": "GATE 2024 Mock Test: DA-2024",
+    "subject": "Data Science and Artificial Intelligence (DA)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
   }
 ]
