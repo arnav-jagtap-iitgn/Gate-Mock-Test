@@ -21,7 +21,7 @@ A practice website for the GATE exam that follows the look and flow of the offic
 | EC-2026 | Electronics and Communication Engineering | 65 | 100 |
 | EC-2025 | Electronics and Communication Engineering | 65 | 100 |
 
-Questions and answer keys are taken from the official GATE papers. Diagrams in the EC papers are redrawn and may differ slightly in style from the originals. Attempts and results are saved only in your own browser, unless you choose "Publish result" on the scorecard, which also saves your score and analysis with the site owner.
+Questions and answer keys are taken from the official GATE papers. Diagrams are the original figures from those papers. Attempts and results are saved only in your own browser, unless you choose "Publish result" on the scorecard, which also saves your score and analysis with the site owner.
 
 ## Report a problem
 
@@ -84,7 +84,7 @@ Special answer keys: `"MTA"` gives marks to all. An MCQ list such as `["A", "C"]
 ### Converting a question paper PDF
 
 - Copy question text exactly, and take answers from the official final answer key, including ranges and MTA entries. Do not guess a missing key.
-- Put each figure in `images/`, either cropped from the PDF or redrawn as SVG. Typeset equations as LaTeX rather than as pictures.
+- Put each figure in `images/`. Use the original from the PDF without its watermark, and redraw it as SVG only if that is not possible. Typeset equations as LaTeX rather than as pictures.
 - Compare every converted question with the PDF page afterwards. The build script catches format errors, not wrong text or wrong keys.
 
 ## Code
