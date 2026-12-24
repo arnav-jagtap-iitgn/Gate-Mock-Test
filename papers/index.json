@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sample",
+    "title": "GATE 2027 Sample Mock Test",
+    "subject": "Sample Paper (placeholder text)",
+    "durationMinutes": 180,
+    "questions": 10,
+    "marks": 15
+  }
+]

@@ -1,0 +1,32 @@
+/* Test list and attempt history. */
+(async function () {
+  'use strict';
+  const { esc, store } = App;
+  const $ = (id) => document.getElementById(id);
+
+  $('name').value = store.name();
+  $('name').addEventListener('input', (e) => store.setName(e.target.value.trim()));
+
+  function drawHistory() {
+    const rs = store.results();
+    $('history').innerHTML = rs.length ? '<div class="card scroll-x"><table class="grid"><thead><tr><th class="l">Test</th><th>Submitted</th><th>Score</th><th></th></tr></thead><tbody>' +
+      rs.map((r) => '<tr><td class="l">' + esc(r.title) + '</td><td>' + esc(new Date(r.submittedAt).toLocaleString()) + '</td><td><b>' + Scoring.fmt(r.score) + ' / ' + Scoring.fmt(r.max) + '</b></td><td><a class="btn" href="result.html?attempt=' + r.id + '">Review</a> <button type="button" class="btn" data-del="' + r.id + '">Delete</button></td></tr>').join('') + '</tbody></table></div>'
+      : '<p class="muted">Finished tests appear here. They are stored in this browser only.</p>';
+  }
+  $('history').onclick = async (e) => {
+    const id = e.target.dataset.del;
+    if (!id) return;
+    const v = await App.dialog('Delete attempt', '<p>Delete this attempt permanently?</p>', [{ label: 'Delete', value: 'yes', primary: true }, { label: 'Cancel', value: 'no' }]);
+    if (v === 'yes') { store.setResults(store.results().filter((r) => r.id !== id)); drawHistory(); }
+  };
+  drawHistory();
+
+  try {
+    const papers = await App.loadIndex();
+    $('papers').innerHTML = papers.map(function (p) {
+      const open = store.active(p.id);
+      return '<div class="card paper"><h3>' + esc(p.title) + '</h3><p>' + esc(p.subject) + '</p><p class="muted">' + p.questions + ' questions, ' + p.marks + ' marks, ' + p.durationMinutes + ' minutes</p>' +
+        (open ? '<a class="btn btn-primary" href="exam.html?paper=' + p.id + '">Resume test</a>' : '<a class="btn btn-primary" href="instructions.html?paper=' + p.id + '">Start test</a>') + '</div>';
+    }).join('');
+  } catch (e) { App.fatal(e); }
+})();
