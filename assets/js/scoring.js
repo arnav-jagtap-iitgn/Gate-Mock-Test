@@ -22,10 +22,16 @@
     });
   }
 
+  /** MSQ keys are a list of letters, or a list of such lists when the key accepts more than one answer. */
+  function msqKeys(answer) {
+    return Array.isArray(answer[0]) ? answer : [answer];
+  }
+
   function isCorrect(q, a) {
     if (q.type === 'MCQ') return [].concat(q.answer).includes(a);
     if (q.type === 'MSQ') {
-      return a.slice().sort().join() === q.answer.slice().sort().join();
+      const mine = a.slice().sort().join();
+      return msqKeys(q.answer).some(function (k) { return k.slice().sort().join() === mine; });
     }
     const v = Number(a);
     return natRanges(q.answer).some(function (r) { return v >= r.min - EPS && v <= r.max + EPS; });
@@ -85,13 +91,13 @@
   function answerLabel(q) {
     if (q.answer === 'MTA') return 'Marks to all';
     if (q.type === 'MCQ') return [].concat(q.answer).join(' or ');
-    if (q.type === 'MSQ') return q.answer.slice().sort().join(', ');
+    if (q.type === 'MSQ') return msqKeys(q.answer).map(function (k) { return k.slice().sort().join(', '); }).join(' or ');
     return natRanges(q.answer).map(function (r) {
       return r.min === r.max ? String(r.min) : r.min + ' to ' + r.max;
     }).join(' or ');
   }
 
-  const api = { LETTERS, negativeMarks, negativeLabel, isEmpty, scoreQuestion, scorePaper, fmt, answerLabel, natRanges };
+  const api = { LETTERS, negativeMarks, negativeLabel, isEmpty, scoreQuestion, scorePaper, fmt, answerLabel, natRanges, msqKeys };
   root.Scoring = api;
   if (typeof module !== 'undefined') module.exports = api;
 })(globalThis);

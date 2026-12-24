@@ -42,7 +42,7 @@
   const LABEL = { correct: 'Correct', wrong: 'Wrong', skipped: 'Not attempted', bonus: 'Marks to all' };
 
   function optionRows(it) {
-    const q = it.question, key = q.answer === 'MTA' ? [] : [].concat(q.answer), mine = [].concat(it.answer || []);
+    const q = it.question, key = q.answer === 'MTA' ? [] : [].concat(q.answer).flat(), mine = [].concat(it.answer || []);
     return '<div class="options review">' + q.options.map(function (o, i) {
       const l = S.LETTERS[i], right = key.includes(l), chosen = mine.includes(l);
       const cls = right ? 'right' : chosen && q.answer !== 'MTA' ? 'wrong' : '';

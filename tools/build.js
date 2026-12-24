@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const katex = require('../assets/vendor/katex/katex.min.js');
-const { LETTERS, natRanges, fmt } = require('../assets/js/scoring.js');
+const { LETTERS, natRanges, msqKeys, fmt } = require('../assets/js/scoring.js');
 
 const ROOT = path.join(__dirname, '..', 'papers');
 const errors = [], warnings = [], index = [];
@@ -51,7 +51,8 @@ function checkQuestion(q, where, dir, paper) {
   } else {
     if (q.type === 'MSQ' && !Array.isArray(q.answer)) errors.push(where + ': MSQ answer must be a list, e.g. ["A", "C"]');
     const valid = LETTERS.slice(0, q.options.length);
-    const key = [].concat(q.answer === undefined ? [] : q.answer);
+    const key = q.answer === undefined ? [] : [].concat(q.answer).flat();
+    if (q.type === 'MSQ' && Array.isArray(q.answer) && !msqKeys(q.answer).every((k) => Array.isArray(k) && k.length)) errors.push(where + ': alternative MSQ answers must each be a list, e.g. [["A", "D"], ["A", "C", "D"]]');
     if (!key.length || !key.every((l) => typeof l === 'string' && l.length === 1 && valid.includes(l))) errors.push(where + ': answer must use letters ' + valid[0] + ' to ' + valid.slice(-1));
   }
 }
@@ -84,6 +85,7 @@ if (errors.length) {
   console.error(errors.length + ' error(s). papers/index.json was not changed.');
   process.exit(1);
 }
-index.sort((a, b) => b.year - a.year || a.label.localeCompare(b.label));
+// Order of the "Select paper" list: by subject code, newest year first.
+index.sort((a, b) => a.label.slice(0, -5).localeCompare(b.label.slice(0, -5)) || b.year - a.year);
 fs.writeFileSync(path.join(ROOT, 'index.json'), JSON.stringify(index, null, 2) + '\n');
 console.log('OK: ' + index.length + ' paper(s) listed in papers/index.json');
