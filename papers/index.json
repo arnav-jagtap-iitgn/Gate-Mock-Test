@@ -78,5 +78,15 @@
     "durationMinutes": 180,
     "questions": 65,
     "marks": 100
+  },
+  {
+    "id": "ec-2021",
+    "label": "EC-2021",
+    "year": 2021,
+    "title": "GATE 2021 Mock Test: EC-2021",
+    "subject": "Electronics and Communication Engineering (EC)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
   }
 ]

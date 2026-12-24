@@ -25,6 +25,7 @@ A practice website for the GATE exam that follows the look and flow of the offic
 | EC-2024 | Electronics and Communication Engineering | 65 | 100 |
 | EC-2023 | Electronics and Communication Engineering | 65 | 100 |
 | EC-2022 | Electronics and Communication Engineering | 65 | 100 |
+| EC-2021 | Electronics and Communication Engineering | 65 | 100 |
 
 Questions and answer keys are taken from the official GATE papers. Diagrams are the original figures from those papers. Attempts and results are saved only in your own browser, unless you choose "Publish result" on the scorecard, which also saves your score and analysis with the site owner.
 

@@ -1,0 +1,712 @@
+{
+ "id": "ec-2021",
+ "code": "EC",
+ "year": 2021,
+ "title": "GATE 2021 Mock Test: EC-2021",
+ "subject": "Electronics and Communication Engineering (EC)",
+ "durationMinutes": 180,
+ "sections": [
+  {
+   "name": "General Aptitude",
+   "firstNumber": 1,
+   "questions": [
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The current population of a city is 11,02,500. If it has been increasing at the rate of 5% per annum, what was its population 2 years ago?</p>",
+     "options": [
+      "9,92,500",
+      "9,95,006",
+      "10,00,000",
+      "12,51,506"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>$p$ and $q$ are positive integers and $\\dfrac{p}{q} + \\dfrac{q}{p} = 3,$</p><p>then, $\\dfrac{p^2}{q^2} + \\dfrac{q^2}{p^2} =$</p>",
+     "options": [
+      "3",
+      "7",
+      "9",
+      "11"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<div class=\"fig\"><img src=\"images/q3.png\" alt=\"Six shaded squares placed on a grid around a vertical dashed line P-Q\" width=\"240\" height=\"392\" style=\"width:173px\"></div><p>The least number of squares that must be added so that the line P-Q becomes the line of symmetry is ________</p>",
+     "options": [
+      "4",
+      "3",
+      "6",
+      "7"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p><i>Nostalgia</i> is to <i>anticipation</i> as _______ is to ________</p><p>Which one of the following options maintains a similar logical relation in the above sentence?</p>",
+     "options": [
+      "Present, past",
+      "Future, past",
+      "Past, future",
+      "Future, present"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider the following sentences:</p><div class=\"roman\"><div>(i)</div><div>I woke up from sleep.</div><div>(ii)</div><div>I woked up from sleep.</div><div>(iii)</div><div>I was woken up from sleep.</div><div>(iv)</div><div>I was wokened up from sleep.</div></div><p>Which of the above sentences are grammatically CORRECT?</p>",
+     "options": [
+      "(i) and (ii)",
+      "(i) and (iii)",
+      "(ii) and (iii)",
+      "(i) and (iv)"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Given below are two statements and two conclusions.</p><p>Statement 1: All purple are green.</p><p>Statement 2: All black are green.</p><p>Conclusion I: Some black are purple.</p><p>Conclusion II: No black is purple.</p><p>Based on the above statements and conclusions, which one of the following options is logically CORRECT?</p>",
+     "options": [
+      "Only conclusion I is correct.",
+      "Only conclusion II is correct.",
+      "Either conclusion I or II is correct.",
+      "Both conclusion I and II are correct."
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Computers are ubiquitous. They are used to improve efficiency in almost all fields from agriculture to space exploration. Artificial intelligence (AI) is currently a hot topic. AI enables computers to learn, given enough training data. For humans, sitting in front of a computer for long hours can lead to health issues.</p><p>Which of the following can be deduced from the above passage?</p><div class=\"roman\"><div>(i)</div><div>Nowadays, computers are present in almost all places.</div><div>(ii)</div><div>Computers cannot be used for solving problems in engineering.</div><div>(iii)</div><div>For humans, there are both positive and negative effects of using computers.</div><div>(iv)</div><div>Artificial intelligence can be done without data.</div></div>",
+     "options": [
+      "(ii) and (iii)",
+      "(ii) and (iv)",
+      "(i), (iii) and (iv)",
+      "(i) and (iii)"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider a square sheet of side 1 unit. In the first step, it is cut along the main diagonal to get two triangles. In the next step, one of the cut triangles is revolved about its short edge to form a solid cone. The volume of the resulting cone, in cubic units, is ________</p>",
+     "options": [
+      "$\\dfrac{\\pi}{3}$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{3\\pi}{2}$",
+      "$3\\pi$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<div class=\"fig\"><img src=\"images/q9.png\" alt=\"Horizontal bar chart of minutes spent exercising by students Y and X. Sunday 65, 55; Saturday 50, 60; Friday 35, 20; Thursday 55, 60; Wednesday 50, 60; Tuesday 65, 55; Monday 70, 45\" width=\"747\" height=\"545\" style=\"width:538px\"></div><p>The number of minutes spent by two students, X and Y, exercising every day in a given week are shown in the bar chart above.</p><p>The number of days in the given week in which one of the students spent a minimum of 10% more than the other student, on a given day, is</p>",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<div class=\"fig\"><img src=\"images/q10.png\" alt=\"Equilateral triangle with its three corners cut off by dashed lines, leaving a shaded regular hexagon\" width=\"340\" height=\"342\" style=\"width:245px\"></div><p>Corners are cut from an equilateral triangle to produce a regular convex hexagon as shown in the figure above.</p><p>The ratio of the area of the regular convex hexagon to the area of the original equilateral triangle is</p>",
+     "options": [
+      "2 : 3",
+      "3 : 4",
+      "4 : 5",
+      "5 : 6"
+     ],
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "name": "Electronics and Communication Engineering (EC)",
+   "firstNumber": 11,
+   "questions": [
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The vector function $\\mathbf{F}\\,(\\mathbf{r}) = -x\\,\\hat{\\imath} + y\\,\\hat{\\jmath}$ is defined over a circular arc $C$ shown in the figure.</p><div class=\"fig\"><img src=\"images/q11.png\" alt=\"Circular arc C of radius 1 from the i axis up to an angle of 45 degrees, traversed counter-clockwise\" width=\"275\" height=\"263\" style=\"width:198px\"></div><p>The line integral of $\\int_C \\mathbf{F}\\,(\\mathbf{r}).\\,d\\mathbf{r}$ is</p>",
+     "options": [
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{6}$",
+      "$\\dfrac{1}{3}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider the differential equation given below.</p><p>$$\\frac{dy}{dx} + \\frac{x}{1 - x^2}\\,y = x\\sqrt{y}$$</p><p>The integrating factor of the differential equation is</p>",
+     "options": [
+      "$(1 - x^2)^{-{}^{\\scriptstyle 3}/{}_{\\scriptstyle 4}}$",
+      "$(1 - x^2)^{-{}^{\\scriptstyle 1}/{}_{\\scriptstyle 4}}$",
+      "$(1 - x^2)^{-{}^{\\scriptstyle 3}/{}_{\\scriptstyle 2}}$",
+      "$(1 - x^2)^{-{}^{\\scriptstyle 1}/{}_{\\scriptstyle 2}}$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Two continuous random variables $X$ and $Y$ are related as</p><p>$$Y = 2X + 3$$</p><p>Let $\\sigma_X^2$ and $\\sigma_Y^2$ denote the variances of $X$ and $Y,$ respectively. The variances are related as</p>",
+     "options": [
+      "$\\sigma_Y^2 = 2\\,\\sigma_X^2$",
+      "$\\sigma_Y^2 = 4\\,\\sigma_X^2$",
+      "$\\sigma_Y^2 = 5\\,\\sigma_X^2$",
+      "$\\sigma_Y^2 = 25\\,\\sigma_X^2$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider a real-valued base-band signal $x(t),$ band limited to 10 kHz. The Nyquist rate for the signal $y(t) = x(t)\\,x\\left(1 + \\frac{t}{2}\\right)$ is</p>",
+     "options": [
+      "15 kHz",
+      "30 kHz",
+      "60 kHz",
+      "20 kHz"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider two 16-point sequences $x[n]$ and $h[n].$ Let the linear convolution of $x[n]$ and $h[n]$ be denoted by $y[n],$ while $z[n]$ denotes the 16-point inverse discrete Fourier transform (IDFT) of the product of the 16-point DFTs of $x[n]$ and $h[n].$ The value(s) of $k$ for which $z[k] = y[k]$ is/are</p>",
+     "options": [
+      "$k = 0, 1, 2, \\ldots, 15$",
+      "$k = 0$",
+      "$k = 15$",
+      "$k = 0$ and $k = 15$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>A bar of silicon is doped with boron concentration of $10^{16}\\ \\mathrm{cm}^{-3}$ and assumed to be fully ionized. It is exposed to light such that electron-hole pairs are generated throughout the volume of the bar at the rate of $10^{20}\\ \\mathrm{cm}^{-3}\\mathrm{s}^{-1}.$ If the recombination lifetime is 100 μs, intrinsic carrier concentration of silicon is $10^{10}\\ \\mathrm{cm}^{-3}$ and assuming 100% ionization of boron, then the approximate product of steady-state electron and hole concentrations due to this light exposure is</p>",
+     "options": [
+      "$10^{20}\\ \\mathrm{cm}^{-6}$",
+      "$2 \\times 10^{20}\\ \\mathrm{cm}^{-6}$",
+      "$10^{32}\\ \\mathrm{cm}^{-6}$",
+      "$2 \\times 10^{32}\\ \\mathrm{cm}^{-6}$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The energy band diagram of a p-type semiconductor bar of length L under equilibrium condition (<i>i.e.</i>, the Fermi energy level $E_{\\mathrm{F}}$ is constant) is shown in the figure. The valance band $E_{\\mathrm{V}}$ is sloped since doping is non-uniform along the bar. The difference between the energy levels of the valence band at the two edges of the bar is $\\Delta.$</p><div class=\"fig\"><img src=\"images/q17.png\" alt=\"p-type bar with a constant dashed Fermi level EF and a valence band EV rising linearly by Δ from z = 0 to z = L\" width=\"442\" height=\"329\" style=\"width:318px\"></div><p>If the charge of an electron is q, then the magnitude of the electric field developed inside this semiconductor bar is</p>",
+     "options": [
+      "$\\dfrac{\\Delta}{\\mathrm{qL}}$",
+      "$\\dfrac{2\\Delta}{\\mathrm{qL}}$",
+      "$\\dfrac{\\Delta}{\\mathrm{2qL}}$",
+      "$\\dfrac{3\\Delta}{\\mathrm{2qL}}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>In the circuit shown in the figure, the transistors $M_1$ and $M_2$ are operating in saturation. The channel length modulation coefficients of both the transistors are non-zero. The transconductance of the MOSFETs $M_1$ and $M_2$ are $g_{m1}$ and $g_{m2},$ respectively, and the internal resistance of the MOSFETs $M_1$ and $M_2$ are $r_{01}$ and $r_{02},$ respectively.</p><div class=\"fig\"><img src=\"images/q18.png\" alt=\"PMOS M2 from VDD with gate Vin, drain at Vout; PMOS M1 with source at Vout, gate and drain grounded\" width=\"263\" height=\"359\" style=\"width:189px\"></div><p>Ignoring the body effect, the ac small signal voltage gain $(\\partial V_{out}/\\partial V_{in})$ of the circuit is</p>",
+     "options": [
+      "$-g_{m2}\\,(\\,r_{01}||r_{02}\\,)$",
+      "$-g_{m2}\\left(\\dfrac{1}{g_{m1}}||r_{02}\\right)$",
+      "$-g_{m1}\\left(\\dfrac{1}{g_{m2}}\\,||r_{01}||r_{02}\\right)$",
+      "$-g_{m2}\\left(\\dfrac{1}{g_{m1}}||r_{01}||r_{02}\\right)$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>For the circuit with an ideal OPAMP shown in the figure, $\\mathrm{V_{REF}}$ is fixed.</p><div class=\"fig\"><img src=\"images/q19.png\" alt=\"Op-amp circuit: VIN through RIN to the inverting input with feedback RF; VREF through R1 to the non-inverting input with R2 to ground; output VOUT across RL = 100 Ω; supplies +12 V and -12 V\" width=\"575\" height=\"396\" style=\"width:414px\"></div><p>If $\\mathrm{V_{OUT}}$ = 1 volt for $\\mathrm{V_{IN}}$ = 0.1 volt and $\\mathrm{V_{OUT}}$ = 6 volt for $\\mathrm{V_{IN}}$ = 1 volt, where $\\mathrm{V_{OUT}}$ is measured across $\\mathrm{R_L}$ connected at the output of this OPAMP, the value of $\\mathrm{R_F/R_{IN}}$ is</p>",
+     "options": [
+      "3.285",
+      "2.860",
+      "3.825",
+      "5.555"
+     ],
+     "answer": "MTA"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider the circuit with an ideal OPAMP shown in the figure.</p><div class=\"fig\"><img src=\"images/q20.png\" alt=\"Op-amp circuit: VIN through R and VREF (negative terminal up) through R both to the inverting input, feedback RF, non-inverting input grounded, supplies +VCC and -VCC, output VOUT\" width=\"463\" height=\"301\" style=\"width:333px\"></div><p>Assuming $|\\mathrm{V_{IN}}| \\ll |\\mathrm{V_{CC}}|$ and $|\\mathrm{V_{REF}}| \\ll |\\mathrm{V_{CC}}|,$ the condition at which $\\mathrm{V_{OUT}}$ equals to zero is</p>",
+     "options": [
+      "$\\mathrm{V_{IN}} = \\mathrm{V_{REF}}$",
+      "$\\mathrm{V_{IN}} = 0.5\\,\\mathrm{V_{REF}}$",
+      "$\\mathrm{V_{IN}} = 2\\,\\mathrm{V_{REF}}$",
+      "$\\mathrm{V_{IN}} = 2 + \\mathrm{V_{REF}}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>If $(1235)_x = (3033)_y,$ where $x$ and $y$ indicate the bases of the corresponding numbers, then</p>",
+     "options": [
+      "$x = 7$ and $y = 5$",
+      "$x = 8$ and $y = 6$",
+      "$x = 6$ and $y = 4$",
+      "$x = 9$ and $y = 7$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Addressing of a $32\\mathrm{K} \\times 16$ memory is realized using a single decoder. The minimum number of AND gates required for the decoder is</p>",
+     "options": [
+      "$2^{8}$",
+      "$2^{32}$",
+      "$2^{15}$",
+      "$2^{19}$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The block diagram of a feedback control system is shown in the figure.</p><div class=\"fig\"><img src=\"images/q23.png\" alt=\"Block diagram: X(s) into a summing junction with negative feedback from H; its output drives G1 and G2; the G1 output feeds H and adds to the G2 output to give Y(s)\" width=\"544\" height=\"338\" style=\"width:392px\"></div><p>The transfer function $\\frac{Y(s)}{X(s)}$ of the system is</p>",
+     "options": [
+      "$\\dfrac{G_1 + G_2 + G_1G_2H}{1 + G_1H}$",
+      "$\\dfrac{G_1 + G_2}{1 + G_1H + G_2H}$",
+      "$\\dfrac{G_1 + G_2}{1 + G_1H}$",
+      "$\\dfrac{G_1 + G_2 + G_1G_2H}{1 + G_1H + G_2H}$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The complete Nyquist plot of the open-loop transfer function $G(s)H(s)$ of a feedback control system is shown in the figure.</p><div class=\"fig\"><img src=\"images/q24.png\" alt=\"Nyquist plot in the G(s)H(s)-plane: a large outer circle and three smaller loops on the real axis; the point (−1, j0) lies inside the second loop\" width=\"599\" height=\"454\" style=\"width:431px\"></div><p>If $G(s)H(s)$ has one zero in the right-half of the $s$-plane, the number of poles that the closed-loop system will have in the right-half of the $s$-plane is</p>",
+     "options": [
+      "0",
+      "1",
+      "4",
+      "3"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider a rectangular coordinate system $(x, y, z)$ with unit vectors $\\mathbf{a}_x,$ $\\mathbf{a}_y,$ and $\\mathbf{a}_z.$ A plane wave traveling in the region $z \\geq 0$ with electric field vector $\\mathbf{E} = 10\\cos(2 \\times 10^8t + \\beta z)\\mathbf{a}_y$ is incident normally on the plane at $z = 0,$ where $\\beta$ is the phase constant. The region $z \\geq 0$ is in free space and the region $z &lt; 0$ is filled with a lossless medium (permittivity $\\varepsilon = \\varepsilon_0,$ permeability $\\mu = 4\\mu_0,$ where $\\varepsilon_0 = 8.85 \\times 10^{-12}$ F/m and $\\mu_0 = 4\\pi \\times 10^{-7}$ H/m). The value of the reflection coefficient is</p>",
+     "options": [
+      "$\\dfrac{1}{3}$",
+      "$\\dfrac{3}{5}$",
+      "$\\dfrac{2}{5}$",
+      "$\\dfrac{2}{3}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>If the vectors $(1.0,\\ -1.0,\\ 2.0),$ $(7.0,\\ 3.0,\\ x)$ and $(2.0,\\ 3.0,\\ 1.0)$ in $\\mathbb{R}^3$ are linearly dependent, the value of $x$ is __________</p>",
+     "answer": {
+      "min": 8,
+      "max": 8
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider the vector field $\\mathbf{F} = \\mathbf{a}_x(4y - c_1z) + \\mathbf{a}_y(4x + 2z) + \\mathbf{a}_z(2y + z)$ in a rectangular coordinate system $(x, y, z)$ with unit vectors $\\mathbf{a}_x,$ $\\mathbf{a}_y,$ and $\\mathbf{a}_z.$ If the field $\\mathbf{F}$ is irrotational (conservative), then the constant $c_1$ (<i>in integer</i>) is __________</p>",
+     "answer": {
+      "min": 0,
+      "max": 0
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider the circuit shown in the figure.</p><div class=\"fig\"><img src=\"images/q28.png\" alt=\"Bridge circuit: 3 Ω from P to the top node, 6 Ω from P to the bottom node, 7 Ω from P to Q, 2 Ω from the top node to Q, 2 Ω from the bottom node to Q, the top and bottom nodes joined by a wire, and a 5 A source from Q to the top node\" width=\"362\" height=\"289\" style=\"width:261px\"></div><p>The current <i>I</i> flowing through the 7 Ω resistor between P and Q (<i>rounded off to one decimal place</i>) is __________ A.</p>",
+     "answer": {
+      "min": 0.5,
+      "max": 0.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider the circuit shown in the figure.</p><div class=\"fig\"><img src=\"images/q29.png\" alt=\"Circuit with a 6 mA current source, 4 V source in series with 1 kΩ, 1 kΩ carrying v0, 1 kΩ and a 2 mA current source\" width=\"470\" height=\"311\" style=\"width:338px\"></div><p>The value of $v_0$ (<i>rounded off to one decimal place</i>) is __________ V.</p>",
+     "answer": {
+      "min": 1,
+      "max": 1
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>An 8-bit unipolar (all analog output values are positive) digital-to-analog converter (DAC) has a full-scale voltage range from 0 V to 7.68 V. If the digital input code is 10010110 (the leftmost bit is MSB), then the analog output voltage of the DAC (<i>rounded off to one decimal place</i>) is __________ V.</p>",
+     "answer": {
+      "min": 4.5,
+      "max": 4.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>The autocorrelation function $R_X(\\tau)$ of a wide-sense stationary random process $X(t)$ is shown in the figure.</p><div class=\"fig\"><img src=\"images/q31.png\" alt=\"Triangular autocorrelation function with peak 2 at τ = 0, falling to zero at τ = −2 and τ = 2\" width=\"351\" height=\"201\" style=\"width:253px\"></div><p>The average power of $X(t)$ is __________</p>",
+     "answer": {
+      "min": 2,
+      "max": 2
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider a carrier signal which is amplitude modulated by a single-tone sinusoidal message signal with a modulation index of 50%. If the carrier and one of the sidebands are suppressed in the modulated signal, the percentage of power saved (<i>rounded off to one decimal place</i>) is __________</p>",
+     "answer": {
+      "min": 94.2,
+      "max": 94.6
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>A speech signal, band limited to 4 kHz, is sampled at 1.25 times the Nyquist rate. The speech samples, assumed to be statistically independent and uniformly distributed in the range −5 V to +5 V, are subsequently quantized in an 8-bit uniform quantizer and then transmitted over a voice-grade AWGN telephone channel. If the ratio of transmitted signal power to channel noise power is 26 dB, the minimum channel bandwidth required to ensure reliable transmission of the signal with arbitrarily small probability of transmission error (<i>rounded off to two decimal places</i>) is __________ kHz.</p>",
+     "answer": {
+      "min": 9.24,
+      "max": 9.28
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>A 4 kHz sinusoidal message signal having amplitude 4 V is fed to a delta modulator (DM) operating at a sampling rate of 32 kHz. The minimum step size required to avoid slope overload noise in the DM (<i>rounded off to two decimal places</i>) is __________ V.</p>",
+     "answer": {
+      "min": 2.8,
+      "max": 3.2
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>The refractive indices of the core and cladding of an optical fiber are 1.50 and 1.48, respectively. The critical propagation angle, which is defined as the maximum angle that the light beam makes with the axis of the optical fiber to achieve the total internal reflection, (<i>rounded off to two decimal places</i>) is __________ degree.</p>",
+     "answer": {
+      "min": 9.3,
+      "max": 9.44
+     }
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the integral</p><p>$$\\oint_C \\frac{\\sin(x)}{x^2(x^2 + 4)}\\,dx$$</p><p>where $C$ is a counter-clockwise oriented circle defined as $|x - i| = 2.$ The value of the integral is</p>",
+     "options": [
+      "$-\\dfrac{\\pi}{8}\\,\\sin(2i)$",
+      "$\\dfrac{\\pi}{8}\\,\\sin(2i)$",
+      "$-\\dfrac{\\pi}{4}\\,\\sin(2i)$",
+      "$\\dfrac{\\pi}{4}\\,\\sin(2i)$"
+     ],
+     "answer": "MTA"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A box contains the following three coins.</p><div class=\"roman\"><div>I.</div><div>A fair coin with head on one face and tail on the other face.</div><div>II.</div><div>A coin with heads on both the faces.</div><div>III.</div><div>A coin with tails on both the faces.</div></div><p>A coin is picked randomly from the box and tossed. Out of the two remaining coins in the box, one coin is then picked randomly and tossed. If the first toss results in a head, the probability of getting a head in the second toss is</p>",
+     "options": [
+      "$\\dfrac{2}{5}$",
+      "$\\dfrac{1}{3}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{2}{3}$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The switch in the circuit in the figure is in position P for a long time and then moved to position Q at time $t = 0.$</p><div class=\"fig\"><img src=\"images/q38.png\" alt=\"20 V source with 20 kΩ across it, 5 kΩ to switch position P; Q is grounded; the switch arm connects through 5 kΩ to a 1 mF capacitor v(t) in parallel with 10 kΩ in series with 0.1 mH\" width=\"631\" height=\"242\" style=\"width:454px\"></div><p>The value of $\\frac{dv(t)}{dt}$ at $t = 0^+$ is</p>",
+     "options": [
+      "0 V/s",
+      "3 V/s",
+      "−3 V/s",
+      "−5 V/s"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the two-port network shown in the figure.</p><div class=\"fig\"><img src=\"images/q39.png\" alt=\"Two-port network: 1 Ω and a dependent current source 3V2 across port 1, 1 Ω between the ports, 1 Ω across port 2\" width=\"644\" height=\"243\" style=\"width:464px\"></div><p>The admittance parameters, in siemens, are</p>",
+     "options": [
+      "$y_{11} = 2,\\ \\ y_{12} = -4,\\ \\ y_{21} = -4,\\ \\ y_{22} = 2$",
+      "$y_{11} = 1,\\ \\ y_{12} = -2,\\ \\ y_{21} = -1,\\ \\ y_{22} = 3$",
+      "$y_{11} = 2,\\ \\ y_{12} = -4,\\ \\ y_{21} = -1,\\ \\ y_{22} = 2$",
+      "$y_{11} = 2,\\ \\ y_{12} = -4,\\ \\ y_{21} = -4,\\ \\ y_{22} = 3$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>For an n-channel silicon MOSFET with 10 nm gate oxide thickness, the substrate sensitivity $(\\partial V_T/\\partial |V_{BS}|)$ is found to be 50 mV/V at a substrate voltage $|V_{BS}| = 2\\,V,$ where $V_T$ is the threshold voltage of the MOSFET. Assume that, $|V_{BS}| \\gg 2\\Phi_B,$ where $\\mathrm{q}\\Phi_B$ is the separation between the Fermi energy level $E_{\\mathrm{F}}$ and the intrinsic level $E_{\\mathrm{i}}$ in the bulk. Parameters given are</p><div style=\"margin:0 0 12px 32px\">Electron charge (q) $= 1.6 \\times 10^{-19}$ C<br>Vacuum permittivity $(\\varepsilon_0) = 8.85 \\times 10^{-12}$ F/m<br>Relative permittivity of silicon $(\\varepsilon_{\\mathrm{Si}}) = 12$<br>Relative permittivity of oxide $(\\varepsilon_{\\mathrm{ox}}) = 4$</div><p>The doping concentration of the substrate is</p>",
+     "options": [
+      "$7.37 \\times 10^{15}\\ \\mathrm{cm}^{-3}$",
+      "$4.37 \\times 10^{15}\\ \\mathrm{cm}^{-3}$",
+      "$2.37 \\times 10^{15}\\ \\mathrm{cm}^{-3}$",
+      "$9.37 \\times 10^{15}\\ \\mathrm{cm}^{-3}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The propagation delays of the XOR gate, AND gate and multiplexer (MUX) in the circuit shown in the figure are 4 ns, 2 ns and 1 ns, respectively.</p><div class=\"fig\"><img src=\"images/q41.png\" alt=\"Logic circuit: P AND Q, Q XOR R, R AND S; the XOR and second AND feed inputs 0 and 1 of a MUX selected by T; its output is ANDed with P AND Q; a second MUX selected by T takes P AND Q at 0 and that result at 1, giving Y\" width=\"520\" height=\"271\" style=\"width:374px\"></div><p>If all the inputs P, Q, R, S and T are applied simultaneously and held constant, the maximum propagation delay of the circuit is</p>",
+     "options": [
+      "3 ns",
+      "5 ns",
+      "6 ns",
+      "7 ns"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The content of the registers are R<sub>1</sub> = 25H, R<sub>2</sub> = 30H and R<sub>3</sub> = 40H. The following machine instructions are executed.</p><div style=\"margin:0 0 12px 32px\">PUSH{R<sub>1</sub>}<br>PUSH{R<sub>2</sub>}<br>PUSH{R<sub>3</sub>}<br>POP{R<sub>1</sub>}<br>POP{R<sub>2</sub>}<br>POP{R<sub>3</sub>}</div><p>After execution, the content of registers R<sub>1</sub>, R<sub>2</sub>, R<sub>3</sub> are</p>",
+     "options": [
+      "$\\mathrm{R_1 = 40H,\\ \\ R_2 = 30H,\\ \\ R_3 = 25H}$",
+      "$\\mathrm{R_1 = 25H,\\ \\ R_2 = 30H,\\ \\ R_3 = 40H}$",
+      "$\\mathrm{R_1 = 30H,\\ \\ R_2 = 40H,\\ \\ R_3 = 25H}$",
+      "$\\mathrm{R_1 = 40H,\\ \\ R_2 = 25H,\\ \\ R_3 = 30H}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The electrical system shown in the figure converts input source current $i_s(t)$ to output voltage $v_o(t).$</p><div class=\"fig\"><img src=\"images/q43.png\" alt=\"Current source is(t) feeding a parallel 1 H inductor and 1 Ω resistor, followed by a 1 F capacitor vC(t) and a 1 Ω resistor to ground; output vo(t)\" width=\"518\" height=\"391\" style=\"width:373px\"></div><p>Current $i_L(t)$ in the inductor and voltage $v_C(t)$ across the capacitor are taken as the state variables, both assumed to be initially equal to zero, <i>i.e.</i>, $i_L(0) = 0$ and $v_C(0) = 0.$ The system is</p>",
+     "options": [
+      "completely state controllable as well as completely observable",
+      "completely state controllable but not observable",
+      "completely observable but not state controllable",
+      "neither state controllable nor observable"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A digital transmission system uses a $(7, 4)$ systematic linear Hamming code for transmitting data over a noisy channel. If three of the message-codeword pairs in this code $(\\,\\mathbf{m}_i\\,;\\,\\mathbf{c}_i\\,),$ where $\\mathbf{c}_i$ is the codeword corresponding to the $i^{\\mathrm{th}}$ message $\\mathbf{m}_i,$ are known to be <span style=\"white-space:nowrap\">(1 1 0 0 ; 0 1 0 1 1 0 0)</span>, <span style=\"white-space:nowrap\">(1 1 1 0 ; 0 0 1 1 1 1 0)</span> and <span style=\"white-space:nowrap\">(0 1 1 0 ; 1 0 0 0 1 1 0)</span>, then which of the following is a valid codeword in this code?</p>",
+     "options": [
+      "1 1 0 1 0 0 1",
+      "1 0 1 1 0 1 0",
+      "0 0 0 1 0 1 1",
+      "0 1 1 0 1 0 0"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The impedance matching network shown in the figure is to match a lossless line having characteristic impedance $Z_0 = 50\\ \\Omega$ with a load impedance $Z_{\\mathrm{L}}.$ A quarter-wave line having a characteristic impedance $Z_1 = 75\\ \\Omega$ is connected to $Z_{\\mathrm{L}}.$ Two stubs having characteristic impedance of $75\\ \\Omega$ each are connected to this quarter-wave line. One is a short-circuited (S.C.) stub of length $0.25\\lambda$ connected across PQ and the other one is an open-circuited (O.C.) stub of length $0.5\\lambda$ connected across RS.</p><div class=\"fig\"><img src=\"images/q45.png\" alt=\"Line Z0 = 50 Ω joined at PQ to a 0.25λ line Z1 = 75 Ω ending at RS in load ZL; a 0.25λ short-circuited stub of 75 Ω at PQ and a 0.5λ open-circuited stub of 75 Ω at RS\" width=\"464\" height=\"464\" style=\"width:334px\"></div><p>The impedance matching is achieved when the real part of $Z_{\\mathrm{L}}$ is</p>",
+     "options": [
+      "112.5 Ω",
+      "75.0 Ω",
+      "50.0 Ω",
+      "33.3 Ω"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A real $2 \\times 2$ non-singular matrix $\\mathbf{A}$ with repeated eigenvalue is given as</p><p>$$\\mathbf{A} = \\begin{bmatrix}x &amp; -3.0\\\\3.0 &amp; 4.0\\end{bmatrix}$$</p><p>where $x$ is a real positive number. The value of $x$ (<i>rounded off to one decimal place</i>) is __________</p>",
+     "answer": {
+      "min": 10,
+      "max": 10
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>For a vector field $\\mathbf{D} = \\rho\\cos^2\\varphi\\ \\mathbf{a}_\\rho + z^2\\sin^2\\varphi\\ \\mathbf{a}_\\varphi$ in a cylindrical coordinate system $(\\rho, \\varphi, z)$ with unit vectors $\\mathbf{a}_\\rho,$ $\\mathbf{a}_\\varphi$ and $\\mathbf{a}_z,$ the net flux of $\\mathbf{D}$ leaving the closed surface of the cylinder $(\\rho = 3,\\ 0 \\leq z \\leq 2)$ (<i>rounded off to two decimal places</i>) is __________</p>",
+     "answer": {
+      "min": 56.5,
+      "max": 56.6
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>In the circuit shown in the figure, the switch is closed at time $t = 0,$ while the capacitor is initially charged to −5 V (<i>i.e.</i>, <span style=\"white-space:nowrap\">$v_{\\mathrm{c}}(0) = -5$ V</span>).</p><div class=\"fig\"><img src=\"images/q48.png\" alt=\"5 V source in series with 250 Ω (voltage VR), dependent current source VR/500, 250 Ω, and a switch closing at t = 0 to a 0.6 μF capacitor vc(t)\" width=\"667\" height=\"243\" style=\"width:480px\"></div><p>The time after which the voltage across the capacitor becomes zero (<i>rounded off to three decimal places</i>) is __________ ms.</p>",
+     "answer": {
+      "min": 0.132,
+      "max": 0.146
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>The exponential Fourier series representation of a continuous-time periodic signal $x(t)$ is defined as</p><p>$$x(t) = \\sum_{k = -\\infty}^{\\infty} a_k\\,e^{jk\\omega_0t}$$</p><p>where $\\omega_0$ is the fundamental angular frequency of $x(t)$ and the coefficients of the series are $a_k.$ The following information is given about $x(t)$ and $a_k.$</p><div class=\"roman\"><div>I.</div><div>$x(t)$ is real and even, having a fundamental period of 6</div><div>II.</div><div>The average value of $x(t)$ is 2</div><div>III.</div><div>$a_k = \\begin{cases}k, &amp; 1 \\leq k \\leq 3\\\\0, &amp; \\quad\\, k &gt; 3\\end{cases}$</div></div><p>The average power of the signal $x(t)$ (<i>rounded off to one decimal place</i>) is __________</p>",
+     "answer": {
+      "min": 31.9,
+      "max": 32.1
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>For a unit step input $u[n],$ a discrete-time LTI system produces an output signal $(\\,2\\delta[n + 1] + \\delta[n] + \\delta[n - 1]\\,).$ Let $y[n]$ be the output of the system for an input $\\left(\\left(\\frac{1}{2}\\right)^n u[n]\\right)\\!.$ The value of $y[0]$ is __________</p>",
+     "answer": {
+      "min": 0,
+      "max": 0
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider the signals $x[n] = 2^{n-1}\\,u[-n + 2]$ and $y[n] = 2^{-n+2}\\,u[n + 1],$ where $u[n]$ is the unit step sequence. Let $X(e^{j\\omega})$ and $Y(e^{j\\omega})$ be the discrete-time Fourier transform of $x[n]$ and $y[n],$ respectively. The value of the integral</p><p>$$\\frac{1}{2\\pi}\\int\\limits_0^{2\\pi} X(e^{j\\omega})\\ Y(e^{-j\\omega})\\,d\\omega$$</p><p>(<i>rounded off to one decimal place</i>) is __________</p>",
+     "answer": {
+      "min": 7.9,
+      "max": 8.1
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A silicon P-N junction is shown in the figure. The doping in the P region is $5 \\times 10^{16}\\ \\mathrm{cm}^{-3}$ and doping in the N region is $10 \\times 10^{16}\\ \\mathrm{cm}^{-3}.$ The parameters given are</p><div style=\"margin:0 0 12px 32px\">Built-in voltage $(\\Phi_{\\mathrm{bi}})$ = 0.8 V<br>Electron charge (q) = $1.6 \\times 10^{-19}$ C<br>Vacuum permittivity $(\\varepsilon_0)$ = $8.85 \\times 10^{-12}$ F/m<br>Relative permittivity of silicon $(\\varepsilon_{\\mathrm{Si}})$ = 12</div><div class=\"fig\"><img src=\"images/q52.png\" alt=\"P-N junction bar with a P region 1.2 μm long and an N region 0.2 μm long\" width=\"429\" height=\"205\" style=\"width:309px\"></div><p>The magnitude of reverse bias voltage that would completely deplete one of the two regions (P or N) prior to the other (<i>rounded off to one decimal place</i>) is __________ V.</p>",
+     "answer": {
+      "min": 8.1,
+      "max": 8.4
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>An asymmetrical periodic pulse train $v_{\\mathrm{in}}$ of 10 V amplitude with on-time $\\mathrm{T_{ON}}$ = 1 ms and off-time $\\mathrm{T_{OFF}}$ = 1 μs is applied to the circuit shown in the figure. The diode D<sub>1</sub> is ideal.</p><div class=\"fig\"><img src=\"images/q53.png\" alt=\"Pulse source vin in series with a 20 nF capacitor, with 500 kΩ and diode D1 (anode at the top) across the output vo\" width=\"449\" height=\"274\" style=\"width:323px\"></div><p>The difference between the maximum voltage and minimum voltage of the output waveform $v_{\\mathrm{o}}$ (<i>in integer</i>) is __________ V.</p>",
+     "answer": {
+      "min": 10,
+      "max": 10
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>For the transistor M<sub>1</sub> in the circuit shown in the figure, <span style=\"white-space:nowrap\">μ<sub><i>n</i></sub>$C_{\\mathrm{ox}} = 100$ μA/V<sup>2</sup></span> and $(W/L) = 10,$ where μ<sub><i>n</i></sub> is the mobility of electron, $C_{\\mathrm{ox}}$ is the oxide capacitance per unit area, $W$ is the width and $L$ is the length.</p><div class=\"fig\"><img src=\"images/q54.png\" alt=\"NMOS M1 with gate voltage VGS, grounded source, and drain VOUT connected through RD = 20 kΩ to VDD = 3 V\" width=\"273\" height=\"324\" style=\"width:197px\"></div><p>The channel length modulation coefficient is ignored. If the gate-to-source voltage $V_{\\mathrm{GS}}$ is 1 V to keep the transistor at the edge of saturation, then the threshold voltage of the transistor (<i>rounded off to one decimal place</i>) is __________ V.</p>",
+     "answer": {
+      "min": 0.5,
+      "max": 0.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A circuit with an ideal OPAMP is shown in the figure. A pulse $\\mathrm{V_{IN}}$ of 20 ms duration is applied to the input. The capacitors are initially uncharged.</p><div class=\"fig\"><img src=\"images/q55.png\" alt=\"A 5 V pulse from t = 0 to t = 20 ms as VIN, through two parallel 1 μF capacitors to the inverting input of an op-amp with 10 kΩ feedback, non-inverting input grounded, supplies +12 V and -12 V, output VOUT\" width=\"611\" height=\"312\" style=\"width:440px\"></div><p>The output voltage $\\mathrm{V_{OUT}}$ of this circuit at $t = 0^+$ (<i>in integer</i>) is __________ V.</p>",
+     "answer": {
+      "min": -12,
+      "max": -12
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>The propagation delay of the exclusive-OR (XOR) gate in the circuit in the figure is 3 ns. The propagation delay of all the flip-flops is assumed to be zero. The clock (Clk) frequency provided to the circuit is 500 MHz.</p><div class=\"fig\"><img src=\"images/q56.png\" alt=\"Three D flip-flops in series, D2 to Q2 to D1 to Q1 to D0 to Q0, with a common clock Clk; Q2 and Q0 feed an XOR gate that drives D2\" width=\"494\" height=\"175\" style=\"width:356px\"></div><p>Starting from the initial value of the flip-flop outputs <span style=\"white-space:nowrap\">$\\mathrm{Q_2Q_1Q_0}$ = 1 1 1</span> with <span style=\"white-space:nowrap\">D<sub>2</sub> = 1</span>, the minimum number of triggering clock edges after which the flip-flop outputs $\\mathrm{Q_2Q_1Q_0}$ becomes 1 0 0 (<i>in integer</i>) is __________</p>",
+     "answer": {
+      "min": 5,
+      "max": 5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>The circuit in the figure contains a current source driving a load having an inductor and a resistor in series, with a shunt capacitor across the load. The ammeter is assumed to have zero resistance. The switch is closed at time $t = 0.$</p><div class=\"fig\"><img src=\"images/q57.png\" alt=\"1 A current source connected by a switch to a 100 pF shunt capacitor and, through an ammeter, to a load of 10 mH in series with 5 kΩ\" width=\"528\" height=\"340\" style=\"width:380px\"></div><p>Initially, when the switch is open, the capacitor is discharged and the ammeter reads zero ampere. After the switch is closed, the ammeter reading keeps fluctuating for some time till it settles to a final steady value. The maximum ammeter reading that one will observe after the switch is closed (<i>rounded off to two decimal places</i>) is __________ A.</p>",
+     "answer": {
+      "min": 1.4,
+      "max": 1.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A unity feedback system that uses proportional-integral (PI) control is shown in the figure.</p><div class=\"fig\"><img src=\"images/q58.png\" alt=\"Unity negative feedback loop: X(s), summing junction, controller KP + KI/s, plant 2/(s³ + 4s² + 5s + 2), output Y(s)\" width=\"646\" height=\"174\" style=\"width:465px\"></div><p>The stability of the overall system is controlled by tuning the PI control parameters $K_P$ and $K_I.$ The maximum value of $K_I$ that can be chosen so as to keep the overall system stable or, in the worst case, marginally stable (<i>rounded off to three decimal places</i>) is __________</p>",
+     "answer": {
+      "min": 3.125,
+      "max": 3.125
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A sinusoidal message signal having root mean square value of 4 V and frequency of 1 kHz is fed to a phase modulator with phase deviation constant 2 rad/volt. If the carrier signal is $c(t) = 2\\cos(2\\pi10^6t),$ the maximum instantaneous frequency of the phase modulated signal (<i>rounded off to one decimal place</i>) is __________ Hz.</p>",
+     "answer": {
+      "min": 1011310,
+      "max": 1011320
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider a superheterodyne receiver tuned to 600 kHz. If the local oscillator feeds a 1000 kHz signal to the mixer, the image frequency (<i>in integer</i>) is __________ kHz.</p>",
+     "answer": {
+      "min": 1400,
+      "max": 1400
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>In a high school having equal number of boy students and girl students, 75% of the students study Science and the remaining 25% students study Commerce. Commerce students are two times more likely to be a boy than are Science students. The amount of information gained in knowing that a randomly selected girl student studies Commerce (<i>rounded off to three decimal places</i>) is __________ bits.</p>",
+     "answer": {
+      "min": 3.32,
+      "max": 3.325
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A message signal having peak-to-peak value of 2 V, root mean square value of 0.1 V and bandwidth of 5 kHz is sampled and fed to a pulse code modulation (PCM) system that uses a uniform quantizer. The PCM output is transmitted over a channel that can support a maximum transmission rate of 50 kbps. Assuming that the quantization error is uniformly distributed, the maximum signal to quantization noise ratio that can be obtained by the PCM system (<i>rounded off to two decimal places</i>) is __________</p>",
+     "answer": {
+      "min": 30,
+      "max": 34
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider a polar non-return to zero (NRZ) waveform, using +2 V and −2 V for representing binary ‘1’ and ‘0’ respectively, is transmitted in the presence of additive zero-mean white Gaussian noise with variance <span style=\"white-space:nowrap\">0.4 V<sup>2</sup></span>. If the <i>a priori</i> probability of transmission of a binary ‘1’ is 0.4, the optimum threshold voltage for a maximum <i>a posteriori</i> (MAP) receiver (<i>rounded off to two decimal places</i>) is __________ V.</p>",
+     "answer": {
+      "min": 0.03,
+      "max": 0.05
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A standard air-filled rectangular waveguide with dimensions $a = 8$ cm, $b = 4$ cm, operates at 3.4 GHz. For the dominant mode of wave propagation, the phase velocity of the signal is $v_p.$ The value (<i>rounded off to two decimal places</i>) of $v_p/c,$ where $c$ denotes the velocity of light, is __________</p>",
+     "answer": {
+      "min": 1.15,
+      "max": 1.25
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>An antenna with a directive gain of 6 dB is radiating a total power of 16 kW. The amplitude of the electric field in free space at a distance of 8 km from the antenna in the direction of 6 dB gain (<i>rounded off to three decimal places</i>) is __________ V/m.</p>",
+     "answer": {
+      "min": 0.224,
+      "max": 0.264
+     }
+    }
+   ]
+  }
+ ]
+}
