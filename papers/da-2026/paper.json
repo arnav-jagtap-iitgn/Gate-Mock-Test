@@ -1,0 +1,792 @@
+{
+ "id": "da-2026",
+ "code": "DA",
+ "year": 2026,
+ "title": "GATE 2026 Mock Test: DA-2026",
+ "subject": "Data Science and Artificial Intelligence (DA)",
+ "durationMinutes": 180,
+ "sections": [
+  {
+   "name": "General Aptitude",
+   "firstNumber": 1,
+   "questions": [
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Verbosity : Brevity :: Insolence :___________</p><p>Choose the word that best fills the blank.</p>",
+     "options": [
+      "Innocence",
+      "Respect",
+      "Solace",
+      "Wealth"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The product of the digits of a three-digit number is 70. The sum of the digits of this three-digit number is _____</p>",
+     "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The four pieces of a puzzle are shown in the figure below.</p><div class=\"fig\"><img src=\"images/q3.png\" alt=\"Four black puzzle pieces\" style=\"width:560px\"></div><p>Which one of the figures labelled as P, Q, R, and S can be constructed by using each of the four pieces only once without overlaps?</p><div class=\"fig\"><div style=\"display:inline-grid;grid-template-columns:auto auto;gap:14px 130px;text-align:center\"><div><img src=\"images/q3p.png\" alt=\"Figure P\" style=\"width:150px\"><br>P</div><div><img src=\"images/q3q.png\" alt=\"Figure Q\" style=\"width:150px\"><br>Q</div><div><img src=\"images/q3r.png\" alt=\"Figure R\" style=\"width:150px\"><br>R</div><div><img src=\"images/q3s.png\" alt=\"Figure S\" style=\"width:150px\"><br>S</div></div></div>",
+     "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider two distinct positive real numbers $m, n,$ with $m &gt; n.$<br>Let $x = n^{\\log_{10}(m)}$ and $y = m^{\\log_{10}(n)}.$ The relation between $x$ and $y$ is _______.</p>",
+     "options": [
+      "$x &gt; y$",
+      "$x &lt; y$",
+      "$x = y$",
+      "$x = \\log_{10}(y)$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>‘If his latest movie had been a commercial success, the actor would have made enough money to sponsor his next movie.’</p><p>Based only on the above sentence, which one of the following statements is true?</p>",
+     "options": [
+      "The actor will certainly sponsor his next movie.",
+      "His latest movie was a commercial success.",
+      "The actor made enough money from his latest movie.",
+      "His latest movie was not commercially successful."
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>‘My friend and I parted __ the door __ the cabin that I had rented __ the night.’</p><p>Choose the option with the correct sequence of words to fill the blanks.</p>",
+     "options": [
+      "at; of; for",
+      "for; at; of",
+      "of; for; in",
+      "in; of; for"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Five integers are picked from 0 to 20, with possible repetitions, such that their mean is 12, median is 18, and they have a single mode of 20.</p><p>Ignoring permutations, the number of ways to pick these five integers is _____</p>",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Rishi and Swathi are students of Class 5. Pavan and Tanvi are students of Class 4. Rishi and Pavan are boys. Swathi and Tanvi are girls. The four students played a total of three games of chess. The games were played one after another. A player who lost a game did not participate in any more games. It was observed that:</p><div class=\"roman\"><span>(i)</span><span>the first game was the only game where two students of the same class played against each other,</span><span>(ii)</span><span>the students of Class 5 won more games than the students of Class 4, and</span><span>(iii)</span><span>the boys won two games and the girls won one game.</span></div><p>The student who did not lose any game is __________.</p>",
+     "options": [
+      "Pavan",
+      "Rishi",
+      "Swathi",
+      "Tanvi"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>$P,$ $Q,$ $R,$ $S,$ $X,$ and $Y$ are distinct single-digit whole numbers taking values from 0 to 9.</p><p>$PQ$ is a two-digit number with $Q$ being in the units place and $P$ in the tens place. Similarly, $RS$ is a two-digit number.</p><p>It is known that $PQ$ and $RS$ are consecutive numbers and<br>$(PQ)^2 + (RS)^2 = XYP,$ with $XYP$ being a three-digit number.</p><p>The value of $Y$ is __________</p>",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>In the given figure, $P,$ $Q,$ and $R$ are three points on a circle of radius 10 cm with $O$ as its center, $\\overline{PQ} = \\overline{RQ},$ and $\\angle PQR = 45°.$ The figure is representative. The area of the shaded region $PQRO$ is ______________ cm<sup>2</sup>.</p><div class=\"fig\"><img src=\"images/q10.png\" alt=\"Circle with centre O, points P, Q and R, and shaded region PQRO\" style=\"width:330px\"></div>",
+     "options": [
+      "50",
+      "$25\\sqrt{2}$",
+      "$50\\sqrt{2}$",
+      "100"
+     ],
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "name": "Data Science and Artificial Intelligence (DA)",
+   "firstNumber": 11,
+   "questions": [
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>For a classification problem, Principal Component Analysis (PCA) has been used to reduce the dimensionality of a feature space from 100 to 10.</p><p>Which of the following options is true about the angle $\\theta$ between the first and the tenth principal components?</p>",
+     "options": [
+      "$\\theta = 0°$",
+      "$\\theta = 90°$",
+      "$90° &lt; \\theta \\leq 180°$",
+      "$0 &lt; \\theta &lt; 90°$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider that you are training a classifier for a 10-class classification problem. Each input is represented as a 512-dimensional vector. There are 1000 samples, out of which first 100 will be used for testing. Let <i>Leave-One-Out-Cross-Validation</i> (LOOCV) be used for selection of the classifier model before testing.</p><p>Which of the following options is the correct number of validation splits that will be generated?</p>",
+     "options": [
+      "10",
+      "512",
+      "900",
+      "1000"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Which of the following algorithms is <b>NOT</b> an example of uninformed search?</p>",
+     "options": [
+      "Breadth First Search",
+      "Depth First Search",
+      "A* Search",
+      "Depth-limited Search"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Which of the following statements is <b>NOT</b> true?</p><p>(The names of the predicates are intuitive.)</p>",
+     "options": [
+      "$\\forall x\\ \\forall y\\ \\mathit{Classmate}(x, y) \\Rightarrow \\mathit{Classmate}(y, x)$",
+      "$\\forall x\\ \\mathit{Likes}(x, \\mathit{Icecream}) \\Rightarrow \\neg\\exists x\\ \\neg\\mathit{Likes}(x, \\mathit{Icecream})$",
+      "“<i>Each king is a person</i>” is equivalent to $\\forall x\\ \\mathit{IsKing}(x) \\wedge \\mathit{IsPerson}(x)$",
+      "“<i>All humans are mortal</i>” is equivalent to $\\forall x\\ \\mathit{IsHuman}(x) \\Rightarrow \\mathit{IsMortal}(x)$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider that the quick sort algorithm is used to sort an array of <i>n</i> distinct randomly ordered elements. In every call, the pivot is chosen as the first element of the current subarray.</p><p>Let $T(n)$ denote the expected time to sort the array. Assume that the time to partition is linear in the size of the current subarray.</p><p>Which of the following recurrence relations correctly represents $T(n)$ in this scenario?</p>",
+     "options": [
+      "$T(n) = T(1) + T(n - 1) + O(n)$",
+      "$T(n) = T\\left(\\frac{n}{4}\\right) + T\\left(\\frac{3n}{4}\\right) + O(n)$",
+      "$T(n) = 2T\\left(\\frac{n}{2}\\right) + O(n)$",
+      "$T(n) = \\frac{1}{n}\\sum_{k=0}^{n-1}[T(k) + T(n - k - 1)] + O(n)$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider the given Python program.</p><pre>def append_to_lst(val, lst=[]):<br>     lst.append(val)<br>     return lst<br>print(append_to_lst(1))<br>print(append_to_lst(2))<br>print(append_to_lst(3, []))</pre><p>Which of the following is the correct output of this program?</p>",
+     "options": [
+      "<pre>[1]<br>[2]<br>[3]</pre>",
+      "<pre>[1]<br>[1, 2]<br>[3]</pre>",
+      "<pre>[1]<br>[2]<br>[1, 2, 3]</pre>",
+      "<pre>[1]<br>[1, 2]<br>[1, 3]</pre>"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Let <code>R(A,B,C,D,E)</code> be a relational schema with functional dependency set <code>F={A</code>→<code>BC, CD</code>→<code>E, E</code>→<code>A}</code>.</p><p>Which of the following statements is correct?</p>",
+     "options": [
+      "<code>AD</code>, <code>ED</code> and <code>CD</code> are the only candidate keys of <code>R</code>.",
+      "<code>AD</code> and <code>ED</code> are the only candidate keys of <code>R</code>.",
+      "<code>A</code>, <code>E</code> and <code>CD</code> are the only candidate keys of <code>R</code>.",
+      "<code>A</code> and <code>CD</code> are the only candidate keys of <code>R</code>."
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider that the visualization of a 3-dimensional data cube is showing <i>Sales Quantity</i> for each combination of the attributes <i>Product Type</i>, <i>Month</i> and <i>Country</i>.</p><p>From this, if we want to further visualize the <i>Sales Quantity</i> for each combination of <i>Product Type</i>, <i>Month</i> and <i>State</i>, which of the following OLAP operations should be performed?</p>",
+     "options": [
+      "Slicing",
+      "Dicing",
+      "Roll-up",
+      "Drill-down"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Let $M$ be a randomly chosen non-empty subset of $S = \\{1,2,3,\\ldots,2026\\}.$</p><p>Which of the following is the probability that the product of all the elements of $M$ is even?</p>",
+     "options": [
+      "$2^{1013}(2^{1013} - 1)/2^{2026}$",
+      "$2^{1013}/2^{2026}$",
+      "$2^{1013}(2^{1013} - 1)/(2^{2026} - 1)$",
+      "$1/(2^{2026} - 1)$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Suppose that a computer program provides a non-negative and integer-valued random solution to the equation $n_1 + n_2 + n_3 + n_4 = 20.$</p><p>Which of the following is the probability that all of $n_1, n_2, n_3, n_4$ in the provided solution are positive?</p>",
+     "options": [
+      "$\\binom{19}{3}/\\binom{23}{3}$",
+      "$\\binom{20}{4}/\\binom{24}{4}$",
+      "$\\binom{20}{3}/\\binom{23}{3}$",
+      "$\\binom{19}{4}/\\binom{24}{4}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Let $M = \\begin{pmatrix}\\mathit{cos}\\,\\theta & -\\mathit{sin}\\,\\theta\\\\ \\mathit{sin}\\,\\theta & \\mathit{cos}\\,\\theta\\end{pmatrix}$ be a $2 \\times 2$ matrix, where $\\theta = \\frac{2\\pi}{5}$ , and</p><p>$I_2 = \\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}.$</p><p>Which of the following options is equal to $M^{2026}$ ?</p>",
+     "options": [
+      "$M^2$",
+      "$M$",
+      "$M^{-1}$",
+      "$I_2$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider a set $S_1 = \\{x = (x_1, x_2, x_3)^T \\in \\mathbb{R}^3 \\mid x^T x \\leq 16\\}.$ Let $S_2$ be another set which is a subspace of $\\mathbb{R}^3$ with dimension two.</p><p>Which of the following gives the area of $S_1 \\cap S_2$?</p>",
+     "options": [
+      "$16\\pi$",
+      "$4\\pi$",
+      "$4\\pi^2$",
+      "$16\\pi^2$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>In the following table, the <code>Task</code> column lists a few tasks related to machine learning. The <code>Algorithm</code> column lists a few algorithms.</p><p>Each entry “<code>t</code>” from the <code>Task</code> column is to be matched with an appropriate entry “<code>a</code>” from the <code>Algorithm</code> column such that the task “<code>t</code>” can be solved using the algorithm “<code>a</code>”. Denote such a match as <code>t:a</code></p><div class=\"fig tables\"><table><tr><td style=\"text-align:left\"><code>Task</code></td><td style=\"text-align:left\"><code>Algorithm</code></td></tr><tr><td style=\"text-align:left\">T1 – Clustering</td><td style=\"text-align:left\">A1 – Markov Chain Monte Carlo</td></tr><tr><td style=\"text-align:left\">T2 – Classification</td><td style=\"text-align:left\">A2 – K-Medoid</td></tr><tr><td style=\"text-align:left\">T3 – Sampling</td><td style=\"text-align:left\">A3 – Linear Discriminant Analysis</td></tr><tr><td style=\"text-align:left\">T4 – Feature Extraction</td><td style=\"text-align:left\">A4 – Naive Bayes</td></tr></table></div><p>Which of the following options is/are the correct matching(s)?</p>",
+     "options": [
+      "T1:A4, T2:A3, T3:A1, T4:A2",
+      "T1:A2, T2:A4, T3:A1, T4:A3",
+      "T1:A3, T2:A4, T3:A1, T4:A2",
+      "T1:A4, T2:A2, T3:A1, T4:A3"
+     ],
+     "answer": [
+      "B"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>Sentence $X$ is said to entail Sentence $Y$ if whenever $X$ is $\\mathit{TRUE},$ $Y$ also must hold $\\mathit{TRUE}.$</p><p>Which of the following statements is/are correct if $X$ entails $Y$?</p>",
+     "options": [
+      "$X \\Rightarrow Y$",
+      "$X \\wedge \\neg Y$ is $\\mathit{FALSE}$",
+      "if $X$ then $Y$",
+      "if $Y$ then $X$"
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>You are given the following Pre-order and In-order traversals of a Binary Tree T with nodes <code>E</code>, <code>F</code>, <code>G</code>, <code>P</code>, <code>Q</code>, <code>R</code>, <code>S</code>.</p><div class=\"roman\" style=\"grid-template-columns:96px 1fr;margin-left:0;row-gap:12px\"><span>Pre-order:</span><span style=\"overflow-x:auto\"><code>P&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Q&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;S&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G</code></span><span>In-order:</span><span style=\"overflow-x:auto\"><code>S&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Q&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;P&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G</code></span></div><p>Which of the following statements is/are true about the Binary Tree T?</p>",
+     "options": [
+      "Node <code>P</code> is the root of T",
+      "The Post-order traversal of T is:<br><span style=\"display:block;margin:10px 0 0 48px;overflow-x:auto\"><code>S&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Q&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;F&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;G&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;P</code></span>",
+      "Node <code>Q</code> has only one child",
+      "The left subtree of node <code>R</code> contains the node <code>G</code>"
+     ],
+     "answer": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>Consider two relations <code>r</code> and <code>s</code> defined on the relational schemas <code>R(A,B)</code> and <code>S(E,C)</code>, respectively. <code>A</code> is the primary key of <code>R</code> and <code>E</code> is a foreign key of <code>S</code> referencing <code>A</code> in <code>R</code>.</p><p>Which of the following operations will <b>NEVER</b> violate the foreign key constraint?</p>",
+     "options": [
+      "Inserting records into relation <code>r</code>",
+      "Deleting records from relation <code>s</code>",
+      "Deleting records from relation <code>r</code>",
+      "Inserting records into relation <code>s</code>"
+     ],
+     "answer": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>Let $f(x) = x^3 - 3x^2 + 2$ be a function defined on $(-1, 3].$</p><p>Which of the following statements is/are correct?</p>",
+     "options": [
+      "$f(x)$ has exactly two roots in $[-0.9, 0].$",
+      "$f(x)$ has a minimum at 2 only.",
+      "$f(x)$ has maximum at 0 only.",
+      "$f(x)$ has a root at 1."
+     ],
+     "answer": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>Suppose a random variable $Z$ follows $\\mathit{Normal}(\\mu = 0, \\sigma^2 = 1)$ distribution with probability density function $g(z)$ and cumulative distribution function $G(z).$ Another random variable $Y$ follows $t_1$ distribution with probability density function $h(y)$ and cumulative distribution function $H(y).$ Let $c$ be the positive real number for which $g(c) = h(c).$</p><p>Which of the following statements is/are correct?</p>",
+     "options": [
+      "$G(0) = H(0)$",
+      "$G(c) &lt; H(c)$",
+      "$G(-c) &lt; H(-c)$",
+      "$g(0) = h(0)$"
+     ],
+     "answer": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider that for a supervised learning task, the objective function being minimized is $f_w(x) = wx,$ where $x \\in \\mathbb{R}$ is the input and $w \\in \\mathbb{R}$ is the parameter. Stochastic Gradient Descent with learning rate of 0.10 is used for parameter updates.</p><p>Suppose that at the end of iteration $i,$ the value of $w$ becomes 10.00.</p><p>Let $x = 10.00$ be the input for iteration $(i + 1).$</p><p>The value of $w$ at the end of iteration $(i + 1)$ is __________&nbsp;. (Rounded off to <b>two</b> decimal places)</p>",
+     "answer": {
+      "min": 8.9,
+      "max": 9.1
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Consider the game tree for a two-player turn-taking minimax game as shown in the figure. The value of a terminal node represents the utility of the game state if the game ends there. The numbers written next to the edges denote the strategies.</p><p>There are two players MAX and MIN. At any particular state of the game, MAX prefers to move to a state of maximum value. On the other hand, MIN prefers to move to a state of minimum value.</p><p>Suppose MAX starts the game at the root and has three strategies: 1, 2 and 3. Next, MIN plays and also has three strategies: 1, 2 and 3. The game ends there. Both players always take optimal strategies throughout the game.</p><p>At the root, the best strategy for MAX is ___________&nbsp;. (Answer in <b>integer</b>)</p><div class=\"fig\"><img src=\"images/q30.jpg\" alt=\"Minimax game tree with leaf values 8, 6, -1, 1, 5, 7, -4, -3, -12\" style=\"width:640px\"></div>",
+     "answer": {
+      "min": 2,
+      "max": 2
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Let <code>A</code> be a sorted array containing 1000 distinct integers. You perform a recursive binary search on <code>A</code> to find an element <code>y</code>. Suppose each comparison checks whether the middle element computed during the current recursive step is equal to, less than, or greater than <code>y</code>.</p><p>The maximum number of comparisons that may have to be performed if <code>y</code> is not an element of <code>A</code> is _______&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 10,
+      "max": 10
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>In a relational database, a B+ Tree Index is to be constructed for a relation on a key field. In a B+ Tree, a Node Pointer points to a sub-tree and a Data Record Pointer points to a block of database records.</p><p>Let, Node size = 4096 bytes, Node Pointer size = 10 bytes, Search Key Field size = 11 bytes and Data Record Pointer size = 12 bytes.</p><p>The maximum number of Node Pointers that can be present in a non-leaf node of the B+ Tree is ________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 195,
+      "max": 195
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>The number of bijections $f(\\cdot)$ from the set $S = \\{1, 2, 3, 4\\}$ to itself such that $f(f(n)) = n,$ for all $n \\in S,$ is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 10,
+      "max": 10
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Let $X$ be an exponentially distributed random variable with mean $\\lambda(&gt; 0).$ If $P(X &gt; 5) = 0.35,$ then the conditional probability $P(X &gt; 10|X &gt; 5)$ is ___________&nbsp;. (Rounded off to <b>two</b> decimal places)</p>",
+     "answer": {
+      "min": 0.34,
+      "max": 0.36
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>The value of $\\sum_{i=0}^{\\infty}\\ \\sum_{j=1}^{\\infty}\\ 2^{-i}\\,3^{-j}$ is ______________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 1,
+      "max": 1
+     }
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Let four points in three-dimensional space be:</p><p>P1: $[2, 3, -1],$ P2: $[3, 1, 1],$ P3: $[5, -2, 3]$ and P4: $[3, 3, 3].$</p><p>Hierarchical Agglomerative Clustering is used to cluster the above points. If Manhattan Distance is used as the distance metric during clustering, which of the following options indicates the two points that will be merged first?</p>",
+     "options": [
+      "$P1, P2$",
+      "$P2, P3$",
+      "$P3, P4$",
+      "$P2, P4$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Which of the following statements is true for Ridge Regression?</p>",
+     "options": [
+      "The regularizer in the objective function of Ridge Regression is used to guard against scenarios where the model works well for the test data, but poorly for the training data.",
+      "The regularizer of Ridge Regression uses $L_1$ norm.",
+      "Ridge Regression aims to reduce the number of parameters that have negative values.",
+      "The regularizer of Ridge Regression may increase the bias of the model, but it helps in reducing the variance in predictions."
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Assume that a Creative ($C$) person will Succeed ($S$) if the person is also Disciplined ($D$), but will not succeed otherwise. Now, consider the following statements:</p><div class=\"roman\"><span>(i)</span><span>$C \\wedge S \\Leftrightarrow D$</span><span>(ii)</span><span>$C \\Rightarrow (S \\Leftrightarrow D)$</span><span>(iii)</span><span>$C \\Leftrightarrow ((D \\Rightarrow S) \\vee \\neg S)$</span></div><p>Which of the following options is correct?</p>",
+     "options": [
+      "Both (i) and (ii) are TRUE",
+      "Only (ii) is TRUE",
+      "Both (ii) and (iii) are TRUE",
+      "Only (iii) is TRUE"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A recursive function in Python is given.</p><pre>def mystery(n):<br>     if n &lt;= 0:<br>          return 1<br>     else:<br>          return mystery(n-1) + mystery(n-2)</pre><p>Now, consider the following function call:</p><pre>     mystery(4)</pre><p>Assume that a typical runtime stack is used to manage function calls. Each function call is pushed onto the stack and removed only after it finishes execution.</p><p>Which of the following options denotes the total number of function calls (i.e., the total number of stack activations), including the initial call, to compute <code>mystery(4)</code>?</p>",
+     "options": [
+      "5",
+      "9",
+      "15",
+      "17"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider a directed graph $G = (V, E),$ where $V$ is the finite set of vertices and $E$ is the set of directed edges between the vertices. $G$ may contain cycles but there is no self-loop. Further, $G$ may not be strongly connected.</p><p>Let $G^R$ be the graph obtained by reversing the directions of all the edges in $G$ without changing the set of vertices.</p><p>Assume that Breadth First Search (BFS) or Depth First Search (DFS) from any given vertex $v$ of a graph visits only the reachable vertices from $v$ in that graph.</p><p>Which of the following statements must always be true, regardless of the structure of $G$?</p>",
+     "options": [
+      "If $u$ is a reachable vertex in the BFS of $G^R$ from $v,$ then $u$ is also a reachable vertex in the DFS of $G$ from $v.$",
+      "In $G^R,$ the BFS traversal from $v$ will visit exactly the same set of vertices as the DFS from $v$ in $G.$",
+      "The order of vertices visited in the BFS of $G^R$ from $v$ is the reverse of the order of vertices visited in the DFS of $G$ from $v.$",
+      "If $u$ is a reachable vertex in the DFS of $G$ from $v,$ then $v$ is also a reachable vertex in the BFS of $G^R$ from $u.$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider a B+ Tree where the maximum number of key values in each leaf node is 2 and the maximum number of pointers in each non-leaf node is 3. Let the content of the B+ Tree be as shown in the figure.</p><p>Which of the following options denotes the key value(s) stored in the root node after inserting a key value 3 in the given B+ Tree?</p><div class=\"fig\"><img src=\"images/q41.jpg\" alt=\"B+ tree with root keys 5 and 8 and leaves (1, 5), (7, 8), (9, 12)\" style=\"width:680px\"></div>",
+     "options": [
+      "5",
+      "8",
+      "3 and 5",
+      "3, 5 and 8"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the given relations $X,$ $Y$ and $Z.$ The relation $X$ has three columns $P,$ $Q$ and $R.$ The relation $Y$ has three columns $P,$ $Q$ and $S.$ The relation $Z$ has two columns $P$ and $T.$</p><div class=\"fig tables\"><table><caption>$X$</caption><tr><td>$P$</td><td>$Q$</td><td>$R$</td></tr><tr><td>P1</td><td>Q1</td><td>R1</td></tr><tr><td>P2</td><td>Q2</td><td>R2</td></tr><tr><td>P3</td><td>Q3</td><td>R2</td></tr></table><table><caption>$Y$</caption><tr><td>$P$</td><td>$Q$</td><td>$S$</td></tr><tr><td>P1</td><td>Q1</td><td>2</td></tr><tr><td>P1</td><td>Q2</td><td>5</td></tr><tr><td>P2</td><td>Q1</td><td>6</td></tr><tr><td>P3</td><td>Q3</td><td>1</td></tr></table><table><caption>$Z$</caption><tr><td>$P$</td><td>$T$</td></tr><tr><td>P1</td><td>T1</td></tr><tr><td>P3</td><td>T2</td></tr><tr><td>P4</td><td>T3</td></tr><tr><td>P4</td><td>NULL</td></tr></table></div><p>Consider the relational algebra expression</p><p>$$\\textstyle\\prod_{PRS}\\left[\\left(\\sigma_{(Q\\,=\\,Q3\\,\\vee\\,R\\,=\\,R2)}[X \\bowtie Y]\\right) \\bowtie \\left(\\sigma_{(S\\,&gt;\\,1)}[Y \\bowtie Z]\\right)\\right]$$</p><p>where $\\bowtie$ denotes natural join operation.</p><p>Which of the following options is the correct output for the given expression?</p>",
+     "options": [
+      "Two rows (P1, R1, 2) and (P1, R1, 5)",
+      "Three rows (P1, R1, 2), (P1, R1, 5) and (P2, R2, 6)",
+      "One row (P1, R1, 2)",
+      "Zero rows"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the concept hierarchies as shown in the figure.</p><p>Which of the following options denotes the total number of possible data cuboids from these concept hierarchies?</p><div class=\"fig\"><img src=\"images/q43.jpg\" alt=\"Concept hierarchies: Year, Month, Day; Country, State, City; Item Category, Item Type, Item\" style=\"width:480px\"></div>",
+     "options": [
+      "$4^3$",
+      "$2^3$",
+      "$2!$",
+      "$4!$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Let $X$ and $Y$ be two independent random variables. $X$ follows $\\mathit{Bernoulli}(p = 0.3)$ distribution and $Y$ follows $\\mathit{Normal}(\\mu = 0, \\sigma^2 = 100)$ distribution.</p><p>Which of the following options is the variance of $(2X - 1)Y$ ?</p>",
+     "options": [
+      "100",
+      "90",
+      "49",
+      "21"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Let<br>$\\displaystyle L = \\lim_{n\\to\\infty}\\sum_{k=0}^{n}\\frac{e^{-n}n^k}{k!}$</p><p>Which of the following is the value of $L$?</p>",
+     "options": [
+      "0.5",
+      "1.0",
+      "0",
+      "$e^{-1}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Let $\\gamma_1, \\gamma_2, \\gamma_3$ be the eigenvalues of the matrix $\\begin{bmatrix}1&0&0\\\\0&\\cos t&\\sin t\\\\0&-\\sin t&\\cos t\\end{bmatrix},$</p><p>where $t \\in [-\\pi, \\pi]$ is in radians.</p><p>Which one of the following options lists all the possible values of $t$ satisfying $\\gamma_1 + \\gamma_2 + \\gamma_3 = 1 + \\sqrt{2}$ ?</p>",
+     "options": [
+      "$\\left\\{\\frac{\\pi}{3}, -\\frac{\\pi}{4}\\right\\}$",
+      "$\\left\\{\\frac{\\pi}{4}, -\\frac{\\pi}{3}\\right\\}$",
+      "$\\left\\{\\frac{\\pi}{4}, -\\frac{\\pi}{4}\\right\\}$",
+      "$\\left\\{\\frac{\\pi}{3}, -\\frac{\\pi}{3}\\right\\}$"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider that 20 stories of Author <code>X</code> and 10 stories of Author <code>Y</code> were kept together without mentioning the names of the authors. A classifier was then asked to predict the author (<code>X</code> or <code>Y</code>) of each of these stories. Let, out of <code>X</code>’s stories, 6 were classified as that of <code>Y</code>. On the other hand, out of <code>Y</code>’s stories, 2 were classified as that of <code>X</code>.</p><p>Considering <code>X</code> and <code>Y</code> as two classes, which of the following statements is/are true?</p>",
+     "options": [
+      "Accuracy of the classifier is 11/15.",
+      "Precision of Class <code>X</code> is higher than the Precision of Class <code>Y</code>.",
+      "Recall of Class <code>X</code> is higher than the Recall of Class <code>Y</code>.",
+      "Accuracy of the classifier is 14/15."
+     ],
+     "answer": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Let $P(x)$ be a predicate.</p><p>Which of the following statements is/are <b>NOT</b> valid in first-order logic?</p>",
+     "options": [
+      "$\\forall x\\ P(x) \\Rightarrow \\exists x\\ P(x)$",
+      "$\\exists x\\ P(x) \\Rightarrow \\forall x\\ P(x)$",
+      "$\\exists x\\ P(x) \\Leftrightarrow \\forall x\\ P(x)$",
+      "$\\forall x\\ P(x) \\Rightarrow \\exists x\\ \\neg P(x)$"
+     ],
+     "answer": [
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider the problem of sorting the given array in ascending order:</p><pre>     P = [1, 2, 3, 5, 4]</pre><p>Consider two sorting algorithms Bubble Sort (BS) and Insertion Sort (IS).</p><p>Let <code>N1</code> be the total number of comparisons done by BS on the elements of <code>P</code> and <code>N2</code> be the total number of comparisons done by IS on the elements of <code>P</code>.</p><p>Which of the following options is/are correct?</p>",
+     "options": [
+      "<code>N1</code> = 10, <code>N2</code> = 4",
+      "<code>N1</code> &gt; <code>N2</code>",
+      "IS on <code>P</code> will perform only one swap",
+      "Both BS and IS on <code>P</code> will make at least one unnecessary comparison (i.e., comparing elements that are already in correct order)"
+     ],
+     "answer": [
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider the given Python program.</p><pre>def outer():<br>     x = []<br>     def inner(val):<br>          x.append(val)<br>          return x<br>     return inner<br>f1 = outer()<br>f2 = outer()<br>print(f1(10))   # Line P<br>print(f1(20))   # Line Q<br>print(f2(30))   # Line R<br>print(f1(40))   # Line S</pre><p>Which of the following options is/are correct?</p>",
+     "options": [
+      "<code>f1</code> and <code>f2</code> share the same list <code>x</code>",
+      "Output of <code>Line Q</code> is <code>[10, 20]</code>",
+      "Output of <code>Line R</code> is <code>[10, 20, 30]</code>",
+      "Output of <code>Line S</code> is <code>[10, 20, 40]</code>"
+     ],
+     "answer": [
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider a table <code>Employee(EmpID, TeamID)</code>, where the column <code>EmpID</code> (ID of an employee) is the primary key. The column <code>TeamID</code> denotes the team ID of the team of which the employee is a member. <code>TeamID</code> is a NOT NULL column.</p><p>We want to display the size of the team (denoted as <code>TeamSize</code>) in which each employee is a member by using SQL. As an example, the desired output for the given <code>Employee</code> table is also shown in tabular form.</p><p>Which of the following is/are correct?</p><div class=\"fig tables\"><table><caption><code>Employee</code></caption><tr><td><code>EmpID</code></td><td><code>TeamID</code></td></tr><tr><td>1</td><td>8</td></tr><tr><td>2</td><td>8</td></tr><tr><td>3</td><td>8</td></tr><tr><td>4</td><td>7</td></tr><tr><td>5</td><td>7</td></tr><tr><td>6</td><td>9</td></tr></table><table><caption>Output</caption><tr><td><code>EmpID</code></td><td><code>TeamSize</code></td></tr><tr><td>1</td><td>3</td></tr><tr><td>2</td><td>3</td></tr><tr><td>3</td><td>3</td></tr><tr><td>4</td><td>2</td></tr><tr><td>5</td><td>2</td></tr><tr><td>6</td><td>1</td></tr></table></div>",
+     "options": [
+      "<pre>SELECT E.EmpID, B.TeamSize<br>FROM Employee AS E, (SELECT TeamID, COUNT(TeamID) AS<br>TeamSize FROM Employee GROUP BY TeamID) AS B<br>WHERE E.TeamID = B.TeamID</pre>",
+      "<pre>SELECT A.EmpID, COUNT(B.TeamID) AS TeamSize<br>FROM Employee AS A, Employee AS B<br>WHERE A.TeamID = B.TeamID AND A.EmpID = B.EmpID<br>GROUP BY A.EmpID</pre>",
+      "<pre>SELECT B.EmpID, B.TeamSize<br>FROM (SELECT EmpID, COUNT(TeamID) AS TeamSize<br>FROM Employee GROUP BY EmpID) AS B</pre>",
+      "<pre>SELECT A.EmpID, B.TeamSize<br>FROM Employee AS A, (SELECT COUNT(TeamID) AS TeamSize FROM<br>Employee GROUP BY TeamID) AS B<br>WHERE A.TeamID = B.TeamID</pre>"
+     ],
+     "answer": [
+      "A"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Let $M = (I_n - \\frac{1}{n}\\,\\mathbf{11}^T)$ be a matrix, where $\\mathbf{1} = (1,1,1,\\ldots,1)^T \\in \\mathbb{R}^n$ and $I_n$ is the identity matrix of order $n.$</p><p>Which of the following options is/are correct?</p>",
+     "options": [
+      "$M^T = M$",
+      "$M^2 = I_n$",
+      "$\\mathit{Trace}(M) = n$",
+      "$M$ is a projection matrix"
+     ],
+     "answer": [
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Let $X_1, X_2, \\ldots., X_n$ be $n$ independent random variables. Each of the random variables follows $\\mathit{Normal}(\\mu = 0, \\sigma^2 = 1)$ distribution. Define $\\bar{X} = \\frac{1}{n}\\sum_{i=1}^{n}X_i$&nbsp;.</p><p>Which of the following statements is/are correct?</p>",
+     "options": [
+      "$\\sum_{i=1}^{n}{X_i}^2$ follows Chi-square distribution with $n$ degrees of freedom.",
+      "$\\sum_{i=1}^{n}(X_i - \\bar{X})^2$ follows Chi-square distribution with $(n - 1)$ degrees of freedom.",
+      "${X_1}^2 + {X_n}^2$ follows exponential distribution with mean 2.",
+      "$\\left(\\sqrt{n}\\,\\bar{X}\\right)^2$ follows Chi-square distribution with 2 degrees of freedom."
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Let $X$ be a discrete valued random variable with cumulative distribution function $F(x).$</p><p>Which of the following statements is/are correct?</p>",
+     "options": [
+      "$F(x)$ is always a positive function.",
+      "$F(x)$ is a non-decreasing function.",
+      "$F(x)$ has jump discontinuity.",
+      "$F(x)$ is a left continuous function."
+     ],
+     "answer": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider that Linear Ridge Regression is being used to learn a prediction function $y_{pred} = w^T x,$ where $w, x \\in \\mathbb{R}^2$ and Mean Absolute Error (MAE) is used to measure the prediction error. A weight of 0.20 is associated with the regularizer.</p><p>At an intermediate step of the training process, assume that the parameter $w = [-3.00,\\ 4.00]^T.$ In the next step, for the input $x = [1.00,\\ 2.00]^T,$ the predicted value of $y$ is noted. Let the relation between $x = [x_1,\\ x_2]^T$ and the true value of $y$ be $y_{true} = x_1 + x_2.$</p><p>The value of the overall regularized loss function for this instance is _______&nbsp;. (Rounded off to <b>two</b> decimal places)</p>",
+     "answer": {
+      "min": 6.9,
+      "max": 7.1
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider a fully-connected feed-forward multi-layer perceptron. It has 30 neurons in the input layer, followed by two hidden layers and an output layer. The first hidden layer has 4 neurons and the second hidden layer has 3 neurons. The output layer has only one neuron. Assume that no bias parameters are used.</p><p>The number of learnable parameters in the multi-layer perceptron is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 135,
+      "max": 135
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A clinic specializes in testing for a disease <code>D</code>. The result of the test can be either positive or negative.</p><p>A study revealed that if a person suffers from the disease <code>D</code>, the test result in that clinic comes out positive 80% of the time, and negative 20% of the time. If a person is not suffering from the disease <code>D</code>, the test comes out positive 10% of the time and negative 90% of the time. It is also known that among the general population, the disease <code>D</code> occurs in 30% of the individuals.</p><p>If a person tests positive for <code>D</code> in that clinic, the probability that he/she actually suffers from the disease <code>D</code> is __________&nbsp;. (Rounded off to <b>two</b> decimal places)</p>",
+     "answer": {
+      "min": 0.76,
+      "max": 0.78
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider the given Python program.</p><pre>def fun(L, i=0):<br>     if i &gt;= len(L)-1:<br>          return 0<br>     if L[i] &gt; L[i+1]:<br>          L[i+1], L[i] = L[i], L[i+1]<br>          return 1+fun(L, i+1)<br>     else:<br>          return fun(L, i+1)<br>data = [5, 3, 4, 1, 2]<br>count = 0<br>for _ in range(len(data)):<br>     count += fun(data)<br>print(count)</pre><p>The output of the program is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 8,
+      "max": 8
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let there be two relations $X$ and $Y$ as shown. $X$ has three columns $P,$ $Q$ and $R.$ $Y$ has two columns $P$ and $S.$</p><div class=\"fig tables\"><table><caption>$X$</caption><tr><td>$P$</td><td>$Q$</td><td>$R$</td></tr><tr><td>P1</td><td>Q1</td><td>R1</td></tr><tr><td>P2</td><td>Q2</td><td>R2</td></tr><tr><td>P3</td><td>Q3</td><td>R2</td></tr></table><table><caption>$Y$</caption><tr><td>$P$</td><td>$S$</td></tr><tr><td>P1</td><td>10</td></tr><tr><td>P1</td><td>15</td></tr><tr><td>P2</td><td>20</td></tr><tr><td>P3</td><td>1</td></tr></table></div><p>Consider that the following tuple relational calculus expression is evaluated.</p><p>$$\\{t|t \\in X \\wedge \\exists z \\in X(t[P] = z[P]) \\wedge \\exists m \\in Y\\ (m[P] = t[P] \\wedge m[S] &gt; 1)\\}$$</p><p>The number of tuples that will be returned is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 2,
+      "max": 3
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let <code>Account</code> be a relation as shown.</p><div class=\"fig tables\"><table><caption><code>Account</code></caption><tr><td><code>AccNo</code></td><td><code>Balance</code></td></tr><tr><td>A1</td><td>5000</td></tr><tr><td>A2</td><td>5000</td></tr><tr><td>A3</td><td>10000</td></tr><tr><td>A4</td><td>15000</td></tr><tr><td>A5</td><td>18000</td></tr></table></div><p>Consider the given SQL query.</p><pre>SELECT AccNo FROM Account AS A<br>WHERE (SELECT COUNT(*) FROM Account AS B<br>WHERE A.Balance &lt; B.Balance) &gt;= (SELECT COUNT(*)<br>FROM Account AS C WHERE A.Balance &gt; C.Balance)</pre><p>The number of rows returned by the SQL query is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 3,
+      "max": 3
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider an ER model with the entities <code>E1(A<sub>11</sub>,A<sub>12</sub>,A<sub>13</sub>)</code> and <code>E2(A<sub>21</sub>,A<sub>22</sub>,A<sub>23</sub>)</code>, where, <code>A<sub>11</sub></code>, <code>A<sub>12</sub></code>, <code>A<sub>13</sub></code> are the attributes of <code>E1</code>, and <code>A<sub>21</sub></code>, <code>A<sub>22</sub></code>, <code>A<sub>23</sub></code> are the attributes of <code>E2</code>. Let <code>A<sub>22</sub></code> be a multi-valued attribute. <code>A<sub>11</sub></code> and <code>A<sub>21</sub></code> are the primary keys of E1 and E2, respectively.</p><p>Let <code>R12</code> be a many-to-many relationship between <code>E1</code> and <code>E2</code>. Participation of both <code>E1</code> and <code>E2</code> in <code>R12</code> is total.</p><p>The minimum number of relations required to convert the ER model into relational model (assuming there is no other functional dependency) where each relation is in third normal form (3NF) is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 4,
+      "max": 4
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>For a given data set $\\{x_1,\\ x_2, \\ldots., x_n\\},$ where $n = 100,$ it is known that</p><p>$$\\frac{1}{2000}\\sum_{i=1}^{n}\\sum_{j=1}^{n}(x_i - x_j)^2 = 99$$</p><p>Let us denote $\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n}x_i$</p><p>The value of $\\frac{1}{99}\\sum_{i=1}^{n}(x_i - \\bar{x})^2$ is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 10,
+      "max": 10
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let $X$ be a random variable that follows $\\mathit{Uniform}(-1,1)$ distribution. The conditional distribution of the random variable $Y$ given $X = x$ is the $\\mathit{Uniform}(x^2 - 0.1, x^2 + 0.1)$ distribution.</p><p>The value of $\\mathit{correlation}(X, Y)$ is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 0,
+      "max": 0
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let $A_{5\\times5}$ be a matrix such that each of its elements follows $\\mathit{Bernoulli}(p = 0.50)$ distribution independently.</p><p>The probability that the row-sum of the second row and the column-sum of the third column are both equal to 3 is ________&nbsp;. (Rounded off to <b>two</b> decimal places)</p>",
+     "answer": {
+      "min": 0.08,
+      "max": 0.12
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let $A = \\left(I_n - \\frac{1}{n}\\,\\mathbf{11}^T\\right)$ be a matrix, where $\\mathbf{1} = (1,1,1,\\ldots,1)^T \\in \\mathbb{R}^n$ and $I_n$ is the identity matrix of order $n.$</p><p>The value of $\\max\\limits_{S} x^T A x$ , where $S = \\{x \\in \\mathbb{R}^n|\\ x^T x = 1\\},$ is __________&nbsp;. (Answer in <b>integer</b>)</p>",
+     "answer": {
+      "min": 1,
+      "max": 1
+     }
+    }
+   ]
+  }
+ ]
+}

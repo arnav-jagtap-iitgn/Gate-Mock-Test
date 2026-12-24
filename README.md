@@ -17,10 +17,11 @@ A practice website for the GATE exam that follows the look and flow of the offic
 
 | Paper | Subject | Questions | Marks |
 | --- | --- | --- | --- |
+| DA-2026 | Data Science and Artificial Intelligence | 65 | 100 |
 | EC-2026 | Electronics and Communication Engineering | 65 | 100 |
 | EC-2025 | Electronics and Communication Engineering | 65 | 100 |
 
-Questions and answer keys are taken from the official GATE papers. Diagrams are redrawn and may differ slightly in style from the originals. Attempts and results are saved only in your own browser, unless you choose "Publish result" on the scorecard, which also saves your score and analysis with the site owner.
+Questions and answer keys are taken from the official GATE papers. Diagrams in the EC papers are redrawn and may differ slightly in style from the originals. Attempts and results are saved only in your own browser, unless you choose "Publish result" on the scorecard, which also saves your score and analysis with the site owner.
 
 ## Report a problem
 

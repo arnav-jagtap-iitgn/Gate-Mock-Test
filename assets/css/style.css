@@ -67,6 +67,11 @@ table.grid { border-collapse: collapse; width: 100%; }
 .q-text p { margin: 0 0 12px; }
 .q-text .katex, .opt .katex { font-size: 1.12em; }
 .fig { margin: 8px 0 14px; overflow-x: auto; }
+.tables { display: flex; flex-wrap: wrap; gap: 0 48px; align-items: flex-start; }
+.tables caption { padding-bottom: 4px; }
+.q-text pre, .opt pre, .q-text code, .opt code { font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace; font-size: 17px; }
+.q-text pre, .opt pre { margin: 0; font-size: 16px; line-height: 1.35; overflow-x: auto; }
+.q-text pre { margin-bottom: 12px; }
 .roman { display: grid; grid-template-columns: 40px 1fr; margin: 0 0 12px 28px; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 .options { margin-top: 14px; }
