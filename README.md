@@ -78,7 +78,7 @@ Special answer keys: `"MTA"` gives marks to all. An MCQ list such as `["A", "C"]
 ### Writing content
 
 - Inline math is `$…$` and display math is `$$…$$`. JSON needs every LaTeX backslash doubled: `"$\\frac{1}{2}$"`.
-- Figures: `<img src=\"images/q12.png\" alt=\"…\">`, relative to the paper's folder. They work in questions, options, passages and solutions.
+- Figures: `<img src=\"images/q12.png\" alt=\"…\" width=\"900\" height=\"600\">`, relative to the paper's folder. `width` and `height` are the image's size in pixels and keep the page from jumping while it loads. Add `style=\"width:450px\"` to show it smaller. They work in questions, options, passages and solutions.
 - Use `<br>` for line breaks and `<table>` for tables. For currency write USD or Rs., since `$` starts math.
 
 ### Converting a question paper PDF

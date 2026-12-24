@@ -60,7 +60,7 @@ table.grid { border-collapse: collapse; width: 100%; }
 .no-row { font-weight: bold; font-size: 15px; }
 .q-scroll { flex: 1; overflow: auto; padding: 14px; }
 .q-text, .opt, .passage { font-size: 16px; }
-.q-text img, .opt img, .passage img, .sol img { max-width: 100%; vertical-align: middle; }
+.q-text img, .opt img, .passage img, .sol img { max-width: 100%; height: auto; vertical-align: middle; }
 .q-text table, .passage table, .sol table { border-collapse: collapse; margin: 8px 0; }
 .q-text td, .q-text th, .passage td, .passage th, .sol td, .sol th { border: 1px solid #666; padding: 5px 12px; text-align: center; }
 .passage { border-left: 4px solid #4e85c5; background: #f5f9fd; padding: 8px 14px; margin-bottom: 14px; }

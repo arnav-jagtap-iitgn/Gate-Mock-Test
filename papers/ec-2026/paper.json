@@ -37,7 +37,7 @@
     {
      "type": "MCQ",
      "marks": 1,
-     "question": "<p>The figure below has exactly three intersecting line segments with a rectangular portion WXYZ missing. Which one of the following options P, Q, R, and S is the missing portion WXYZ?</p><div class=\"fig\"><img src=\"images/q3.png\" alt=\"Three line segments crossing a missing rectangle WXYZ, with candidate portions P, Q, R and S\" style=\"width:464px\"></div>",
+     "question": "<p>The figure below has exactly three intersecting line segments with a rectangular portion WXYZ missing. Which one of the following options P, Q, R, and S is the missing portion WXYZ?</p><div class=\"fig\"><img src=\"images/q3.png\" alt=\"Three line segments crossing a missing rectangle WXYZ, with candidate portions P, Q, R and S\" width=\"1288\" height=\"1554\" style=\"width:464px\"></div>",
      "options": [
       "P",
       "Q",
@@ -109,7 +109,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>The city of Atlantis was crafted by the God of the seas, Poseidon. It was made of alternating concentric circular rings of land (shaded) and water (not shaded) as represented in the figure (not to scale). The radius of Inner Island was 2.5 stades (a unit of length used in ancient Greece). The water surrounding Inner Island was one stade wide (length AB). This was surrounded by two pairs of alternating rings of land and water. The first pair of land and water was two stades wide each (lengths BC and CD), and the outer pair is three stades wide each (lengths DE and EF).</p><p>The ratio of the surface area of the land to that of the water in the city of Atlantis is _________ (round off to two decimal places).</p><div class=\"fig\"><img src=\"images/q9.png\" alt=\"Concentric rings of land and water with points A to F\" style=\"width:339px\"></div>",
+     "question": "<p>The city of Atlantis was crafted by the God of the seas, Poseidon. It was made of alternating concentric circular rings of land (shaded) and water (not shaded) as represented in the figure (not to scale). The radius of Inner Island was 2.5 stades (a unit of length used in ancient Greece). The water surrounding Inner Island was one stade wide (length AB). This was surrounded by two pairs of alternating rings of land and water. The first pair of land and water was two stades wide each (lengths BC and CD), and the outer pair is three stades wide each (lengths DE and EF).</p><p>The ratio of the surface area of the land to that of the water in the city of Atlantis is _________ (round off to two decimal places).</p><div class=\"fig\"><img src=\"images/q9.png\" alt=\"Concentric rings of land and water with points A to F\" width=\"942\" height=\"972\" style=\"width:339px\"></div>",
      "options": [
       "0.45",
       "0.60",
@@ -121,7 +121,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>If</p><div class=\"fig\"><img src=\"images/q10a.png\" alt=\"Ref Fig over 12 34, and its transformed image\" style=\"width:175px\"></div><p>Then</p><div class=\"fig\"><img src=\"images/q10b.png\" alt=\"GATE - 2026 over Aptitude Test, and a question mark\" style=\"width:207px\"></div><div class=\"fig\"><img src=\"images/q10c.png\" alt=\"Candidate images P, Q, R and S\" style=\"width:461px\"></div>",
+     "question": "<p>If</p><div class=\"fig\"><img src=\"images/q10a.png\" alt=\"Ref Fig over 12 34, and its transformed image\" width=\"485\" height=\"152\" style=\"width:175px\"></div><p>Then</p><div class=\"fig\"><img src=\"images/q10b.png\" alt=\"GATE - 2026 over Aptitude Test, and a question mark\" width=\"574\" height=\"154\" style=\"width:207px\"></div><div class=\"fig\"><img src=\"images/q10c.png\" alt=\"Candidate images P, Q, R and S\" width=\"1281\" height=\"634\" style=\"width:461px\"></div>",
      "options": [
       "P",
       "Q",
@@ -211,7 +211,7 @@
     {
      "type": "MCQ",
      "marks": 1,
-     "question": "<p>The ideal OP-AMP circuit shown in the Figure produces output voltage $V_o = x$ when the Switch, S, is open.</p><p>Which of the options represents the output voltage when S is closed?</p><div class=\"fig\"><img src=\"images/q17.png\" alt=\"Op-amp circuit with switch S\" style=\"width:377px\"></div>",
+     "question": "<p>The ideal OP-AMP circuit shown in the Figure produces output voltage $V_o = x$ when the Switch, S, is open.</p><p>Which of the options represents the output voltage when S is closed?</p><div class=\"fig\"><img src=\"images/q17.png\" alt=\"Op-amp circuit with switch S\" width=\"1048\" height=\"740\" style=\"width:377px\"></div>",
      "options": [
       "$x$",
       "$\\frac{2}{3}x$",
@@ -223,7 +223,7 @@
     {
      "type": "MCQ",
      "marks": 1,
-     "question": "<p>Consider the circuit shown in the Figure with $V_i = 3\\text{ V}$ and $V_{CC} = 12\\text{ V}$.</p><p>Assume $V_{BE} = 0.7\\text{ V}$ and $\\beta_{dc} = 99$ for the BJT.</p><p>Which of the following options is the correct value of the current $\\boldsymbol{I_o}$?</p><div class=\"fig\"><img src=\"images/q18.png\" alt=\"Op-amp and BJT circuit\" style=\"width:279px\"></div>",
+     "question": "<p>Consider the circuit shown in the Figure with $V_i = 3\\text{ V}$ and $V_{CC} = 12\\text{ V}$.</p><p>Assume $V_{BE} = 0.7\\text{ V}$ and $\\beta_{dc} = 99$ for the BJT.</p><p>Which of the following options is the correct value of the current $\\boldsymbol{I_o}$?</p><div class=\"fig\"><img src=\"images/q18.png\" alt=\"Op-amp and BJT circuit\" width=\"776\" height=\"773\" style=\"width:279px\"></div>",
      "options": [
       "60 μA",
       "6 μA",
@@ -235,7 +235,7 @@
     {
      "type": "MCQ",
      "marks": 1,
-     "question": "<p>A control system is shown in the Figure.</p><p>Which option represents the correct transfer function of the system?</p><div class=\"fig\"><img src=\"images/q19.png\" alt=\"Block diagram of the control system\" style=\"width:530px\"></div>",
+     "question": "<p>A control system is shown in the Figure.</p><p>Which option represents the correct transfer function of the system?</p><div class=\"fig\"><img src=\"images/q19.png\" alt=\"Block diagram of the control system\" width=\"1473\" height=\"551\" style=\"width:530px\"></div>",
      "options": [
       "$\\frac{1}{(s+4)^2}$",
       "$\\frac{1}{(s+4)}$",
@@ -247,7 +247,7 @@
     {
      "type": "MCQ",
      "marks": 1,
-     "question": "<p>In the circuit shown in the Figure, <i>A</i> and <i>B</i> are logic inputs and <i>Y</i> is the logic output.</p><p>Which of the following logic operations is realized by the circuit?</p><div class=\"fig\"><img src=\"images/q20.png\" alt=\"MOSFET logic circuit\" style=\"width:444px\"></div>",
+     "question": "<p>In the circuit shown in the Figure, <i>A</i> and <i>B</i> are logic inputs and <i>Y</i> is the logic output.</p><p>Which of the following logic operations is realized by the circuit?</p><div class=\"fig\"><img src=\"images/q20.png\" alt=\"MOSFET logic circuit\" width=\"1232\" height=\"1030\" style=\"width:444px\"></div>",
      "options": [
       "NOR",
       "OR",
@@ -365,7 +365,7 @@
     {
      "type": "MSQ",
      "marks": 1,
-     "question": "<p>Figure shows the output characteristics of two different Bipolar Junction Transistors (BJT), BJT 1 with magnitude of Early voltage |$V_{A1}$|, and BJT 2 with magnitude of Early voltage |$V_{A2}$|.</p><p>Which of the following options is/are correct regarding the Early voltages?</p><div class=\"fig\"><img src=\"images/q29.png\" alt=\"Output characteristics of BJT 1 and BJT 2\" style=\"width:314px\"></div>",
+     "question": "<p>Figure shows the output characteristics of two different Bipolar Junction Transistors (BJT), BJT 1 with magnitude of Early voltage |$V_{A1}$|, and BJT 2 with magnitude of Early voltage |$V_{A2}$|.</p><p>Which of the following options is/are correct regarding the Early voltages?</p><div class=\"fig\"><img src=\"images/q29.png\" alt=\"Output characteristics of BJT 1 and BJT 2\" width=\"871\" height=\"745\" style=\"width:314px\"></div>",
      "options": [
       "|$V_{A1}$| &gt; |$V_{A2}$|",
       "|$V_{A1}$| is infinitely large",
@@ -380,7 +380,7 @@
     {
      "type": "NAT",
      "marks": 1,
-     "question": "<p>The output voltage $V_o$ (in Volt) for the network given in the Figure is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q30.png\" alt=\"Resistor network with 1 mA and 6 V sources\" style=\"width:424px\"></div>",
+     "question": "<p>The output voltage $V_o$ (in Volt) for the network given in the Figure is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q30.png\" alt=\"Resistor network with 1 mA and 6 V sources\" width=\"1178\" height=\"711\" style=\"width:424px\"></div>",
      "answer": {
       "min": 0.95,
       "max": 1.05
@@ -389,7 +389,7 @@
     {
      "type": "NAT",
      "marks": 1,
-     "question": "<p>Consider the circuit shown in the Figure, where the input $v_i(t)$ is in Volt.</p><p>The average power (in mW) dissipated in the load resistance of 1 kΩ at the resonant frequency is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q31.png\" alt=\"Parallel RLC circuit\" style=\"width:418px\"></div>",
+     "question": "<p>Consider the circuit shown in the Figure, where the input $v_i(t)$ is in Volt.</p><p>The average power (in mW) dissipated in the load resistance of 1 kΩ at the resonant frequency is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q31.png\" alt=\"Parallel RLC circuit\" width=\"1162\" height=\"598\" style=\"width:418px\"></div>",
      "answer": {
       "min": 71.5,
       "max": 72.5
@@ -425,7 +425,7 @@
     {
      "type": "NAT",
      "marks": 1,
-     "question": "<p>The negative edge triggered JK flip-flop in the Figure has J and K inputs tied to Logic High and a square wave of 10 cycles/second is applied to its clock (C) input.</p><p>The frequency of the output Q (in cycles/second) is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q35.png\" alt=\"JK flip-flop\" style=\"width:182px\"></div>",
+     "question": "<p>The negative edge triggered JK flip-flop in the Figure has J and K inputs tied to Logic High and a square wave of 10 cycles/second is applied to its clock (C) input.</p><p>The frequency of the output Q (in cycles/second) is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q35.png\" alt=\"JK flip-flop\" width=\"505\" height=\"464\" style=\"width:182px\"></div>",
      "answer": {
       "min": 4.9,
       "max": 5.1
@@ -470,7 +470,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>In the given circuit, <i>L</i> = 1 μH and <i>C</i> = 1 μF. The phasor diagram for $I_C$ and $I_L$ is also shown. Assume that the phase (θ<sub>1</sub> + θ<sub>2</sub>) is 90<sup>o</sup> at a frequency of 159.15 kHz.</p><p>Among the following options, what is the nearest integer value of $R_C \\times R_L$?</p><div class=\"fig\"><img src=\"images/q39.png\" alt=\"RC and RL branches with phasor diagram\" style=\"width:508px\"></div>",
+     "question": "<p>In the given circuit, <i>L</i> = 1 μH and <i>C</i> = 1 μF. The phasor diagram for $I_C$ and $I_L$ is also shown. Assume that the phase (θ<sub>1</sub> + θ<sub>2</sub>) is 90<sup>o</sup> at a frequency of 159.15 kHz.</p><p>Among the following options, what is the nearest integer value of $R_C \\times R_L$?</p><div class=\"fig\"><img src=\"images/q39.png\" alt=\"RC and RL branches with phasor diagram\" width=\"1412\" height=\"539\" style=\"width:508px\"></div>",
      "options": [
       "0",
       "1",
@@ -482,7 +482,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>For the control system shown in the Figure, the transfer function of a plant, $G(s) = \\frac{1}{(s+1)(s+2)}$ is connected in cascade with a compensator $C(s) = K\\,(s + \\alpha),$ where $K$ and $\\alpha$ are positive real valued constants.</p><p>Which of the following pairs $(K, \\alpha)$ represent the correct values for the closed loop system to have poles at $\\left(-3 \\pm j\\sqrt{5}\\right)$?</p><div class=\"fig\"><img src=\"images/q40.png\" alt=\"Block diagram of the control system\" style=\"width:501px\"></div>",
+     "question": "<p>For the control system shown in the Figure, the transfer function of a plant, $G(s) = \\frac{1}{(s+1)(s+2)}$ is connected in cascade with a compensator $C(s) = K\\,(s + \\alpha),$ where $K$ and $\\alpha$ are positive real valued constants.</p><p>Which of the following pairs $(K, \\alpha)$ represent the correct values for the closed loop system to have poles at $\\left(-3 \\pm j\\sqrt{5}\\right)$?</p><div class=\"fig\"><img src=\"images/q40.png\" alt=\"Block diagram of the control system\" width=\"1392\" height=\"286\" style=\"width:501px\"></div>",
      "options": [
       "2, 3",
       "3, 4",
@@ -566,7 +566,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>Consider the discrete time system (S) with input <i>x</i>[<i>n</i>] and output <i>y</i>[<i>n</i>] as shown in the Figure. The two sub-systems represented by their impulse responses $h_1[n]$ and $h_2[n]$ are linear and time invariant.</p><p>Which of the following statements is necessarily TRUE?</p><div class=\"fig\"><img src=\"images/q47.png\" alt=\"Block diagram of system S\" style=\"width:527px\"></div>",
+     "question": "<p>Consider the discrete time system (S) with input <i>x</i>[<i>n</i>] and output <i>y</i>[<i>n</i>] as shown in the Figure. The two sub-systems represented by their impulse responses $h_1[n]$ and $h_2[n]$ are linear and time invariant.</p><p>Which of the following statements is necessarily TRUE?</p><div class=\"fig\"><img src=\"images/q47.png\" alt=\"Block diagram of system S\" width=\"1464\" height=\"417\" style=\"width:527px\"></div>",
      "options": [
       "<i>S</i> is causal.",
       "<i>S</i> is linear and time invariant.",
@@ -578,7 +578,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>A Boolean function, <i>f</i>(<i>x,y,z</i>) with <i>x</i> as MSB and <i>z</i> as LSB is realized by 4:1 multiplexer (MUX) with select lines, S<sub>1</sub> and S<sub>0</sub> ( S<sub>1</sub> is MSB, S<sub>0</sub> is LSB) and inputs, I<sub>0</sub>, I<sub>1</sub>, I<sub>2</sub>, I<sub>3</sub> as shown in the Figure.</p><p>Which of the following options is the correct expression of <i>f</i>(<i>x,y,z</i>)?</p><div class=\"fig\"><img src=\"images/q48.png\" alt=\"4:1 multiplexer\" style=\"width:411px\"></div>",
+     "question": "<p>A Boolean function, <i>f</i>(<i>x,y,z</i>) with <i>x</i> as MSB and <i>z</i> as LSB is realized by 4:1 multiplexer (MUX) with select lines, S<sub>1</sub> and S<sub>0</sub> ( S<sub>1</sub> is MSB, S<sub>0</sub> is LSB) and inputs, I<sub>0</sub>, I<sub>1</sub>, I<sub>2</sub>, I<sub>3</sub> as shown in the Figure.</p><p>Which of the following options is the correct expression of <i>f</i>(<i>x,y,z</i>)?</p><div class=\"fig\"><img src=\"images/q48.png\" alt=\"4:1 multiplexer\" width=\"1142\" height=\"797\" style=\"width:411px\"></div>",
      "options": [
       "$xz + y$",
       "$x\\bar{y} + z$",
@@ -590,7 +590,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>A shift-left Shift Register (SR) and a D flip-flop are connected to a synchronized clock as shown in the Figure. Assume that the SR and D flip-flops are initially cleared and the XOR gate has no propagation delay.</p><p>Which of the following options gives the correct binary representation (b<sub>7</sub>b<sub>6</sub>b<sub>5</sub>b<sub>4</sub>b<sub>3</sub>b<sub>2</sub>b<sub>1</sub>b<sub>0</sub>) of the content of the shift register immediately after the 5<sup>th</sup> clock transition (positive edge)?</p><div class=\"fig\"><img src=\"images/q49.png\" alt=\"Shift register, D flip-flop and XOR gate\" style=\"width:427px\"></div>",
+     "question": "<p>A shift-left Shift Register (SR) and a D flip-flop are connected to a synchronized clock as shown in the Figure. Assume that the SR and D flip-flops are initially cleared and the XOR gate has no propagation delay.</p><p>Which of the following options gives the correct binary representation (b<sub>7</sub>b<sub>6</sub>b<sub>5</sub>b<sub>4</sub>b<sub>3</sub>b<sub>2</sub>b<sub>1</sub>b<sub>0</sub>) of the content of the shift register immediately after the 5<sup>th</sup> clock transition (positive edge)?</p><div class=\"fig\"><img src=\"images/q49.png\" alt=\"Shift register, D flip-flop and XOR gate\" width=\"1185\" height=\"850\" style=\"width:427px\"></div>",
      "options": [
       "00011111",
       "10111111",
@@ -602,7 +602,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>A small signal source, $V_i(t) = A\\cos(10^5t) + B\\sin(10^7t)$ is applied to a BJT circuit as shown in the Figure.</p><p>Assume zero source resistance, $V_{BE}$ = 0.7 V, $\\beta_{dc}$ = 99, Early voltage = 100 V and Thermal voltage = 25 mV. Effect of internal parasitic capacitances of the BJT may be neglected.</p><p>Which expression is the best approximation of the output voltage $V_o(t)$?</p><div class=\"fig\"><img src=\"images/q50.png\" alt=\"BJT amplifier circuit\" style=\"width:382px\"></div>",
+     "question": "<p>A small signal source, $V_i(t) = A\\cos(10^5t) + B\\sin(10^7t)$ is applied to a BJT circuit as shown in the Figure.</p><p>Assume zero source resistance, $V_{BE}$ = 0.7 V, $\\beta_{dc}$ = 99, Early voltage = 100 V and Thermal voltage = 25 mV. Effect of internal parasitic capacitances of the BJT may be neglected.</p><p>Which expression is the best approximation of the output voltage $V_o(t)$?</p><div class=\"fig\"><img src=\"images/q50.png\" alt=\"BJT amplifier circuit\" width=\"1062\" height=\"742\" style=\"width:382px\"></div>",
      "options": [
       "$-9.1[A\\cos(10^5t) + B\\sin(10^7t)]$",
       "$9.1[A\\cos(10^5t) - B\\sin(10^7t)]$",
@@ -614,7 +614,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>Consider the two-port network as shown in the Figure.</p><p>Which of the following options provides the correct set of values of A, B, C and D parameters?</p><div class=\"fig\"><img src=\"images/q51.png\" alt=\"Two-port T network\" style=\"width:316px\"></div>",
+     "question": "<p>Consider the two-port network as shown in the Figure.</p><p>Which of the following options provides the correct set of values of A, B, C and D parameters?</p><div class=\"fig\"><img src=\"images/q51.png\" alt=\"Two-port T network\" width=\"878\" height=\"443\" style=\"width:316px\"></div>",
      "options": [
       "A = 1/2, B = 3×10<sup>3</sup> Ω, C = 10<sup>-3</sup> Ω<sup>-1</sup>, D = 1/2",
       "A = 2, B = 3 Ω, C = 1 Ω<sup>-1</sup>, D = 2",
@@ -638,7 +638,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>A circuit using an ideal OP-AMP is shown in the Figure.</p><p>Which of the following options gives the correct value of the current $I_X$?</p><div class=\"fig\"><img src=\"images/q53.png\" alt=\"Op-amp circuit\" style=\"width:376px\"></div>",
+     "question": "<p>A circuit using an ideal OP-AMP is shown in the Figure.</p><p>Which of the following options gives the correct value of the current $I_X$?</p><div class=\"fig\"><img src=\"images/q53.png\" alt=\"Op-amp circuit\" width=\"1045\" height=\"526\" style=\"width:376px\"></div>",
      "options": [
       "2.0 mA",
       "1.5 mA",
@@ -727,7 +727,7 @@
     {
      "type": "NAT",
      "marks": 2,
-     "question": "<p>Consider the unity negative feedback control system shown in the Figure.</p><p>The value of gain <i>K</i> (&gt;0) at which the given system will remain marginally stable is __.</p><p>(<i>Answer in integer</i>)</p><div class=\"fig\"><img src=\"images/q59.png\" alt=\"Unity feedback control system\" style=\"width:448px\"></div>",
+     "question": "<p>Consider the unity negative feedback control system shown in the Figure.</p><p>The value of gain <i>K</i> (&gt;0) at which the given system will remain marginally stable is __.</p><p>(<i>Answer in integer</i>)</p><div class=\"fig\"><img src=\"images/q59.png\" alt=\"Unity feedback control system\" width=\"1245\" height=\"279\" style=\"width:448px\"></div>",
      "answer": {
       "min": 1386.0,
       "max": 1386.0
@@ -736,7 +736,7 @@
     {
      "type": "NAT",
      "marks": 2,
-     "question": "<p>An <i>n</i>-channel MOSFET is connected as shown in the Figure.</p><p>Assume $V_{TH} = 1\\text{ V}, V_{DD} = 5\\text{ V},$ and $\\mu C_{ox}\\left(\\frac{W}{L}\\right) = 2\\text{ mA V}^{-2}$ and neglect channel length modulation effects.</p><p>The gate voltage $(V_G)$ of the <i>n</i>-channel MOSFET (in Volt) is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q60.png\" alt=\"n-channel MOSFET circuit\" style=\"width:148px\"></div>",
+     "question": "<p>An <i>n</i>-channel MOSFET is connected as shown in the Figure.</p><p>Assume $V_{TH} = 1\\text{ V}, V_{DD} = 5\\text{ V},$ and $\\mu C_{ox}\\left(\\frac{W}{L}\\right) = 2\\text{ mA V}^{-2}$ and neglect channel length modulation effects.</p><p>The gate voltage $(V_G)$ of the <i>n</i>-channel MOSFET (in Volt) is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q60.png\" alt=\"n-channel MOSFET circuit\" width=\"410\" height=\"731\" style=\"width:148px\"></div>",
      "answer": {
       "min": 2.5,
       "max": 2.6
@@ -745,7 +745,7 @@
     {
      "type": "NAT",
      "marks": 2,
-     "question": "<p>Consider the square region <i>R</i> in the <i>X</i>-<i>Y</i> plane as shown with the dark shading in the Figure. The value of $\\iint_R (x^2 + y^2 - 1)dxdy$ is ____.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q61.png\" alt=\"Square region R in the X-Y plane\" style=\"width:277px\"></div>",
+     "question": "<p>Consider the square region <i>R</i> in the <i>X</i>-<i>Y</i> plane as shown with the dark shading in the Figure. The value of $\\iint_R (x^2 + y^2 - 1)dxdy$ is ____.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q61.png\" alt=\"Square region R in the X-Y plane\" width=\"769\" height=\"684\" style=\"width:277px\"></div>",
      "answer": {
       "min": 0.6,
       "max": 0.7
@@ -754,7 +754,7 @@
     {
      "type": "NAT",
      "marks": 2,
-     "question": "<p>Consider an ideal OP-AMP circuit as shown in the Figure.</p><p>The resistances $R_1$ = $R_2$ = $R_3$ = $R_4$ = 50 kΩ.</p><p>The magnitude of the closed loop gain is ___.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q62.png\" alt=\"Op-amp circuit\" style=\"width:273px\"></div>",
+     "question": "<p>Consider an ideal OP-AMP circuit as shown in the Figure.</p><p>The resistances $R_1$ = $R_2$ = $R_3$ = $R_4$ = 50 kΩ.</p><p>The magnitude of the closed loop gain is ___.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q62.png\" alt=\"Op-amp circuit\" width=\"759\" height=\"607\" style=\"width:273px\"></div>",
      "answer": {
       "min": 2.9,
       "max": 3.1
@@ -787,7 +787,7 @@
     {
      "type": "NAT",
      "marks": 2,
-     "question": "<p>Consider the ideal diodes D1 and D2 as shown in the Figure with cut-in voltage $V_\\gamma$ = 0 Volt and $v_i(t)$ is in Volt.</p><p>The maximum voltage (Volt) of the output $v_o(t)$ is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q65.png\" alt=\"Diode circuit\" style=\"width:519px\"></div>",
+     "question": "<p>Consider the ideal diodes D1 and D2 as shown in the Figure with cut-in voltage $V_\\gamma$ = 0 Volt and $v_i(t)$ is in Volt.</p><p>The maximum voltage (Volt) of the output $v_o(t)$ is __.</p><p>(<i>rounded off to two decimal places</i>)</p><div class=\"fig\"><img src=\"images/q65.png\" alt=\"Diode circuit\" width=\"1441\" height=\"839\" style=\"width:519px\"></div>",
      "answer": {
       "min": 3.7,
       "max": 4.3

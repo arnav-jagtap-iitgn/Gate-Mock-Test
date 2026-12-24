@@ -37,7 +37,7 @@
     {
      "type": "MCQ",
      "marks": 1,
-     "question": "<p>The four pieces of a puzzle are shown in the figure below.</p><div class=\"fig\"><img src=\"images/q3.png\" alt=\"Four black puzzle pieces\" style=\"width:560px\"></div><p>Which one of the figures labelled as P, Q, R, and S can be constructed by using each of the four pieces only once without overlaps?</p><div class=\"fig\"><div style=\"display:inline-grid;grid-template-columns:auto auto;gap:14px 130px;text-align:center\"><div><img src=\"images/q3p.png\" alt=\"Figure P\" style=\"width:150px\"><br>P</div><div><img src=\"images/q3q.png\" alt=\"Figure Q\" style=\"width:150px\"><br>Q</div><div><img src=\"images/q3r.png\" alt=\"Figure R\" style=\"width:150px\"><br>R</div><div><img src=\"images/q3s.png\" alt=\"Figure S\" style=\"width:150px\"><br>S</div></div></div>",
+     "question": "<p>The four pieces of a puzzle are shown in the figure below.</p><div class=\"fig\"><img src=\"images/q3.png\" alt=\"Four black puzzle pieces\" width=\"1043\" height=\"236\" style=\"width:560px\"></div><p>Which one of the figures labelled as P, Q, R, and S can be constructed by using each of the four pieces only once without overlaps?</p><div class=\"fig\"><div style=\"display:inline-grid;grid-template-columns:auto auto;gap:14px 130px;text-align:center\"><div><img src=\"images/q3p.png\" alt=\"Figure P\" width=\"235\" height=\"235\" style=\"width:150px\"><br>P</div><div><img src=\"images/q3q.png\" alt=\"Figure Q\" width=\"235\" height=\"235\" style=\"width:150px\"><br>Q</div><div><img src=\"images/q3r.png\" alt=\"Figure R\" width=\"235\" height=\"235\" style=\"width:150px\"><br>R</div><div><img src=\"images/q3s.png\" alt=\"Figure S\" width=\"235\" height=\"235\" style=\"width:150px\"><br>S</div></div></div>",
      "options": [
       "P",
       "Q",
@@ -121,7 +121,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>In the given figure, $P,$ $Q,$ and $R$ are three points on a circle of radius 10 cm with $O$ as its center, $\\overline{PQ} = \\overline{RQ},$ and $\\angle PQR = 45°.$ The figure is representative. The area of the shaded region $PQRO$ is ______________ cm<sup>2</sup>.</p><div class=\"fig\"><img src=\"images/q10.png\" alt=\"Circle with centre O, points P, Q and R, and shaded region PQRO\" style=\"width:330px\"></div>",
+     "question": "<p>In the given figure, $P,$ $Q,$ and $R$ are three points on a circle of radius 10 cm with $O$ as its center, $\\overline{PQ} = \\overline{RQ},$ and $\\angle PQR = 45°.$ The figure is representative. The area of the shaded region $PQRO$ is ______________ cm<sup>2</sup>.</p><div class=\"fig\"><img src=\"images/q10.png\" alt=\"Circle with centre O, points P, Q and R, and shaded region PQRO\" width=\"595\" height=\"640\" style=\"width:330px\"></div>",
      "options": [
       "50",
       "$25\\sqrt{2}$",
@@ -382,7 +382,7 @@
     {
      "type": "NAT",
      "marks": 1,
-     "question": "<p>Consider the game tree for a two-player turn-taking minimax game as shown in the figure. The value of a terminal node represents the utility of the game state if the game ends there. The numbers written next to the edges denote the strategies.</p><p>There are two players MAX and MIN. At any particular state of the game, MAX prefers to move to a state of maximum value. On the other hand, MIN prefers to move to a state of minimum value.</p><p>Suppose MAX starts the game at the root and has three strategies: 1, 2 and 3. Next, MIN plays and also has three strategies: 1, 2 and 3. The game ends there. Both players always take optimal strategies throughout the game.</p><p>At the root, the best strategy for MAX is ___________&nbsp;. (Answer in <b>integer</b>)</p><div class=\"fig\"><img src=\"images/q30.jpg\" alt=\"Minimax game tree with leaf values 8, 6, -1, 1, 5, 7, -4, -3, -12\" style=\"width:640px\"></div>",
+     "question": "<p>Consider the game tree for a two-player turn-taking minimax game as shown in the figure. The value of a terminal node represents the utility of the game state if the game ends there. The numbers written next to the edges denote the strategies.</p><p>There are two players MAX and MIN. At any particular state of the game, MAX prefers to move to a state of maximum value. On the other hand, MIN prefers to move to a state of minimum value.</p><p>Suppose MAX starts the game at the root and has three strategies: 1, 2 and 3. Next, MIN plays and also has three strategies: 1, 2 and 3. The game ends there. Both players always take optimal strategies throughout the game.</p><p>At the root, the best strategy for MAX is ___________&nbsp;. (Answer in <b>integer</b>)</p><div class=\"fig\"><img src=\"images/q30.jpg\" alt=\"Minimax game tree with leaf values 8, 6, -1, 1, 5, 7, -4, -3, -12\" width=\"942\" height=\"412\" style=\"width:640px\"></div>",
      "answer": {
       "min": 2,
       "max": 2
@@ -496,7 +496,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>Consider a B+ Tree where the maximum number of key values in each leaf node is 2 and the maximum number of pointers in each non-leaf node is 3. Let the content of the B+ Tree be as shown in the figure.</p><p>Which of the following options denotes the key value(s) stored in the root node after inserting a key value 3 in the given B+ Tree?</p><div class=\"fig\"><img src=\"images/q41.jpg\" alt=\"B+ tree with root keys 5 and 8 and leaves (1, 5), (7, 8), (9, 12)\" style=\"width:680px\"></div>",
+     "question": "<p>Consider a B+ Tree where the maximum number of key values in each leaf node is 2 and the maximum number of pointers in each non-leaf node is 3. Let the content of the B+ Tree be as shown in the figure.</p><p>Which of the following options denotes the key value(s) stored in the root node after inserting a key value 3 in the given B+ Tree?</p><div class=\"fig\"><img src=\"images/q41.jpg\" alt=\"B+ tree with root keys 5 and 8 and leaves (1, 5), (7, 8), (9, 12)\" width=\"1216\" height=\"392\" style=\"width:680px\"></div>",
      "options": [
       "5",
       "8",
@@ -520,7 +520,7 @@
     {
      "type": "MCQ",
      "marks": 2,
-     "question": "<p>Consider the concept hierarchies as shown in the figure.</p><p>Which of the following options denotes the total number of possible data cuboids from these concept hierarchies?</p><div class=\"fig\"><img src=\"images/q43.jpg\" alt=\"Concept hierarchies: Year, Month, Day; Country, State, City; Item Category, Item Type, Item\" style=\"width:480px\"></div>",
+     "question": "<p>Consider the concept hierarchies as shown in the figure.</p><p>Which of the following options denotes the total number of possible data cuboids from these concept hierarchies?</p><div class=\"fig\"><img src=\"images/q43.jpg\" alt=\"Concept hierarchies: Year, Month, Day; Country, State, City; Item Category, Item Type, Item\" width=\"663\" height=\"285\" style=\"width:480px\"></div>",
      "options": [
       "$4^3$",
       "$2^3$",

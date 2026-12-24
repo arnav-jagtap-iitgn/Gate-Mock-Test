@@ -25,6 +25,10 @@ function checkHtml(html, where, dir) {
   for (const m of html.matchAll(/<img\b[^>]*?\bsrc=["']([^"']+)["']/g)) {
     if (!/^(https?:|data:)/.test(m[1]) && !fs.existsSync(path.join(dir, m[1]))) errors.push(where + ': image not found: ' + m[1]);
   }
+  // Without these the page jumps when a figure loads, and a click can land on the wrong option.
+  for (const [tag] of html.matchAll(/<img\b[^>]*>/g)) {
+    if (!/\swidth=["']\d+["']/.test(tag) || !/\sheight=["']\d+["']/.test(tag)) errors.push(where + ': image needs width and height (its size in pixels): ' + tag);
+  }
 }
 
 function checkQuestion(q, where, dir, paper) {

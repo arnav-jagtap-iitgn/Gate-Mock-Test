@@ -28,6 +28,9 @@
   $('paper-name').textContent = paper.subject;
   $('cand-name').textContent = attempt.name;
 
+  // Fetch every figure now, so none arrives late while a question is being answered.
+  for (const m of App.content(JSON.stringify(paper).replace(/\\"/g, '"'), paper.id).matchAll(/<img\b[^>]*?\bsrc=["']([^"']+)/g)) new Image().src = m[1];
+
   /* ---------- drawing ---------- */
   function drawSections() {
     $('sections').innerHTML = paper.sections.map(function (sec, s) {
