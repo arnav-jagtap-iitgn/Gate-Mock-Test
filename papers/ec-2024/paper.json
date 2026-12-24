@@ -1,0 +1,783 @@
+{
+ "id": "ec-2024",
+ "code": "EC",
+ "year": 2024,
+ "title": "GATE 2024 Mock Test: EC-2024",
+ "subject": "Electronics and Communication Engineering (EC)",
+ "durationMinutes": 180,
+ "sections": [
+  {
+   "name": "General Aptitude",
+   "firstNumber": 1,
+   "questions": [
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>If ‘→’ denotes increasing order of intensity, then the meaning of the words [charm → enamor → bewitch] is analogous to [bored → _______ → weary].</p><p>Which one of the given options is appropriate to fill the blank?</p>",
+     "options": [
+      "jaded",
+      "baffled",
+      "dead",
+      "worsted"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>P, Q, R, S, and T have launched a new startup. Two of them are siblings. The office of the startup has just three rooms. All of them agree that the siblings should not share the same room.</p><p>If S and Q are single children, and the room allocations shown below are acceptable to all,</p><div class=\"fig\"><img src=\"images/q2.png\" alt=\"First allocation: P R, T S, Q. Second allocation: P Q, R T, S\" width=\"1440\" height=\"246\" style=\"width:518px\"></div><p>then, which one of the given options is the siblings?</p>",
+     "options": [
+      "P and T",
+      "P and S",
+      "T and Q",
+      "T and R"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Five years ago, the ratio of Aman’s age to his father’s age was 1:4, and five years from now, the ratio will be 2:5. What was his father’s age when Aman was born?</p>",
+     "options": [
+      "28 years",
+      "30 years",
+      "35 years",
+      "32 years"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>For a real number $x &gt; 1,$</p><p>$$\\frac{1}{\\log_2 x} + \\frac{1}{\\log_3 x} + \\frac{1}{\\log_4 x} = 1$$</p><p>The value of $x$ is</p>",
+     "options": [
+      "4",
+      "12",
+      "24",
+      "36"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The greatest prime factor of $(3^{199} - 3^{196})$ is</p>",
+     "options": [
+      "13",
+      "17",
+      "3",
+      "11"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Sequence the following sentences (P, Q, R, S) in a coherent passage:</p><div class=\"roman\"><div>P:</div><div>Shifu’s student exclaimed, “Why do you run since the bull is an illusion?”</div><div>Q:</div><div>Shifu said, “Surely my running away from the bull is also an illusion.”</div><div>R:</div><div>Shifu once proclaimed that all life is illusion.</div><div>S:</div><div>One day, when a bull gave him chase, Shifu began running for his life.</div></div>",
+     "options": [
+      "SPRQ",
+      "SRPQ",
+      "RSPQ",
+      "RPQS"
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Four identical cylindrical chalk-sticks, each of radius $r$ = 0.5 cm and length $l$ = 10 cm, are bound tightly together using a duct tape as shown in the following figure.</p><div class=\"fig\"><img src=\"images/q7.png\" alt=\"Four cylinders of radius r and length l stacked two by two and wrapped together by a tape\" width=\"992\" height=\"777\" style=\"width:357px\"></div><p>The width of the duct tape is equal to the length of the chalk-stick. The area (in cm<sup>2</sup>) of the duct tape required to wrap the bundle of chalk-sticks once, is</p>",
+     "options": [
+      "$20\\ (4 + \\pi)$",
+      "$20\\ (8 + \\pi)$",
+      "$10\\ (8 + \\pi)$",
+      "$10\\ (4 + \\pi)$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The bar chart shows the data for the percentage of population falling into different categories based on Body Mass Index (BMI) in 2003 and 2023.</p><div class=\"fig\"><img src=\"images/q8.png\" alt=\"Bar chart, percentage of population in 2023 and 2003. Obese: 25%, 15%. Overweight: 40%, 25%. Normal: 30%, 50%. Underweight: 5%, 10%\" width=\"1435\" height=\"852\" style=\"width:517px\"></div><p>Based on the data provided, which one of the following options is INCORRECT?</p>",
+     "options": [
+      "The ratio of the percentage of population falling into overweight category to the percentage of population falling into normal category has increased in 20 years.",
+      "The ratio of the percentage of population falling into underweight category to the percentage of population falling into normal category has decreased in 20 years.",
+      "The ratio of the percentage of population falling into obese category to the percentage of population falling into normal category has decreased in 20 years.",
+      "The percentage of population falling into normal category has decreased in 20 years."
+     ],
+     "answer": "C"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Examples of mirror and water reflections are shown in the figures below:</p><div class=\"fig\"><img src=\"images/q9.png\" alt=\"The figure 6 with its mirror reflection, and the figure 6 with its water reflection\" width=\"1114\" height=\"387\" style=\"width:401px\"></div><p>An object appears as the following image after first reflecting in a mirror and then reflecting on water.</p><p><img src=\"images/q9q.png\" alt=\"Digits drawn in outline: 5, dot, 2, 4\" width=\"319\" height=\"155\" style=\"width:115px\"></p><p>The original object is</p>",
+     "options": [
+      "<img src=\"images/q9a.png\" alt=\"Digits drawn in outline, option A\" width=\"326\" height=\"157\" style=\"width:117px\">",
+      "<img src=\"images/q9b.png\" alt=\"Digits drawn in outline, option B\" width=\"330\" height=\"160\" style=\"width:119px\">",
+      "<img src=\"images/q9c.png\" alt=\"Digits drawn in outline, option C\" width=\"320\" height=\"154\" style=\"width:115px\">",
+      "<img src=\"images/q9d.png\" alt=\"Digits drawn in outline, option D\" width=\"314\" height=\"154\" style=\"width:113px\">"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Two identical sheets A and B, of dimensions $24\\ \\text{cm} \\times 16\\ \\text{cm},$ can be folded into half using two distinct operations, FO1 or FO2.</p><p>In FO1, the axis of folding remains parallel to the initial long edge, and in FO2, the axis of folding remains parallel to the initial short edge.</p><p>If sheet A is folded twice using FO1, and sheet B is folded twice using FO2, the ratio of the perimeters of the final shapes of A and B is</p>",
+     "options": [
+      "14:11",
+      "11:14",
+      "18:11",
+      "11:18"
+     ],
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "name": "Electronics and Communication Engineering (EC)",
+   "firstNumber": 11,
+   "questions": [
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>The general form of the complementary function of a differential equation is given by $y(t) = (At + B)\\,e^{-2t},$ where $A$ and $B$ are real constants determined by the initial condition. The corresponding differential equation is _____.</p>",
+     "options": [
+      "$\\dfrac{\\mathrm{d}^2 y}{\\mathrm{d}t^2} + 4\\dfrac{\\mathrm{d}y}{\\mathrm{d}t} + 4y = f(t)$",
+      "$\\dfrac{\\mathrm{d}^2 y}{\\mathrm{d}t^2} + 4y = f(t)$",
+      "$\\dfrac{\\mathrm{d}^2 y}{\\mathrm{d}t^2} + 3\\dfrac{\\mathrm{d}y}{\\mathrm{d}t} + 2y = f(t)$",
+      "$\\dfrac{\\mathrm{d}^2 y}{\\mathrm{d}t^2} + 5\\dfrac{\\mathrm{d}y}{\\mathrm{d}t} + 6y = f(t)$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>In the context of Bode magnitude plots, 40 dB/decade is the same as _______.</p>",
+     "options": [
+      "12 dB/octave",
+      "6 dB/octave",
+      "20 dB/octave",
+      "10 dB/octave"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>In the feedback control system shown in the figure below $G(s) = \\dfrac{6}{s(s+1)(s+2)}.$</p><div class=\"fig\"><img src=\"images/q13.png\" alt=\"Unity negative feedback loop: R(s), summing junction, E(s), block G(s), Y(s)\" width=\"1259\" height=\"341\" style=\"width:453px\"></div><p>$R(s), Y(s),$ and $E(s)$ are the Laplace transforms of $r(t), y(t),$ and $e(t),$ respectively. If the input $r(t)$ is a unit step function, then __________.</p>",
+     "options": [
+      "$\\displaystyle\\lim_{t \\to \\infty} e(t) = 0$",
+      "$\\displaystyle\\lim_{t \\to \\infty} e(t) = \\dfrac{1}{3}$",
+      "$\\displaystyle\\lim_{t \\to \\infty} e(t) = \\dfrac{1}{4}$",
+      "$\\displaystyle\\lim_{t \\to \\infty} e(t)$ does not exist, $e(t)$ is oscillatory"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>A digital communication system transmits through a noiseless bandlimited channel $[-W\\ W].$ The received signal $z(t)$ at the output of the receiving filter is given by $z(t) = \\displaystyle\\sum_{n} b[n]x(t - nT)$ where $b[n]$ are the symbols and $x(t)$ is the overall system response to a single symbol. The received signal is sampled at $t = mT.$ The Fourier transform of $x(t)$ is $X(f).$ The Nyquist condition that $X(f)$ must satisfy for zero intersymbol interference at the receiver is ______.</p>",
+     "options": [
+      "$\\displaystyle\\sum_{m=-\\infty}^{\\infty} X\\left(f + \\dfrac{m}{T}\\right) = T$",
+      "$\\displaystyle\\sum_{m=-\\infty}^{\\infty} X\\left(f + \\dfrac{m}{T}\\right) = \\dfrac{1}{T}$",
+      "$\\displaystyle\\sum_{m=-\\infty}^{\\infty} X\\left(f + mT\\right) = T$",
+      "$\\displaystyle\\sum_{m=-\\infty}^{\\infty} X\\left(f + mT\\right) = \\dfrac{1}{T}$"
+     ],
+     "answer": "MTA"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Consider a lossless transmission line terminated with a short circuit as shown in the figure below. As one moves towards the generator from the load, the normalized impedances $z_{\\mathit{inA}},$ $z_{\\mathit{inB}},$ $z_{\\mathit{inC}},$ and $z_{\\mathit{inD}}$ (indicated in the figure) are _______.</p><div class=\"fig\"><img src=\"images/q15.png\" alt=\"Transmission line shorted at z = 0, with zinA, zinB, zinC and zinD marked at steps of λ/8 from the load towards -l\" width=\"1618\" height=\"691\" style=\"width:582px\"></div>",
+     "options": [
+      "$z_{\\mathit{inA}} = +1j\\ \\Omega\\ ,$ $z_{\\mathit{inB}} = \\infty\\ ,$ $z_{\\mathit{inC}} = -1j\\ \\Omega\\ ,$ $z_{\\mathit{inD}} = 0$",
+      "$z_{\\mathit{inA}} = \\infty\\ ,$ $z_{\\mathit{inB}} = +0.4j\\ \\Omega\\ ,$ $z_{\\mathit{inC}} = 0\\ ,$ $z_{\\mathit{inD}} = +0.4j\\ \\Omega$",
+      "$z_{\\mathit{inA}} = -1j\\ \\Omega\\ ,$ $z_{\\mathit{inB}} = 0\\ ,$ $z_{\\mathit{inC}} = +1j\\ \\Omega\\ ,$ $z_{\\mathit{inD}} = \\infty$",
+      "$z_{\\mathit{inA}} = +0.4j\\ \\Omega\\ ,$ $z_{\\mathit{inB}} = \\infty\\ ,$ $z_{\\mathit{inC}} = -0.4j\\ \\Omega\\ ,$ $z_{\\mathit{inD}} = 0$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>Let $\\hat{i}$ and $\\hat{j}$ be the unit vectors along $x$ and $y$ axes, respectively and let $A$ be a positive constant. Which one of the following statements is true for the vector fields $\\overrightarrow{F_1} = A(\\hat{i}y + \\hat{j}x)$ and $\\overrightarrow{F_2} = A(\\hat{i}y - \\hat{j}x)$ ?</p>",
+     "options": [
+      "Both $\\overrightarrow{F_1}$ and $\\overrightarrow{F_2}$ are electrostatic fields.",
+      "Only $\\overrightarrow{F_1}$ is an electrostatic field.",
+      "Only $\\overrightarrow{F_2}$ is an electrostatic field.",
+      "Neither $\\overrightarrow{F_1}$ nor $\\overrightarrow{F_2}$ is an electrostatic field."
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>In the circuit below, assume that the long channel NMOS transistor is biased in saturation. The small signal trans-conductance of the transistor is $g_m.$ Neglect body effect, channel length modulation and intrinsic device capacitances. The small signal input impedance $Z_{in}(j\\omega)$ is _______.</p><div class=\"fig\"><img src=\"images/q17.png\" alt=\"NMOS transistor with grounded drain, capacitor C1 from gate to source and CL from source to ground; Zin(jω) seen at the gate\" width=\"781\" height=\"703\" style=\"width:300px\"></div>",
+     "options": [
+      "$\\dfrac{-g_m}{C_1 C_L \\omega^2} + \\dfrac{1}{j\\omega C_1} + \\dfrac{1}{j\\omega C_L}$",
+      "$\\dfrac{g_m}{C_1 C_L \\omega^2} + \\dfrac{1}{j\\omega C_1} + \\dfrac{1}{j\\omega C_L}$",
+      "$\\dfrac{1}{j\\omega C_1} + \\dfrac{1}{j\\omega C_L}$",
+      "$\\dfrac{-g_m}{C_1 C_L \\omega^2} + \\dfrac{1}{j\\omega C_1 + j\\omega C_L}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>For the closed loop amplifier circuit shown below, the magnitude of open loop low frequency small signal voltage gain is 40. All the transistors are biased in saturation. The current source <i>I<sub>SS</sub></i> is ideal. Neglect body effect, channel length modulation and intrinsic device capacitances. The closed loop low frequency small signal voltage gain $\\dfrac{v_{out}}{v_{in}}$ (<i>rounded off to three decimal places</i>) is ____.</p><div class=\"fig\"><img src=\"images/q18.png\" alt=\"Differential pair with current mirror load, tail current source ISS, input vin and output vout fed back to the second gate\" width=\"777\" height=\"1117\" style=\"width:300px\"></div>",
+     "options": [
+      "0.976",
+      "1.000",
+      "1.025",
+      "0.488"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>For the Boolean function</p><p>$$F(A, B, C, D) = {\\textstyle\\sum} m(0,2,5,7,8,10,12,13,14,15),$$</p><p>the essential prime implicants are __________.</p>",
+     "options": [
+      "$BD, \\overline{B}\\,\\overline{D}$",
+      "$BD, AB$",
+      "$AB, \\overline{B}\\,\\overline{D}$",
+      "$BD, \\overline{B}\\,\\overline{D}, AB$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>A white Gaussian noise $w(t)$ with zero mean and power spectral density $\\dfrac{N_0}{2},$ when applied to a first-order RC low pass filter produces an output $n(t).$ At a particular time $t = t_k,$ the variance of the random variable $n(t_k)$ is ________.</p>",
+     "options": [
+      "$\\dfrac{N_0}{4RC}$",
+      "$\\dfrac{N_0}{2RC}$",
+      "$\\dfrac{N_0}{RC}$",
+      "$\\dfrac{2N_0}{RC}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>A causal and stable LTI system with impulse response $h(t)$ produces an output $y(t)$ for an input signal $x(t).$ A signal $x(0.5t)$ is applied to another causal and stable LTI system with impulse response $h(0.5t).$ The resulting output is _____.</p>",
+     "options": [
+      "$2y(0.5t)$",
+      "$4y(0.5t)$",
+      "$0.25y(2t)$",
+      "$0.25y(0.25t)$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>For non-degenerately doped n-type silicon, which one of the following plots represents the temperature ($T$) dependence of free electron concentration ($n$)?</p>",
+     "options": [
+      "<img src=\"images/q22a.png\" alt=\"Plot of log(n) against 1/T: falls steeply, then flat, then falls\" width=\"841\" height=\"465\" style=\"width:303px\">",
+      "<img src=\"images/q22b.png\" alt=\"Plot of log(n) against 1/T: flat\" width=\"854\" height=\"481\" style=\"width:307px\">",
+      "<img src=\"images/q22c.png\" alt=\"Plot of log(n) against 1/T: flat, then falls\" width=\"856\" height=\"485\" style=\"width:308px\">",
+      "<img src=\"images/q22d.png\" alt=\"Plot of log(n) against 1/T: straight line falling\" width=\"855\" height=\"481\" style=\"width:308px\">"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 1,
+     "question": "<p>In the circuit shown, the $n\\!:1$ step-down transformer and the diodes are ideal. The diodes have no voltage drop in forward biased condition. If the input voltage (in Volts) is $V_s(t) = 10\\sin\\omega t$ and the average value of load voltage $V_L(t)$ (in Volts) is $2.5/\\pi$ , the value of $n$ is ______.</p><div class=\"fig\"><img src=\"images/q23.png\" alt=\"Centre-tapped n:1 transformer rectifier with source Vs(t), diodes D1 and D2, and load RL with voltage VL(t)\" width=\"1125\" height=\"723\" style=\"width:405px\"></div>",
+     "options": [
+      "4",
+      "8",
+      "12",
+      "16"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>For a causal discrete-time LTI system with transfer function</p><p>$$H(z) = \\frac{2z^2 + 3}{\\left(z + \\frac{1}{3}\\right)\\left(z - \\frac{1}{3}\\right)}$$</p><p>which of the following statements is/are true?</p>",
+     "options": [
+      "The system is stable.",
+      "The system is a minimum phase system.",
+      "The initial value of the impulse response is 2.",
+      "The final value of the impulse response is 0."
+     ],
+     "answer": [
+      "A",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>Let $\\rho(x, y, z, t)$ and $u(x, y, z, t)$ represent density and velocity, respectively, at a point $(x, y, z)$ and time $t.$ Assume $\\dfrac{\\partial\\rho}{\\partial t}$ is continuous. Let $V$ be an arbitrary volume in space enclosed by the closed surface $S$ and $\\hat{n}$ be the outward unit normal of $S$</p><p>Which of the following equations is/are equivalent to $\\dfrac{\\partial\\rho}{\\partial t} + \\nabla \\cdot (\\rho u) = 0$ ?</p>",
+     "options": [
+      "$\\displaystyle\\int\\limits_V \\dfrac{\\partial\\rho}{\\partial t}\\,dv = -\\oint\\limits_S \\rho u \\cdot \\hat{n}\\ ds$",
+      "$\\displaystyle\\int\\limits_V \\dfrac{\\partial\\rho}{\\partial t}\\,dv = \\oint\\limits_S \\rho u \\cdot \\hat{n}\\ ds$",
+      "$\\displaystyle\\int\\limits_V \\dfrac{\\partial\\rho}{\\partial t}\\,dv = -\\displaystyle\\int\\limits_V \\nabla \\cdot (\\rho u)\\ dv$",
+      "$\\displaystyle\\int\\limits_V \\dfrac{\\partial\\rho}{\\partial t}\\,dv = \\displaystyle\\int\\limits_V \\nabla \\cdot (\\rho u)\\ dv$"
+     ],
+     "answer": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 1,
+     "question": "<p>The free electron concentration profile $n(x)$ in a doped semiconductor at equilibrium is shown in the figure, where the points A, B, and C mark three different positions. Which of the following statements is/are true?</p><div class=\"fig\"><img src=\"images/q26.png\" alt=\"Curve of n(x) rising from A to a maximum at B and falling to C\" width=\"1042\" height=\"469\" style=\"width:420px\"></div>",
+     "options": [
+      "For $x$ between B and C, the electron diffusion current is directed from C to B.",
+      "For $x$ between B and A, the electron drift current is directed from B to A.",
+      "For $x$ between B and C, the electric field is directed from B to C.",
+      "For $x$ between B and A, the electric field is directed from A to B."
+     ],
+     "answer": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>A machine has a 32-bit architecture with 1-word long instructions. It has 24 registers and supports an instruction set of size 40. Each instruction has five distinct fields, namely opcode, two source register identifiers, one destination register identifier, and an immediate value. Assuming that the immediate operand is an unsigned integer, its maximum value is ________.</p>",
+     "answer": {
+      "min": 2047,
+      "max": 2047
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>An amplitude modulator has output (in Volts)</p><p>$$s(t) = A\\cos(400\\pi t) + B\\cos(360\\pi t) + B\\cos(440\\pi t)\\ .$$</p><p>The carrier power normalized to $1\\,\\Omega$ resistance is 50 Watts. The ratio of the total sideband power to the total power is 1/9. The value of $B$ (in Volts, <i>rounded off to two decimal places</i>) is _______&nbsp;.</p>",
+     "answer": {
+      "min": 2.49,
+      "max": 2.51
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>In a number system of base $r,$ the equation $x^2 - 12x + 37 = 0$ has $x = 8$ as one of its solutions. The value of $r$ is _______.</p>",
+     "answer": {
+      "min": 11,
+      "max": 11
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Let $\\mathbb{R}$ and $\\mathbb{R}^3$ denote the set of real numbers and the three dimensional vector space over it, respectively. The value of $\\alpha$ for which the set of vectors</p><p>$$\\{[2 \\quad {-3} \\quad \\alpha],\\quad [3 \\quad {-1} \\quad 3],\\quad [1 \\quad {-5} \\quad 7]\\}$$</p><p>does not form a basis of $\\mathbb{R}^3$ is _______.</p>",
+     "answer": {
+      "min": 5,
+      "max": 5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>In the given circuit, the current I<sub>x</sub> (in mA) is ______.</p><div class=\"fig\"><img src=\"images/q31.png\" alt=\"Circuit with a 5 mA source, 1 kΩ resistor carrying I0, dependent voltage source 1000 I0, 1 kΩ in series with a 2 mA source, and 1 kΩ carrying Ix\" width=\"1360\" height=\"585\" style=\"width:490px\"></div>",
+     "answer": {
+      "min": 2,
+      "max": 2
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>In the circuit given below, the switch S was kept open for a sufficiently long time and is closed at time $t = 0.$ The time constant (in seconds) of the circuit for $t &gt; 0$ is _______.</p><div class=\"fig\"><img src=\"images/q32.png\" alt=\"Circuit with a 5 A source, 2 Ω, 3 H inductor, 4 Ω, and a switch S closing at t = 0 to another 4 Ω\" width=\"1206\" height=\"412\" style=\"width:434px\"></div>",
+     "answer": {
+      "min": 0.75,
+      "max": 0.75
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>Suppose $X$ and $Y$ are independent and identically distributed random variables that are distributed uniformly in the interval $[0,1].$ The probability that $X \\geq Y$ is _______&nbsp;.</p>",
+     "answer": {
+      "min": 0.5,
+      "max": 0.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>A source transmits symbols from an alphabet of size 16. The value of maximum achievable entropy (in bits) is _______&nbsp;.</p>",
+     "answer": {
+      "min": 4,
+      "max": 4
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 1,
+     "question": "<p>As shown in the circuit, the initial voltage across the capacitor is 10 V, with the switch being open. The switch is then closed at $t = 0.$ The total energy dissipated in the ideal Zener diode ($V_Z = 5\\ V$) after the switch is closed (in mJ, <i>rounded off to three decimal places</i>) is __________.</p><div class=\"fig\"><img src=\"images/q35.png\" alt=\"Loop with a switch closing at t = 0, 10 kΩ resistor, Zener diode VZ = 5 V and 10 μF capacitor with V(0-) = 10 V\" width=\"1346\" height=\"625\" style=\"width:430px\"></div>",
+     "answer": {
+      "min": 0.25,
+      "max": 0.25
+     }
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider the Earth to be a perfect sphere of radius $R.$ Then the surface area of the region, enclosed by the 60°N latitude circle, that contains the north pole in its interior is _______.</p>",
+     "options": [
+      "$(2 - \\sqrt{3})\\pi R^2$",
+      "$\\dfrac{(\\sqrt{2} - 1)\\pi R^2}{2}$",
+      "$\\dfrac{2\\pi R^2}{3}$",
+      "$\\dfrac{(2 + \\sqrt{3})\\pi R^2}{8\\sqrt{2}}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider a unity negative feedback control system with forward path gain $G(s) = \\dfrac{K}{(s+1)(s+2)(s+3)}$ as shown.</p><div class=\"fig\"><img src=\"images/q37.png\" alt=\"Unity negative feedback loop: R(s), summing junction, block G(s), Y(s)\" width=\"1472\" height=\"404\" style=\"width:530px\"></div><p>The impulse response of the closed-loop system decays faster than $e^{-t}$ if _______.</p>",
+     "options": [
+      "$1 \\leq K \\leq 5$",
+      "$7 \\leq K \\leq 21$",
+      "$-4 \\leq K \\leq -1$",
+      "$-24 \\leq K \\leq -6$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A satellite attitude control system, as shown below, has a plant with transfer function $G(s) = \\dfrac{1}{s^2}$ cascaded with a compensator $C(s) = \\dfrac{K(s+\\alpha)}{s+4},$ where $K$ and $\\alpha$ are positive real constants.</p><div class=\"fig\"><img src=\"images/q38.png\" alt=\"Unity negative feedback loop: R(s), summing junction, block C(s), block G(s), Y(s)\" width=\"1516\" height=\"376\" style=\"width:546px\"></div><p>In order for the closed-loop system to have poles at $-1 \\pm j\\sqrt{3},$ the value of $\\alpha$ must be _______.</p>",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A uniform plane wave with electric field $\\overrightarrow{E}(x) = A_y \\hat{a}_y e^{-j\\frac{2\\pi x}{3}}$ V/m is travelling in the air (relative permittivity, $\\epsilon_r = 1$ and relative permeability, $\\mu_r = 1$) in the $+x$ direction ($A_y$ is a positive constant, $\\hat{a}_y$ is the unit vector along the $y$ axis). It is incident normally on an ideal electric conductor (conductivity, $\\sigma = \\infty$) at $x = 0.$ The position of the first null of the total magnetic field in the air (measured from $x = 0,$ in metres) is _______.</p>",
+     "options": [
+      "$-\\dfrac{3}{4}$",
+      "$-\\dfrac{3}{2}$",
+      "$-6$",
+      "$-3$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A 4-bit priority encoder has inputs $D_3, D_2, D_1,$ and $D_0$ in descending order of priority. The two-bit output $AB$ is generated as 00, 01, 10, and 11 corresponding to inputs $D_3, D_2, D_1,$ and $D_0,$ respectively. The Boolean expression of the output bit $B$ is _______.</p>",
+     "options": [
+      "$\\overline{D_3}\\ \\overline{D_2}$",
+      "$\\overline{D_3}D_2 + \\overline{D_3}\\ \\overline{D_1}$",
+      "$D_3\\overline{D_2} + \\overline{D_3}\\ D_1$",
+      "$\\overline{D_3}\\ \\overline{D_1}$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The propagation delay of the $2 \\times 1$ MUX shown in the circuit is 10 ns. Consider the propagation delay of the inverter as 0 ns.</p><div class=\"fig\"><img src=\"images/q41.png\" alt=\"2 X 1 MUX with output Y fed back to input 0 directly and to input 1 through an inverter; select line S\" width=\"632\" height=\"639\" style=\"width:260px\"></div><p>If S is set to 1 then the output Y is _______.</p>",
+     "options": [
+      "a square wave of frequency 100 MHz",
+      "a square wave of frequency 50 MHz",
+      "constant at 0",
+      "constant at 1"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The sequence of states $(Q_1Q_0)$ of the given synchronous sequential circuit is _______.</p><div class=\"fig\"><img src=\"images/q42.png\" alt=\"Two T flip-flops with a common clock. T1 is the OR of Q1 and Q0 bar; T0 is the OR of Q0 and Q1\" width=\"1391\" height=\"752\" style=\"width:501px\"></div>",
+     "options": [
+      "00 → 10 → 11 → 00",
+      "11 → 00 → 10 → 01 → 00",
+      "01 → 10 → 11 → 00 → 01",
+      "00 → 01 → 10 → 00"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Let $z$ be a complex variable. If $f(z) = \\dfrac{\\sin(\\pi z)}{z^2(z-2)}$ and $C$ is the circle in the complex plane with $|z| = 3$ then $\\displaystyle\\oint\\limits_C f(z)dz$ is _______.</p>",
+     "options": [
+      "$\\pi^2 j$",
+      "$j\\pi\\left(\\dfrac{1}{2} - \\pi\\right)$",
+      "$j\\pi\\left(\\dfrac{1}{2} + \\pi\\right)$",
+      "$-\\pi^2 j$"
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>Consider two continuous time signals $x(t)$ and $y(t)$ as shown below</p><div class=\"fig\"><img src=\"images/q44.png\" alt=\"x(t): triangle from -1 to 0 with value -1 at 0.5; y(t): triangle from -2 to 2 with peak 1 at 0\" width=\"1442\" height=\"554\" style=\"width:519px\"></div><p>If $X(f)$ denotes the Fourier transform of $x(t),$ then the Fourier transform of $y(t)$ is _______.</p>",
+     "options": [
+      "$-4X(4f)e^{-j\\pi f}$",
+      "$-4X(4f)e^{-j4\\pi f}$",
+      "$-\\dfrac{1}{4}X(f/4)e^{-j\\pi f}$",
+      "$-\\dfrac{1}{4}X(f/4)e^{-j4\\pi f}$"
+     ],
+     "answer": "MTA"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A source transmits a symbol $s,$ taken from $\\{-4, 0, 4\\}$ with equal probability, over an additive white Gaussian noise channel. The received noisy symbol $r$ is given by $r = s + w,$ where the noise $w$ is zero mean with variance 4 and is independent of $s.$</p><p>Using $Q(x) = \\dfrac{1}{\\sqrt{2\\pi}}\\displaystyle\\int_x^{\\infty} e^{\\frac{-t^2}{2}}\\,dt,$ the optimum symbol error probability is _______.</p>",
+     "options": [
+      "$\\dfrac{2}{3}Q(2)$",
+      "$\\dfrac{4}{3}Q(1)$",
+      "$\\dfrac{2}{3}Q(1)$",
+      "$\\dfrac{4}{3}Q(2)$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A full scale sinusoidal signal is applied to a 10-bit ADC. The fundamental signal component in the ADC output has a normalized power of 1 W, and the total noise and distortion normalized power is 10 μW. The effective number of bits (<i>rounded off to the nearest integer</i>) of the ADC is _______.</p>",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The information bit sequence $\\{1\\ 1\\ 1\\ 0\\ 1\\ 0\\ 1\\ 0\\ 1\\}$ is to be transmitted by encoding with Cyclic Redundancy Check 4 (CRC-4) code, for which the generator polynomial is $C(x) = x^4 + x + 1.$ The encoded sequence of bits is ________.</p>",
+     "options": [
+      "$\\{1\\ 1\\ 1\\ 0\\ 1\\ 0\\ 1\\ 0\\ 1\\ 1\\ 1\\ 0\\ 0\\}$",
+      "$\\{1\\ 1\\ 1\\ 0\\ 1\\ 0\\ 1\\ 0\\ 1\\ 1\\ 1\\ 0\\ 1\\}$",
+      "$\\{1\\ 1\\ 1\\ 0\\ 1\\ 0\\ 1\\ 0\\ 1\\ 1\\ 1\\ 1\\ 0\\}$",
+      "$\\{1\\ 1\\ 1\\ 0\\ 1\\ 0\\ 1\\ 0\\ 1\\ 0\\ 1\\ 0\\ 0\\}$"
+     ],
+     "answer": "A"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>A continuous time signal $x(t) = 2\\cos(8\\pi t + \\pi/3)$ is sampled at a rate of 15 Hz. The sampled signal $x_s(t)$ when passed through an LTI system with impulse response</p><p>$$h(t) = \\left(\\frac{\\sin 2\\pi t}{\\pi t}\\right)\\cos(38\\pi t - \\pi/2)$$</p><p>produces an output $x_o(t).$ The expression for $x_o(t)$ is _____.</p>",
+     "options": [
+      "$15\\sin(38\\pi t + \\pi/3)$",
+      "$15\\sin(38\\pi t - \\pi/3)$",
+      "$15\\cos(38\\pi t - \\pi/6)$",
+      "$15\\cos(38\\pi t + \\pi/6)$"
+     ],
+     "answer": "MTA"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>The opamps in the circuit shown are ideal, but have saturation voltages of ±10 V.</p><div class=\"fig\"><img src=\"images/q49.png\" alt=\"OPA1 with positive feedback through 100 kΩ and input Vi through 10 kΩ drives, through a 1 mH inductor, OPA2 with 1 kΩ feedback; outputs V01 and V02\" width=\"1399\" height=\"715\" style=\"width:504px\"></div><p>Assume that the initial inductor current is 0 A. The input voltage (V<sub>i</sub>) is a triangular signal with peak voltages of ±2 V and time period of 8 μs. Which one of the following statements is true?</p>",
+     "options": [
+      "V<sub>01</sub> is delayed by 2 μs relative to V<sub>i</sub>, and V<sub>02</sub> is a triangular waveform.",
+      "V<sub>01</sub> is not delayed relative to V<sub>i</sub>, and V<sub>02</sub> is a trapezoidal waveform.",
+      "V<sub>01</sub> is not delayed relative to V<sub>i</sub>, and V<sub>02</sub> is a triangular waveform.",
+      "V<sub>01</sub> is delayed by 1 μs relative to V<sub>i</sub>, and V<sub>02</sub> is a trapezoidal waveform."
+     ],
+     "answer": "D"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>In the circuit below, the opamp is ideal.</p><div class=\"fig\"><img src=\"images/q50.png\" alt=\"Op-amp with R and R1 at the inverting input, and an RC network of two R and two C from the output to the non-inverting input\" width=\"1444\" height=\"701\" style=\"width:520px\"></div><p>If the circuit is to show sustained oscillations, the respective values of $R_1$ and the corresponding frequency of oscillation are _____.</p>",
+     "options": [
+      "$29R$ and $1/(2\\pi\\sqrt{6}RC)$",
+      "$2R$ and $1/(2\\pi RC)$",
+      "$29R$ and $1/(2\\pi RC)$",
+      "$2R$ and $1/(2\\pi\\sqrt{6}RC)$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MCQ",
+     "marks": 2,
+     "question": "<p>In the circuit shown below, the transistors $M_1$ and $M_2$ are biased in saturation. Their small signal transconductances are $g_{m1}$ and $g_{m2}$ respectively. Neglect body effect, channel length modulation and intrinsic device capacitances.</p><div class=\"fig\"><img src=\"images/q51.png\" alt=\"Diode-connected M1 fed by Iref, resistor RB to the gate of M2, input vin through RS and C1, load RD and output vout\" width=\"750\" height=\"735\" style=\"width:400px\"></div><p>Assuming that capacitor $C_1$ is a short circuit for AC analysis, the exact magnitude of small signal voltage gain $\\left|\\dfrac{v_{out}}{v_{in}}\\right|$ is ______.</p>",
+     "options": [
+      "$g_{m2}R_D$",
+      "$\\dfrac{g_{m2}R_D\\left(R_B + \\dfrac{1}{g_{m1}}\\right)}{R_B + \\dfrac{1}{g_{m1}} + R_s}$",
+      "$\\dfrac{g_{m2}R_D\\left(R_B + \\dfrac{1}{g_{m1}} + R_s\\right)}{R_B + \\dfrac{1}{g_{m1}}}$",
+      "$\\dfrac{g_{m2}R_D\\left(\\dfrac{1}{g_{m1}}\\right)}{\\dfrac{1}{g_{m1}} + R_s}$"
+     ],
+     "answer": "B"
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Which of the following statements is/are true for a BJT with respect to its DC current gain $\\beta$?</p>",
+     "options": [
+      "Under high-level injection condition in forward active mode, $\\beta$ will decrease with increase in the magnitude of collector current.",
+      "Under low-level injection condition in forward active mode, where the current at the emitter-base junction is dominated by recombination-generation process, $\\beta$ will decrease with increase in the magnitude of collector current.",
+      "$\\beta$ will be lower when the BJT is in saturation region compared to when it is in active region.",
+      "A higher value of $\\beta$ will lead to a lower value of the collector-to-emitter breakdown voltage."
+     ],
+     "answer": [
+      "A",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider a system $S$ represented in state space as</p><p>$$\\dfrac{dx}{dt} = \\begin{bmatrix}0 & -2\\\\1 & -3\\end{bmatrix}x + \\begin{bmatrix}1\\\\0\\end{bmatrix}r,\\ \\ y = \\begin{bmatrix}2 & -5\\end{bmatrix}x\\,.$$</p><p>Which of the state space representations given below has/have the same transfer function as that of $S$ ?</p>",
+     "options": [
+      "$\\dfrac{dx}{dt} = \\begin{bmatrix}0 & 1\\\\-2 & -3\\end{bmatrix}x + \\begin{bmatrix}0\\\\1\\end{bmatrix}r,\\ \\ y = \\begin{bmatrix}1 & 2\\end{bmatrix}x$",
+      "$\\dfrac{dx}{dt} = \\begin{bmatrix}0 & 1\\\\-2 & -3\\end{bmatrix}x + \\begin{bmatrix}1\\\\0\\end{bmatrix}r,\\ \\ y = \\begin{bmatrix}0 & 2\\end{bmatrix}x$",
+      "$\\dfrac{dx}{dt} = \\begin{bmatrix}-1 & 0\\\\0 & -2\\end{bmatrix}x + \\begin{bmatrix}-1\\\\3\\end{bmatrix}r,\\ \\ y = \\begin{bmatrix}1 & 1\\end{bmatrix}x$",
+      "$\\dfrac{dx}{dt} = \\begin{bmatrix}-1 & 0\\\\0 & -2\\end{bmatrix}x + \\begin{bmatrix}1\\\\1\\end{bmatrix}r,\\ \\ y = \\begin{bmatrix}1 & 2\\end{bmatrix}x$"
+     ],
+     "answer": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Let $F_1, F_2,$ and $F_3$ be functions of $(x, y, z).$ Suppose that for every given pair of points $A$ and $B$ in space, the line integral $\\displaystyle\\int_C \\left(F_1\\mathrm{d}x + F_2\\mathrm{d}y + F_3\\mathrm{d}z\\right)$ evaluates to the same value along any path $C$ that starts at $A$ and ends at $B.$ Then which of the following is/are true?</p>",
+     "options": [
+      "For every closed path $\\Gamma,$ we have $\\displaystyle\\oint\\limits_\\Gamma (F_1\\mathrm{d}x + F_2\\mathrm{d}y + F_3\\mathrm{d}z) = 0.$",
+      "There exists a differentiable scalar function $f(x, y, z)$ such that<br>$F_1 = \\dfrac{\\partial f}{\\partial x}, F_2 = \\dfrac{\\partial f}{\\partial y}, F_3 = \\dfrac{\\partial f}{\\partial z}.$",
+      "$\\dfrac{\\partial F_1}{\\partial x} + \\dfrac{\\partial F_2}{\\partial y} + \\dfrac{\\partial F_3}{\\partial z} = 0.$",
+      "$\\dfrac{\\partial F_3}{\\partial y} = \\dfrac{\\partial F_2}{\\partial z},\\ \\dfrac{\\partial F_1}{\\partial z} = \\dfrac{\\partial F_3}{\\partial x},\\ \\dfrac{\\partial F_2}{\\partial x} = \\dfrac{\\partial F_1}{\\partial y}.$"
+     ],
+     "answer": [
+      "A",
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>Consider the matrix $\\begin{bmatrix}1 & k\\\\2 & 1\\end{bmatrix},$ where $k$ is a positive real number. Which of the following vectors is/are eigenvector(s) of this matrix?</p>",
+     "options": [
+      "$\\begin{bmatrix}1\\\\-\\sqrt{2/k}\\end{bmatrix}$",
+      "$\\begin{bmatrix}1\\\\\\sqrt{2/k}\\end{bmatrix}$",
+      "$\\begin{bmatrix}\\sqrt{2k}\\\\1\\end{bmatrix}$",
+      "$\\begin{bmatrix}\\sqrt{2k}\\\\-1\\end{bmatrix}$"
+     ],
+     "answer": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "MSQ",
+     "marks": 2,
+     "question": "<p>The radian frequency value(s) for which the discrete time sinusoidal signal $x[n] = A\\cos(\\Omega n + \\pi/3)$ has a period of 40 is/are ______.</p>",
+     "options": [
+      "$0.15\\pi$",
+      "$0.225\\pi$",
+      "$0.3\\pi$",
+      "$0.45\\pi$"
+     ],
+     "answer": [
+      [
+       "A",
+       "D"
+      ],
+      [
+       "A",
+       "C",
+       "D"
+      ]
+     ]
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Let $X(t) = A\\cos(2\\pi f_0 t + \\theta)$ be a random process, where amplitude $A$ and phase $\\theta$ are independent of each other, and are uniformly distributed in the intervals $[-2, 2]$ and $[0, 2\\pi],$ respectively. $X(t)$ is fed to an 8-bit uniform mid-rise type quantizer.</p><p>Given that the autocorrelation of $X(t)$ is $R_X(\\tau) = \\dfrac{2}{3}\\cos(2\\pi f_0 \\tau),$ the signal to quantization noise ratio (in dB, <i>rounded off to two decimal places</i>) at the output of the quantizer is __________.</p>",
+     "answer": {
+      "min": 45,
+      "max": 45.3
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A lossless transmission line with characteristic impedance Z<sub>0</sub> = 50 Ω is terminated with an unknown load. The magnitude of the reflection co-efficient is $|\\Gamma|$ = 0.6. As one moves towards the generator from the load, the maximum value of the input impedance magnitude looking towards the load (in Ω) is _______.</p>",
+     "answer": {
+      "min": 200,
+      "max": 200
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>The relationship between any N-length sequence $x[n]$ and its corresponding N-point discrete Fourier transform $X[k]$ is defined as</p><p>$$X[k] = \\mathcal{F}\\{x[n]\\}.$$</p><p>Another sequence $y[n]$ is formed as below</p><p>$$y[n] = \\mathcal{F}\\Big\\{\\mathcal{F}\\big\\{\\mathcal{F}\\{\\mathcal{F}\\{x[n]\\}\\}\\big\\}\\Big\\}\\ .$$</p><p>For the sequence $x[n] = \\{1, 2, 1, 3\\},$ the value of $Y[0]$ is _______.</p>",
+     "answer": {
+      "min": 112,
+      "max": 112
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>For the two port network shown below, the value of the $Y_{21}$ parameter (in Siemens) is ______.</p><div class=\"fig\"><img src=\"images/q60.png\" alt=\"Two port network: 2 Ω from port 1 to port 2, with a 4 Ω resistor in series with a dependent source 8V1 across port 2\" width=\"845\" height=\"593\" style=\"width:304px\"></div>",
+     "answer": {
+      "min": 1.5,
+      "max": 1.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>Consider a MOS capacitor made with p-type silicon. It has an oxide thickness of 100 nm, a fixed positive oxide charge of $10^{-8}\\ \\text{C/cm}^2$ at the oxide-silicon interface, and a metal work function of 4.6 eV. Assume that the relative permittivity of the oxide is 4 and the absolute permittivity of free space is $8.85 \\times 10^{-14}\\ \\text{F/cm}.$ If the flatband voltage is 0 V, the work function of the p-type silicon (in eV, <i>rounded off to two decimal places</i>) is ______.</p>",
+     "answer": {
+      "min": 4.1,
+      "max": 4.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>In the network shown below, maximum power is to be transferred to the load $R_L.$</p><div class=\"fig\"><img src=\"images/q62.png\" alt=\"Network with a 50 V source, 2 Ω and 3 Ω in series (Vx across 3 Ω), a dependent source Vx in series with 2 Ω, and load RL\" width=\"946\" height=\"537\" style=\"width:341px\"></div><p>The value of $R_L$ (in Ω) is ________&nbsp;.</p>",
+     "answer": {
+      "min": 2.5,
+      "max": 2.5
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>A non-degenerate n-type semiconductor has 5 % neutral dopant atoms. Its Fermi level is located at 0.25 eV below the conduction band ($E_C$) and the donor energy level ($E_D$) has a degeneracy of 2. Assuming the thermal voltage to be 20 mV, the difference between $E_C$ and $E_D$ (in eV, <i>rounded off to two decimal places</i>) is _________.</p>",
+     "answer": {
+      "min": 0.17,
+      "max": 0.19
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>An NMOS transistor operating in the linear region has $I_{DS}$ of 5 μA at $V_{DS}$ of 0.1 V. Keeping $V_{GS}$ constant, the $V_{DS}$ is increased to 1.5 V.</p><p>Given that $\\mu_n C_{ox} \\dfrac{W}{L} = 50$ μA/V<sup>2</sup>, the transconductance at the new operating point (in μA/V, <i>rounded off to two decimal places</i>) is ______.</p>",
+     "answer": {
+      "min": 52.4,
+      "max": 52.6
+     }
+    },
+    {
+     "type": "NAT",
+     "marks": 2,
+     "question": "<p>The photocurrent of a PN junction diode solar cell is 1 mA. The voltage corresponding to its maximum power point is 0.3 V. If the thermal voltage is 30 mV, the reverse saturation current of the diode (in nA, <i>rounded off to two decimal places</i>) is _____.</p>",
+     "answer": {
+      "min": 4,
+      "max": 4.26
+     }
+    }
+   ]
+  }
+ ]
+}

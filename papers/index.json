@@ -10,21 +10,31 @@
     "marks": 100
   },
   {
-    "id": "ec-2026",
-    "label": "EC-2026",
-    "year": 2026,
-    "title": "GATE 2026 Mock Test: EC-2026",
-    "subject": "Electronics & Communication Engineering (EC)",
-    "durationMinutes": 180,
-    "questions": 65,
-    "marks": 100
-  },
-  {
     "id": "da-2025",
     "label": "DA-2025",
     "year": 2025,
     "title": "GATE 2025 Mock Test: DA-2025",
     "subject": "Data Science and Artificial Intelligence (DA)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
+  },
+  {
+    "id": "da-2024",
+    "label": "DA-2024",
+    "year": 2024,
+    "title": "GATE 2024 Mock Test: DA-2024",
+    "subject": "Data Science and Artificial Intelligence (DA)",
+    "durationMinutes": 180,
+    "questions": 65,
+    "marks": 100
+  },
+  {
+    "id": "ec-2026",
+    "label": "EC-2026",
+    "year": 2026,
+    "title": "GATE 2026 Mock Test: EC-2026",
+    "subject": "Electronics & Communication Engineering (EC)",
     "durationMinutes": 180,
     "questions": 65,
     "marks": 100
@@ -40,11 +50,11 @@
     "marks": 100
   },
   {
-    "id": "da-2024",
-    "label": "DA-2024",
+    "id": "ec-2024",
+    "label": "EC-2024",
     "year": 2024,
-    "title": "GATE 2024 Mock Test: DA-2024",
-    "subject": "Data Science and Artificial Intelligence (DA)",
+    "title": "GATE 2024 Mock Test: EC-2024",
+    "subject": "Electronics and Communication Engineering (EC)",
     "durationMinutes": 180,
     "questions": 65,
     "marks": 100
